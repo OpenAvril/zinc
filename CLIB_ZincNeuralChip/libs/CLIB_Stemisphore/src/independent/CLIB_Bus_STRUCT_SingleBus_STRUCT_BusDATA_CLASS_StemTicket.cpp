@@ -33,17 +33,17 @@ uint64_t* zinc::StemTicket::reg_ptr_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket_a
     uint64_t* zinc::StemTicket::get_Arrival_JunctionId(){
         return stat_get_Arrival_JunctionId();
     }
-    uint8_t* zinc::StemTicket::get_Departure_AccessId(){
-        return stat_get_Departure_AccessId();
-    }
     uint16_t* zinc::StemTicket::get_busId() {
         return stat_get_busId();
+    }
+    uint8_t* zinc::StemTicket::get_Departure_AccessId(){
+        return stat_get_Departure_AccessId();
     }
     uint64_t* zinc::StemTicket::get_Departure_JunctionId(){
         return stat_get_Departure_JunctionId();
     }
-    void zinc::StemTicket::set_Arrival_AccessId(uint8_t* newValue_arrivalJunctionId){
-        stat_set_Arrival_AccessId(*newValue_arrivalJunctionId);
+    void zinc::StemTicket::set_Arrival_AccessId(uint8_t* newValue_arrivalAccessId){
+        stat_set_Arrival_AccessId(*newValue_arrivalAccessId);
     }
     void zinc::StemTicket::set_Arrival_JunctionId(uint64_t* newValue_arrivalJunctionId){
         stat_set_Arrival_JunctionId(*newValue_arrivalJunctionId);
@@ -67,10 +67,6 @@ uint64_t* zinc::StemTicket::reg_ptr_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket_a
     void zinc::StemTicket::stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket(){
 
     }
-    void zinc::StemTicket::stat_CLASS_boot4_INSTANTIATE_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket(){
-
-    }
-
     void zinc::StemTicket::stat_REG_boot0_DECLARE_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket(){
 
     }
@@ -151,7 +147,6 @@ uint64_t* zinc::StemTicket::reg_ptr_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket_a
     uint16_t* zinc::StemTicket::stat_get_busId() {
         return reg_ptr_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket_busId;
     }
-
     uint8_t* zinc::StemTicket::stat_get_Departure_AccessId(){
         return reg_ptr_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket_departureAccessId;
     }
@@ -159,17 +154,17 @@ uint64_t* zinc::StemTicket::reg_ptr_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket_a
         return reg_ptr_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket_arrivalJunctionId;
     }
     void zinc::StemTicket::stat_set_Arrival_AccessId(uint8_t newValue_arrivalAccessId){
-        *reg_ptr_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket_arrivalJunctionId = newValue_arrivalAccessId;;
+        *reg_ptr_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket_arrivalAccessId = newValue_arrivalAccessId;
     }
     void zinc::StemTicket::stat_set_Arrival_JunctionId(uint64_t newValue_arrivalJunctionId){
-        *reg_ptr_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket_arrivalAccessId = newValue_arrivalJunctionId;
+        *reg_ptr_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket_arrivalJunctionId = newValue_arrivalJunctionId;
     }
     void zinc::StemTicket::stat_set_busId(uint16_t value_busId) {
         *reg_ptr_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket_busId = value_busId;
     }
     void zinc::StemTicket::stat_set_Departure_AccessId(uint8_t newValue_departureAccessId){
-        *reg_ptr_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket_departureJunctionId = newValue_departureAccessId;;
+        *reg_ptr_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket_departureAccessId = newValue_departureAccessId;
     }
     void zinc::StemTicket::stat_set_Departure_JunctionId(uint64_t newValue_departureJunctionId){
-        *reg_ptr_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket_departureAccessId = newValue_departureJunctionId;
+        *reg_ptr_CLIB_Bus_STRUCT_SingleBus_CLASS_StemTicket_departureJunctionId = newValue_departureJunctionId;
     }
