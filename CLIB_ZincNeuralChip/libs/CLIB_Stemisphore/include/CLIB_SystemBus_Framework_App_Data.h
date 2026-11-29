@@ -16,6 +16,8 @@ namespace zinc {
         static void stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data(std::byte* sysThreadId);
         static void stat_REG_boot0_DECLAIRE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data(std::byte* sysThreadId);
     private:
+        static bool* stat_REG_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_FLAG_isNewDataReadyForInput;
+        static bool* stat_REG_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_FLAG_isNewDataReadyForOutput;
         static unsigned char* stat_REG_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_DATA;
         static void stat_CLASS_boot0_DECLAIRE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_DATA(std::byte* sysThreadId);
         static void stat_CLASS_boot2_SUBSTANTIATE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_DATA(std::byte* sysThreadId);
