@@ -1,22 +1,22 @@
 cmake_minimum_required(VERSION 4.2.3)
-project(zinc_epicentre VERSION 1.5.1 LANGUAGES CXX)
+project(zinc_epicentre VERSION 1.5.2 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_library(${PROJECT_NAME} STATIC
         ../CLIB_MutexQue/src/CLIB_MutexQue_Framework.cpp
-        ../CLIB_MutexQue/src/CLIB_MutexQue_Framework_Global.cpp
+        ../CLIB_MutexQue/io/src/CLIB_MutexQue_Framework_Global.cpp
         ../CLIB_MutexQue/src/CLIB_MutexQue_Framework_App.cpp
         ../CLIB_MutexQue/src/CLIB_MutexQue_Framework_App_Control.cpp
         ../CLIB_LaunchQue/src/CLIB_LaunchQue_Framework.cpp
-        ../CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_Global.cpp
+        ../CLIB_LaunchQue/io/src/CLIB_LaunchQue_Framework_Global.cpp
         ../CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_App.cpp
         ../CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_App_Control.cpp
         ../CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_Execute.cpp
         io/src/CLIB_LeftHemisphore.cpp
         src/engine/CLIB_LeftHemisphore_Framework.cpp
-        src/engine/CLIB_LeftHemisphore_Framework_Global.cpp
+        io/src/CLIB_LeftHemisphore_Framework_Global.cpp
         src/independent/CLIB_LeftHemisphore_STRUCT_Input.cpp
         src/independent/CLIB_LeftHemisphore_STRUCT_Output.cpp
         src/independent/threads/CLIB_LeftHemisphore_STRUCT_Concurrent.cpp

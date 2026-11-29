@@ -12,7 +12,7 @@ add_subdirectory(libs/CLIB_LeftHemisphore)
 add_library(${PROJECT_NAME} STATIC
         libs/CLIB_MutexQue/io/src/CLIB_MutexQue.cpp
         libs/CLIB_MutexQue/src/CLIB_MutexQue_Framework_App.cpp
-        libs/CLIB_MutexQue/src/CLIB_MutexQue_Framework_Global.cpp
+        libs/CLIB_MutexQue/io/src/CLIB_MutexQue_Framework_Global.cpp
         libs/CLIB_MutexQue/src/CLIB_MutexQue_Framework_App.cpp
         libs/CLIB_MutexQue/src/CLIB_MutexQue_Framework_App_Control.cpp
         libs/CLIB_Stemisphore/io/src/CLIB_SystemBus.cpp
@@ -31,13 +31,13 @@ add_library(${PROJECT_NAME} STATIC
         libs/CLIB_Stemisphore/include/CLIB_SystemBus_Framework_App_Execute.h
         libs/CLIB_LaunchQue/io/src/CLIB_LaunchQue.cpp
         libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework.cpp
-        libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_Global.cpp
+        libs/CLIB_LaunchQue/io/src/CLIB_LaunchQue_Framework_Global.cpp
         libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_App.cpp
         libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_App_Control.cpp
         libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_Execute.cpp
         libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore.cpp
         libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework.cpp
-        libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_Global.cpp
+        libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore_Framework_Global.cpp
         libs/CLIB_LeftHemisphore/src/independent/CLIB_LeftHemisphore_STRUCT_Input.cpp
         libs/CLIB_LeftHemisphore/src/independent/CLIB_LeftHemisphore_STRUCT_Output.cpp
         libs/CLIB_LeftHemisphore/src/independent/threads/CLIB_LeftHemisphore_STRUCT_Concurrent.cpp

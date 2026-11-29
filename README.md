@@ -1,12 +1,12 @@
 # Zinc Insulate Neural Chip Open Source Package:
 
- - MutexQue : libzinc_mutex_que, v-1.5.1.
+ - MutexQue : libzinc_mutex_que, v-1.5.2.
 
- - LaunchQue : libzinc_launch_que, v-1.5.1.
+ - LaunchQue : libzinc_launch_que, v-1.5.2.
 
- - LeftHemisphore : libzinc_epicentre, v-1.5.1. ***TEMPLATE for user Compilation*** **UNDER DEVELOPMENT**
+ - LeftHemisphore : libzinc_epicentre, v-1.5.2. ***TEMPLATE for user Compilation*** **UNDER DEVELOPMENT**
 
- - Stemisphore : zinc_stemisphore, v-1.5.1. ***TEMPLATE for user Compilation*** **UNDER DEVELOPMENT**
+ - Stemisphore : zinc_stemisphore, v-1.5.2. ***TEMPLATE for user Compilation*** **UNDER DEVELOPMENT**
 
 ---
 ---
@@ -45,7 +45,7 @@ A master by coursework with five specialisation electives, I propose Convener of
 ---
 ## zinc : zinc::.*
 ---
-### MutexQue : zinc_mutex_que, v-1.5.1.
+### MutexQue : zinc_mutex_que, v-1.5.2.
   
 Exclusive Cohesion Mutex Queue:   
 
@@ -54,7 +54,7 @@ CLIB Request, Wait, Write-Read for 'ThreadId' at 'DataCluster'.
 Via concurrency, 'zinc' and 'slif' libraries double the combined input and output efficiency with three "Threads; Input, Output, Task." on Raspberry Pi & Arduino via respectivly. 
 
 ---
-### Stemisphore : zinc_stemisphore, v-1.5.1. ***UNDER DEVELOPMENT***
+### Stemisphore : zinc_stemisphore, v-1.5.2. ***UNDER DEVELOPMENT***
 
 Concurrent Bussing On A Chip / CLIB Concurrent System Bussing / Open Concurrent SCADA.
 
@@ -63,7 +63,7 @@ Triple MutexQue into a set/get data buffer of bus for route of paired junctions.
 MainStreamBussing: CLIB Compound of ExclusiveCohesionMutexQueue(s). An array of a single Bus with route array of Stations. A single Bus deploying an ExclusiveCohesionMutexQueue('AccessId_A=StationId','DataClusterId_A=BusId'), and each Station deploying an ExclusiveCohesionMutexQueue('AccessId_B','DataClusterId_B=StationId').
 
 ---
-### LaunchQue : zinc_launch_que, v-1.5.1.
+### LaunchQue : zinc_launch_que, v-1.5.2.
 
 Left Hemisphore Task Launcher:
 
@@ -73,7 +73,7 @@ Concurrency; Core (Super Computign), Post-Process (Post Porcess Graphics).
 
 
 ---
-### LeftHemisphore : zinc_epicentre v-1.5.1. ***TEMPLATE for user Compilation***
+### LeftHemisphore : zinc_epicentre v-1.5.2. ***TEMPLATE for user Compilation***
   
 Left Hemisphore Logic Task Result Deducer:      
 
