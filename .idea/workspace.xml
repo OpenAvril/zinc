@@ -34,6 +34,17 @@
   <component name="ChangeListManager">
     <list default="true" id="2fb33d3f-99ba-4f2a-b0ec-fe17b1bccdcf" name="Changes" comment="DEVELOPMENT_2026_11_29_1915 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_29_1915.&#10; - zinc_mutex_que v1.5.1.&#10; - zinc_stemisphore, v-1.5.1. **UNDER DEVELOPMENT**&#10; - zinc_launch_que v1.5.1.&#10; - zinc_epicentre v11.5.1. **UNDER DEVELOPMENT**&#10;&#10;---&#10;IMPLEMENTED:&#10; - boot - generateProgram();&#10;   - zinc_mutex_que v1.5.1.&#10;   - zinc_stemisphore, v-1.5.1. **UNDER DEVELOPMENT**&#10;   - zinc_launch_que v1.5.1.&#10;   - zinc_epicentre v11.5.1. **UNDER DEVELOPMENT**&#10;&#10;---&#10;TODO:&#10; - TEST-BENCH of **UNDER DEVELOPMENT**&#10; &#10;---&#10;---">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_Global.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/src/CLIB_LaunchQue_Framework_Global.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_Global.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore_Framework_Global.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/src/CLIB_MutexQue_Framework_Global.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/io/src/CLIB_MutexQue_Framework_Global.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/include/CLIB_SystemBus.h" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/include/CLIB_SystemBus.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/CLIB_SystemBus_Framework_Global.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus_Framework_Global.cpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -69,61 +80,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000087567205" />
-      <entry key="MS500" value="1.0318332380511792" />
-      <entry key="S2" value="1.8171957636203246" />
-      <entry key="S5" value="3.0205011757939166" />
-      <entry key="S10" value="4.521913607906482" />
-      <entry key="S30" value="8.554791421707591" />
-      <entry key="S60" value="13.531759524562034" />
-      <entry key="M2" value="21.164962886285164" />
-      <entry key="M5" value="33.391133009211096" />
-      <entry key="M10" value="45.691967515092806" />
-      <entry key="M15" value="55.787284430298634" />
-      <entry key="M30" value="81.57500733842075" />
-      <entry key="H1" value="133.52707312309406" />
-      <entry key="H2" value="231.5324609671632" />
-      <entry key="H4" value="385.5216635758625" />
-      <entry key="D1" value="1145.129552877084" />
-      <entry key="W1" value="1676.8937872685003" />
+      <entry key="MS100" value="1.0000000003942966" />
+      <entry key="MS500" value="1.0132106251162565" />
+      <entry key="S2" value="1.4547303597553882" />
+      <entry key="S5" value="2.2707529735298078" />
+      <entry key="S10" value="2.915430359217054" />
+      <entry key="S30" value="3.842152997667311" />
+      <entry key="S60" value="6.256722278599764" />
+      <entry key="M2" value="13.36030627474753" />
+      <entry key="M5" value="29.65242670782107" />
+      <entry key="M10" value="45.67245208195972" />
+      <entry key="M15" value="57.500382917971464" />
+      <entry key="M30" value="85.4680694786272" />
+      <entry key="H1" value="138.55739702318655" />
+      <entry key="H2" value="237.25369358695124" />
+      <entry key="H4" value="391.9745703468635" />
+      <entry key="D1" value="1153.382407315823" />
+      <entry key="W1" value="1686.5285770356643" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.323757623043895E-158" />
-      <entry key="MS500" value="2.656817326205733E-32" />
-      <entry key="S2" value="1.2767180590940942E-8" />
-      <entry key="S5" value="7.064703366172026E-4" />
-      <entry key="S10" value="0.031011266892800263" />
-      <entry key="S30" value="0.5623163630873613" />
-      <entry key="S60" value="1.2731107768998067" />
-      <entry key="M2" value="1.9498478165001816" />
-      <entry key="M5" value="3.2086410221880004" />
-      <entry key="M10" value="7.014587803744872" />
-      <entry key="M15" value="11.10628579918585" />
-      <entry key="M30" value="21.184296296907153" />
-      <entry key="H1" value="39.000714012765236" />
-      <entry key="H2" value="71.18597261300684" />
-      <entry key="H4" value="118.27459385589135" />
-      <entry key="D1" value="332.2719214418493" />
-      <entry key="W1" value="481.00361260122975" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="6.0285156241202064E-114" />
+      <entry key="S2" value="4.955102026307016E-29" />
+      <entry key="S5" value="4.767308665834539E-12" />
+      <entry key="S10" value="2.244166713700621E-6" />
+      <entry key="S30" value="0.020032240179880537" />
+      <entry key="S60" value="0.2565498054394309" />
+      <entry key="M2" value="0.9901797532867628" />
+      <entry key="M5" value="2.7187121133746444" />
+      <entry key="M10" value="6.440385099295673" />
+      <entry key="M15" value="10.463526877607794" />
+      <entry key="M30" value="20.623880387402046" />
+      <entry key="H1" value="38.56805481821186" />
+      <entry key="H2" value="70.88137779594038" />
+      <entry key="H4" value="118.19182925193167" />
+      <entry key="D1" value="332.76574757325216" />
+      <entry key="W1" value="481.89896263181726" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.7320428540363845" />
-      <entry key="MS500" value="0.9689961652930649" />
-      <entry key="S2" value="1.785135030850839" />
-      <entry key="S5" value="2.9954232835805277" />
-      <entry key="S10" value="4.502586366569494" />
-      <entry key="S30" value="8.943178474523226" />
-      <entry key="S60" value="14.591083691711212" />
-      <entry key="M2" value="22.923020366690128" />
-      <entry key="M5" value="36.475777848332626" />
-      <entry key="M10" value="52.61508689818636" />
-      <entry key="M15" value="66.8152650172549" />
-      <entry key="M30" value="102.70022199322938" />
-      <entry key="H1" value="172.4805077640055" />
-      <entry key="H2" value="302.6770954682991" />
-      <entry key="H4" value="503.76016458740776" />
-      <entry key="D1" value="1477.380433540377" />
-      <entry key="W1" value="2157.892806391686" />
+      <entry key="MS100" value="0.6285066876113817" />
+      <entry key="MS500" value="0.9242006782778883" />
+      <entry key="S2" value="1.427326762692954" />
+      <entry key="S5" value="2.2549307816983575" />
+      <entry key="S10" value="2.9054053267445714" />
+      <entry key="S30" value="3.85060772673443" />
+      <entry key="S60" value="6.471318900257089" />
+      <entry key="M2" value="14.265420115957244" />
+      <entry key="M5" value="32.27687262749224" />
+      <entry key="M10" value="52.0308211217359" />
+      <entry key="M15" value="67.89019433056606" />
+      <entry key="M30" value="106.03381455066967" />
+      <entry key="H1" value="177.07821100111323" />
+      <entry key="H2" value="308.0936401358289" />
+      <entry key="H4" value="510.1302110485821" />
+      <entry key="D1" value="1486.127075054787" />
+      <entry key="W1" value="2168.422937030933" />
     </decayedShown>
   </component>
   <component name="ProjectApplicationVersion">
@@ -175,13 +186,19 @@
       <recent name="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/include" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/src" />
+      <recent name="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src" />
+      <recent name="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/io/src" />
+      <recent name="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src" />
       <recent name="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/include" />
-      <recent name="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/include" />
-      <recent name="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/io/include" />
-      <recent name="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/include" />
     </key>
   </component>
   <component name="RunManager" selected="CMake Application.TESTBENCH">
+    <configuration default="true" type="CLionExternalRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="CLION.EXTERNAL.BUILD" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="SoothCute" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="SiliconLife" TARGET_NAME="SoothCute" CONFIG_NAME="Debug">
       <method v="2">
         <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
@@ -215,8 +232,8 @@
     <list>
       <item itemvalue="CMake Application.SoothCute" />
       <item itemvalue="CMake Application.TESTBENCH" />
-      <item itemvalue="CMake Application.zinc_epicentre" />
       <item itemvalue="CMake Application.zinc_launch_que" />
+      <item itemvalue="CMake Application.zinc_epicentre" />
       <item itemvalue="CMake Application.zinc_mutex_que" />
       <item itemvalue="CMake Application.zinc_stemisphore" />
     </list>
@@ -324,12 +341,12 @@
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
-          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_Global.cpp</url>
+          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/src/CLIB_LaunchQue_Framework_Global.cpp</url>
           <line>57</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
-          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_Global.cpp</url>
+          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/src/CLIB_LaunchQue_Framework_Global.cpp</url>
           <line>123</line>
           <option name="timeStamp" value="2" />
         </line-breakpoint>
@@ -358,7 +375,7 @@
           <option name="timeStamp" value="8" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
-          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/CLIB_SystemBus_Framework_Global.cpp</url>
+          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus_Framework_Global.cpp</url>
           <line>63</line>
           <option name="timeStamp" value="9" />
         </line-breakpoint>
@@ -378,12 +395,12 @@
           <option name="timeStamp" value="12" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
-          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/CLIB_SystemBus_Framework_Global.cpp</url>
+          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus_Framework_Global.cpp</url>
           <line>28</line>
           <option name="timeStamp" value="13" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
-          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/CLIB_SystemBus_Framework_Global.cpp</url>
+          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus_Framework_Global.cpp</url>
           <line>70</line>
           <option name="timeStamp" value="14" />
         </line-breakpoint>
@@ -412,17 +429,17 @@
           <option name="timeStamp" value="20" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
-          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/CLIB_SystemBus_Framework_Global.cpp</url>
+          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus_Framework_Global.cpp</url>
           <line>173</line>
           <option name="timeStamp" value="21" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
-          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/CLIB_SystemBus_Framework_Global.cpp</url>
+          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus_Framework_Global.cpp</url>
           <line>185</line>
           <option name="timeStamp" value="22" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
-          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/CLIB_SystemBus_Framework_Global.cpp</url>
+          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus_Framework_Global.cpp</url>
           <line>41</line>
           <option name="timeStamp" value="23" />
         </line-breakpoint>

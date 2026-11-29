@@ -80,7 +80,7 @@
 		std::byte* tempD0 = zinc::Stemisphore::generateHandle(sysThreadId);
 		//zinc::SystemBusses::generateProgram(sysThreadId);
 		zinc::Stemisphore::load(sysThreadId, BYTE, TICKET, bytes_Cargo);
-		StemTicket* tempD1 = zinc::Stemisphore::generateBusTicket(BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE);
+		unsigned char* tempD1 = zinc::Stemisphore::generateBusTicket(BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE);
 		zinc::Stemisphore::reInitialiseHandle(sysThreadId, BYTE, praiseId);
 		unsigned char* tempD2 = zinc::Stemisphore::unload(sysThreadId, BYTE, TICKET);
 		zinc::Stemisphore::terminateProgram(sysThreadId);

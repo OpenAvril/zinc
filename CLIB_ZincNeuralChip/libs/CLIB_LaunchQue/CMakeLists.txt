@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 4.2.3)
-project(zinc_launch_que VERSION 1.5.1 LANGUAGES CXX)
+project(zinc_launch_que VERSION 1.5.2 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -8,11 +8,11 @@ add_library(${PROJECT_NAME} STATIC
         io/src/CLIB_LaunchQue.cpp
         ../CLIB_MutexQue/io/src/CLIB_MutexQue.cpp
         ../CLIB_MutexQue/src/CLIB_MutexQue_Framework.cpp
-        ../CLIB_MutexQue/src/CLIB_MutexQue_Framework_Global.cpp
+        ../CLIB_MutexQue/io/src/CLIB_MutexQue_Framework_Global.cpp
         ../CLIB_MutexQue/src/CLIB_MutexQue_Framework_App.cpp
         ../CLIB_MutexQue/src/CLIB_MutexQue_Framework_App_Control.cpp
         src/CLIB_LaunchQue_Framework.cpp
-        src/CLIB_LaunchQue_Framework_Global.cpp
+        io/src/CLIB_LaunchQue_Framework_Global.cpp
         src/CLIB_LaunchQue_Framework_App.cpp
         src/CLIB_LaunchQue_Framework_App_Control.cpp
         src/CLIB_LaunchQue_Framework_Execute.cpp

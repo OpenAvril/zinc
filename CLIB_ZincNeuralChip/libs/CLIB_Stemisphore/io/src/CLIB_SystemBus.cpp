@@ -90,9 +90,9 @@
 		std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "" << std::endl;
 		std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting LIB :: zinc : Bus : generateProgram(sysThreadId)." << std::endl;
 	}
-	zinc::StemTicket* zinc::Stemisphore::generateBusTicket(std::byte* sysThreadId, unsigned char* busIdForRoute, std::byte* departureAccessId, unsigned char* departureJunctionId, unsigned char* arrivalJunctionId, std::byte* arrivalAccessId) {
-		auto* TICKET = new zinc::StemTicket(sysThreadId, zinc::CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt16(sysThreadId, busIdForRoute), reinterpret_cast<uint8_t*>(departureAccessId), zinc::CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt64(sysThreadId, departureJunctionId), zinc::CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt64(sysThreadId, arrivalJunctionId), reinterpret_cast<uint8_t*>(arrivalAccessId));
-		return TICKET;
+	unsigned char* zinc::Stemisphore::generateBusTicket(std::byte* sysThreadId, unsigned char* busIdForRoute, std::byte* departureAccessId, unsigned char* departureJunctionId, unsigned char* arrivalJunctionId, std::byte* arrivalAccessId) {
+		auto* StemTicket = new zinc::StemTicket(sysThreadId, zinc::CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt16(sysThreadId, busIdForRoute), reinterpret_cast<uint8_t*>(departureAccessId), zinc::CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt64(sysThreadId, departureJunctionId), zinc::CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt64(sysThreadId, arrivalJunctionId), reinterpret_cast<uint8_t*>(arrivalAccessId));
+		return reinterpret_cast<unsigned char*>(reinterpret_cast<zinc::Object*>(StemTicket));
 	}
 	void zinc::Stemisphore::load(std::byte* sysThreadId, std::byte* handle_Id, unsigned char* StemTicket, unsigned char* bytes_DATA) {
 		auto ticket = CLIB_SystemBus_Framework_Global::stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_MsbByteArray_To_STRUCT_StemTicket(sysThreadId, StemTicket);

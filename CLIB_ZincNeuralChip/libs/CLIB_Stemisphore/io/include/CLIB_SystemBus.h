@@ -10,7 +10,7 @@ extern "C" {
             public:
             static std::byte* generateHandle(std::byte* sysThreadId);
             static void generateProgram(std::byte* sysThreadId);
-            static StemTicket* generateBusTicket(std::byte* sysThreadId, unsigned char* busIdForRoute, std::byte* departureAccessId, unsigned char* departureJunctionId, unsigned char* arrivalJunctionId, std::byte* arrivalAccessId);
+            static unsigned char* generateBusTicket(std::byte* sysThreadId, unsigned char* busIdForRoute, std::byte* departureAccessId, unsigned char* departureJunctionId, unsigned char* arrivalJunctionId, std::byte* arrivalAccessId);
             static void load(std::byte* sysThreadId, std::byte* handle_Id, unsigned char* Stemisphore_BusTicket, unsigned char* bytes_Cargo);
             static void reInitialiseHandle(std::byte* sysThreadId, std::byte* handle_Id, unsigned char* MAX_NUMBER_OF_JUNCTIONS);
             static unsigned char* unload(std::byte* sysThreadId, std::byte* handle_Id, unsigned char* Stemisphore_BusTicket);
