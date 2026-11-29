@@ -1,6 +1,6 @@
 #ifndef CLIB_CLIB_SystemBus_Framework_Global_H
 #define CLIB_CLIB_SystemBus_Framework_Global_H
-#include "independent/CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA_CLASS_StemTicket.h"
+#include "../../include/independent/CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA_CLASS_StemTicket.h"
 #include <cstddef>
 #include <cstdint>
 #include <list>

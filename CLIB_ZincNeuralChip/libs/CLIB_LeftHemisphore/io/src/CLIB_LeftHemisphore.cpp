@@ -2,7 +2,7 @@
 #include "../../../CLIB_MutexQue/io/include/CLIB_MutexQue.h"
 #include "../../../CLIB_LaunchQue/io/include/CLIB_LaunchQue.h"
 #include "../../include/engine/CLIB_LeftHemisphore_Framework_App.h"
-#include "../../include/engine/CLIB_LeftHemisphore_Framework_Global.h"
+#include "../../io/include/CLIB_LeftHemisphore_Framework_Global.h"
 #include "../../include/independent/CLIB_LeftHemisphore_STRUCT_Input.h"
 #include "../../include/independent/CLIB_LeftHemisphore_STRUCT_Output.h"
 #include "../../include/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise0.h"

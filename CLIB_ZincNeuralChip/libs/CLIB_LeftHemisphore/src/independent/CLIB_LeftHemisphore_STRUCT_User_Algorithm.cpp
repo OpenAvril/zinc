@@ -1,5 +1,5 @@
 #include "../../include/independent/CLIB_LeftHemisphore_STRUCT_User_Algorithm.h"
-#include "../../include/engine/CLIB_LeftHemisphore_Framework_Global.h"
+#include "../../io/include/CLIB_LeftHemisphore_Framework_Global.h"
 #include <iostream>
 #include <list>
 	zinc::CLIB_LeftHemisphore_STRUCT_Algorithm_praise0* zinc::CLIB_LeftHemisphore_STRUCT_User_Algorithm::stat_REG_ptr_CLIB_LeftHemisphore_STRUCT_UserAlgorithm_Algorithm_praise0;

@@ -1,7 +1,7 @@
 #ifndef CLIB_CLIB_PACKAGE_MUTEXQUE_FRAMEWORK_H
 #define CLIB_CLIB_PACKAGE_MUTEXQUE_FRAMEWORK_H
 #include "CLIB_MutexQue_Framework_App.h"
-#include "CLIB_MutexQue_Framework_Global.h"
+#include "../io/include/CLIB_MutexQue_Framework_Global.h"
 #include <cstddef>
 namespace zinc {
     class CLIB_MutexQue_Framework {

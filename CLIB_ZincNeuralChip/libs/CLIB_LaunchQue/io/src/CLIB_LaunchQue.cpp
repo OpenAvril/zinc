@@ -3,7 +3,7 @@
 #include "../../include/CLIB_LaunchQue_Framework_App.h"
 #include "../../include/CLIB_LaunchQue_Framework_App_Control.h"
 #include "../../include/CLIB_LaunchQue_Framework_Execute.h"
-#include "../../include/CLIB_LaunchQue_Framework_Global.h"
+#include "../include/CLIB_LaunchQue_Framework_Global.h"
 #include <cstdint>
 #include <iostream>
     static std::list<zinc::CLIB_LaunchQue_Framework*>* stat_REG_List_Of_PGM_CLIB_LaunchQue;

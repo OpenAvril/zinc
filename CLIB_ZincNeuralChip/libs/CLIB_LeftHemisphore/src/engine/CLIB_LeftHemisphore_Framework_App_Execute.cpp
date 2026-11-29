@@ -2,7 +2,7 @@
 #include "../../../CLIB_MutexQue/io/include/CLIB_MutexQue.h"
 #include "../../../CLIB_LaunchQue/io/include/CLIB_LaunchQue.h"
 #include "../../include/engine/CLIB_LeftHemisphore_Framework_App_Execute_Control.h"
-#include "../../include/engine/CLIB_LeftHemisphore_Framework_Global.h"
+#include "../../io/include/CLIB_LeftHemisphore_Framework_Global.h"
 #include <iostream>
     zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_CLASS_CLIB_LeftHemisphore_Framework_App_Execute_Control;
     uint8_t* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_REG_HandleId_For_CLIB_LaunchQue_Server;

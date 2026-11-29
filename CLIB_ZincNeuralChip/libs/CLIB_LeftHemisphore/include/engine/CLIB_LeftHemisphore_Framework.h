@@ -1,7 +1,7 @@
 #ifndef CLIB_LEFTHEMISPHORE_FRAMEWORK_H
 #define CLIB_LEFTHEMISPHORE_FRAMEWORK_H
 #include "../../include/engine/CLIB_LeftHemisphore_Framework_App.h"
-#include "../../include/engine/CLIB_LeftHemisphore_Framework_Global.h"
+#include "../../io/include/CLIB_LeftHemisphore_Framework_Global.h"
 #include "../independent/threads/CLIB_LeftHemisphore_STRUCT_Concurrent.h"
 #include "../independent/CLIB_LeftHemisphore_STRUCT_Input.h"
 #include "../independent/CLIB_LeftHemisphore_STRUCT_Output.h"
