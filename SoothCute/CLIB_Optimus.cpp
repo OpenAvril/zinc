@@ -4,11 +4,11 @@
 #include "../CLIB_ZincNeuralChip/libs/CLIB_MutexQue/io/include/CLIB_MutexQue.h"
 #include "../CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/include/CLIB_SystemBus.h"
 #include "../CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/include/CLIB_LaunchQue.h"
-//#include "../CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/include/CLIB_LeftHemisphore.h"
+#include "../CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/include/CLIB_LeftHemisphore.h"
 #include "../CLIB_ZincNeuralChip/libs/CLIB_MutexQue/include/CLIB_MutexQue_Framework_Global.h"
-//#include "../CLIB_ZincNeuralChip/libs/CLIB_ThreadsLog/include/CLIB_ThreadLogs_Framework_Global.h"
+#include "../CLIB_ZincNeuralChip/libs/CLIB_ThreadsLog/include/CLIB_ThreadLogs_Framework_Global.h"
 #include "../CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/include/CLIB_LaunchQue_Framework_Global.h"
-//#include "../CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/include/CLIB_SystemBus_Framework_Global.h"
+#include "../CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/include/CLIB_SystemBus_Framework_Global.h"
 #include "../CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/include/independent/CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA_CLASS_StemTicket.h"
 #include <cstddef>
 #include <cfloat>
@@ -31,12 +31,14 @@
 	}
 // private.
 	void zinc::SoothCute::zinc_SoothCute_PhoenixPrime(std::byte* sysThreadId) {
+		auto BYTE = new std::byte{0x00};
+		auto ticket = new class StemTicket(sysThreadId, new uint16_t(UINT16_MAX), new uint8_t(UINT8_MAX), new uint64_t(UINT64_MAX), new uint64_t(UINT64_MAX), new uint8_t(UINT8_MAX));
+		auto TICKET = CLIB_SystemBus_Framework_Global::stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_STRUCT_StemTicket_To_MsbByteArray(sysThreadId, ticket);
+
 		auto handleId = new unsigned char();
 		handleId = valueofMsbInt_To_MsbByteArray(sysThreadId,new int(INT_MAX));
 		auto praiseId = new unsigned char();
 		praiseId = valueofMsbInt_To_MsbByteArray(sysThreadId,new int(INT_MAX));
-		auto stdByte = new std::byte();
-		stdByte = new std::byte{0x00};
 		auto string = new std::string(" ");
 		auto boolValue = new bool();
 		boolValue = new bool(true);
@@ -47,55 +49,53 @@
 		auto bytes_Cargo = new unsigned char();
 		class zinc::Object* value_DATA = nullptr;
 		bytes_Cargo = objDATA_To_MsbByteArray(sysThreadId, value_DATA);
-		TICKET = new class StemTicket(sysThreadId, new uint16_t(UINT16_MAX), new uint8_t(UINT8_MAX), new uint64_t(UINT64_MAX), new uint64_t(UINT64_MAX), new uint8_t(UINT8_MAX));
+		
 		//zinc::ThreadLogs::generateProgram(std::byte* sysThreadId);
 		//zinc::ThreadLogs::printl(sysThreadId, string);
 		//zinc::ThreadLogs::reInitialiseProgram(sysThreadId, MAX_NUMBER_OF_THREADS_FOR_ACCESS);
 		//zinc::ThreadLogs::terminateProgram(sysThreadId);
 
-		zinc::MutexQue::endByUnlock(sysThreadId, handleId, stdByte);
+		zinc::MutexQue::endByUnlock(sysThreadId, handleId, BYTE);
 		int* tempF0 = msbByteArray_To_valueOfmsbInt(sysThreadId, zinc::MutexQue::generateHandle(sysThreadId));
 		//zinc::MutexQue::generateProgram(sysThreadId);
-		zinc::MutexQue::reInitialiseHandle(sysThreadId, handleId, stdByte);
-		zinc::MutexQue::startByLock(sysThreadId, handleId, stdByte);
+		zinc::MutexQue::reInitialiseHandle(sysThreadId, handleId, BYTE);
+		zinc::MutexQue::startByLock(sysThreadId, handleId, BYTE);
 		zinc::MutexQue::terminateProgram(sysThreadId, handleId);
-/*
+
 		std::byte* tempC0 = zinc::LaunchQue::generateHandle(sysThreadId);
 		//zinc::LaunchQue::generateProgram(sysThreadId);
-		std::byte* tempC1 = zinc::LaunchQue::get_coreIdTolaunch(sysThreadId, stdByte, stdByte);
-		bool tempC2 = zinc::LaunchQue::get_FlagSTATEisActive(sysThreadId, stdByte, stdByte);
-		bool tempC3 = zinc::LaunchQue::get_FlagSTATEofConcurrentCore(sysThreadId, stdByte, stdByte);
-		bool tempC4 = zinc::LaunchQue::get_FlagisIdle(sysThreadId, stdByte, stdByte);
-		bool tempC5 = zinc::LaunchQue::get_FlagSTATEofThreadToLaunch(sysThreadId, stdByte, stdByte);
-		zinc::LaunchQue::reInitialiseHandle(sysThreadId, stdByte, stdByte);
-		zinc::LaunchQue::set_FlagSTATEofConcurrentCore(sysThreadId, stdByte, stdByte, boolValue);
+		std::byte* tempC1 = zinc::LaunchQue::get_coreIdTolaunch(sysThreadId, BYTE, BYTE);
+		bool tempC2 = zinc::LaunchQue::get_FlagSTATEisActive(sysThreadId, BYTE, BYTE);
+		bool tempC3 = zinc::LaunchQue::get_FlagSTATEofConcurrentCore(sysThreadId, BYTE, BYTE);
+		bool tempC4 = zinc::LaunchQue::get_FlagisIdle(sysThreadId, BYTE, BYTE);
+		bool tempC5 = zinc::LaunchQue::get_FlagSTATEofThreadToLaunch(sysThreadId, BYTE, BYTE);
+		zinc::LaunchQue::reInitialiseHandle(sysThreadId, BYTE, BYTE);
+		zinc::LaunchQue::set_FlagSTATEofConcurrentCore(sysThreadId, BYTE, BYTE, boolValue);
 		zinc::LaunchQue::terminateProgaram(sysThreadId);
-		zinc::LaunchQue::threadRequestlaunch(sysThreadId, stdByte, stdByte);
-		zinc::LaunchQue::threadEnd(sysThreadId, stdByte, stdByte);
-*/
+		zinc::LaunchQue::threadRequestlaunch(sysThreadId, BYTE, BYTE);
+		zinc::LaunchQue::threadEnd(sysThreadId, BYTE, BYTE);
+
 		std::byte* tempD0 = zinc::Stemisphore::generateHandle(sysThreadId);
 		//zinc::SystemBusses::generateProgram(sysThreadId);
-		zinc::Stemisphore::load(sysThreadId, stdByte, *TICKET, bytes_Cargo);
-		zinc::Stemisphore::reInitialiseHandle(sysThreadId, stdByte, praiseId);
-		unsigned char* tempD2 = zinc::Stemisphore::unload(sysThreadId, stdByte, *TICKET);
+		zinc::Stemisphore::load(sysThreadId, BYTE, TICKET, bytes_Cargo);
+		zinc::Stemisphore::reInitialiseHandle(sysThreadId, BYTE, praiseId);
+		unsigned char* tempD2 = zinc::Stemisphore::unload(sysThreadId, BYTE, TICKET);
 		zinc::Stemisphore::terminateProgram(sysThreadId);
 
-/*
 		std::byte* tempE0 = zinc::Epicentre::gernerateHandle(sysThreadId);
-		zinc::Epicentre::generateProgram(sysThreadId);
-		unsigned char* tempE1 = zinc::Epicentre::get_Output(sysThreadId, stdByte, praiseId);
-		bool tempE2 = zinc::Epicentre::get_FLAG_isINITIALISED(sysThreadId, stdByte);
-		bool tempE4 = zinc::Epicentre::get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, stdByte);
-		bool tempE5 = zinc::Epicentre::get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, stdByte);
-		unsigned char* tempE6 = zinc::Epicentre::get_MetaData_PraiseEventId(sysThreadId, stdByte);
-		zinc::Epicentre::set_InputItemsFor_praise0(sysThreadId, stdByte, praiseId, bytes_Double, bytes_Double);
-		zinc::Epicentre::set_InputItemsFor_praise1(sysThreadId, stdByte, praiseId, bytes_Double, bytes_Double);
-		zinc::Epicentre::set_InputItemsFor_praise2(sysThreadId, stdByte, praiseId, bytes_Double, bytes_Double);
-		zinc::Epicentre::set_InputItemsFor_praise3(sysThreadId, stdByte, praiseId, bytes_Double, bytes_Double);
-		zinc::Epicentre::set_MetaData_PraiseEventId(sysThreadId, stdByte, praiseId);
-		zinc::Epicentre::reInitialiseHandle(sysThreadId, stdByte, stdByte, stdByte);
+		//zinc::Epicentre::generateProgram(sysThreadId);
+		unsigned char* tempE1 = zinc::Epicentre::get_Output(sysThreadId, BYTE, praiseId);
+		bool tempE2 = zinc::Epicentre::get_FLAG_isINITIALISED(sysThreadId, BYTE);
+		bool tempE4 = zinc::Epicentre::get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);
+		bool tempE5 = zinc::Epicentre::get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);
+		unsigned char* tempE6 = zinc::Epicentre::get_MetaData_PraiseEventId(sysThreadId, BYTE);
+		zinc::Epicentre::set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
+		zinc::Epicentre::set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
+		zinc::Epicentre::set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
+		zinc::Epicentre::set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
+		zinc::Epicentre::set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);
+		zinc::Epicentre::reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);
 		zinc::Epicentre::terminateProgram(sysThreadId);
-		*/
 }
 	std::array<bool, 1> zinc::SoothCute::zinc_SoothCute_stat_REG_get_array_of_isMemberFunctionINSTANTIATED(std::byte* sysThreadId) {
 		return stat_REG_ptr_CLIB_SoothCute_array_of_array_of_isMemberFunctionINSTANTIATED;
@@ -111,28 +111,28 @@
 		int* temp;
 		temp = new int();
 		std::memcpy(&temp, bytes_Array, sizeof(int));
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << "  :: <= std::byte* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_MsbStdByte(sysThreadId)." << std::endl;
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << "  :: <= std::byte* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_MsbBYTE(sysThreadId)." << std::endl;
 		return temp;
 	}
 	double* zinc::SoothCute::msbByteArray_To_valueOfmsbDouble(std::byte* sysThreadId, unsigned char* bytes_Array) {
 		double* temp;
 		temp = new double();
 		std::memcpy(&temp, bytes_Array, sizeof(double));
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << "  :: <= std::byte* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_MsbStdByte(sysThreadId)." << std::endl;
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << "  :: <= std::byte* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_MsbBYTE(sysThreadId)." << std::endl;
 		return temp;
 	}
 	std::byte* zinc::SoothCute::msbByteArray_To_valueOfMsbStdByte(std::byte* sysThreadId, unsigned char* bytes_Array) {
 		std::byte* temp;
 		temp = new std::byte();
 		std::memcpy(&temp, bytes_Array, sizeof(std::byte));
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << "  :: <= std::byte* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_MsbStdByte(sysThreadId)." << std::endl;
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << "  :: <= std::byte* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_MsbBYTE(sysThreadId)." << std::endl;
 		return temp;
 	}
 	uint64_t* zinc::SoothCute::msbByteArray_To_valueOfmsbunsignedLongLong(std::byte* sysThreadId, unsigned char* bytes_Array) {
 		uint64_t* temp;
 		temp = new uint64_t();
 		std::memcpy(&temp, bytes_Array, sizeof(uint64_t));
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << "  :: <= std::byte* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_MsbStdByte(sysThreadId)." << std::endl;
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << "  :: <= std::byte* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_MsbBYTE(sysThreadId)." << std::endl;
 		return temp;
 	}
 	unsigned char* zinc::SoothCute::objDATA_To_MsbByteArray(std::byte* sysThreadId, class zinc::Object* DATA) {

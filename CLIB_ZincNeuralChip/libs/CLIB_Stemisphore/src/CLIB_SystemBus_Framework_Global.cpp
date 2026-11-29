@@ -1,4 +1,5 @@
 #include "../include/CLIB_SystemBus_Framework_Global.h"
+#include "independent/CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA_CLASS_StemTicket.h"
 #include <cfloat>
 #include <climits>
 #include <cmath>
@@ -36,6 +37,29 @@
         }
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= int* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_Bool_To_Int(sysThreadId)." << std::endl;
         return temp;
+    }
+
+    zinc::StemTicket* zinc::CLIB_SystemBus_Framework_Global::stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_MsbByteArray_To_STRUCT_StemTicket(std::byte* sysThreadId, unsigned char* byteArray_StemTicket) {
+        StemTicket* ticket = new StemTicket(reinterpret_cast<std::byte*>(std::byte{0xFF}), reinterpret_cast<uint16_t*>(INT16_MAX), reinterpret_cast<uint8_t*>(INT8_MAX), reinterpret_cast<uint64_t*>(INT64_MAX), reinterpret_cast<uint64_t*>(INT64_MAX), new uint8_t(INT8_MAX));
+        auto* listOfObject = new std::list<Object*>();
+        listOfObject->resize(1);
+        listOfObject->assign(0, (Object*)byteArray_StemTicket);
+        auto objObject = listOfObject->begin();
+        std::advance(objObject, 0);
+        ticket->set_busId(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt16(sysThreadId, reinterpret_cast<unsigned char*>(reinterpret_cast<uint16_t*>(*objObject))));
+        objObject = listOfObject->begin();
+        std::advance(objObject, 1);
+        ticket->set_Arrival_AccessId(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt8(sysThreadId, reinterpret_cast<unsigned char*>(reinterpret_cast<uint8_t*>(*objObject))));
+        objObject = listOfObject->begin();
+        std::advance(objObject, 4);
+        ticket->set_Arrival_JunctionId(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt64(sysThreadId, reinterpret_cast<unsigned char*>(reinterpret_cast<uint64_t*>(*objObject))));
+        objObject = listOfObject->begin();
+        std::advance(objObject, 2);
+        ticket->set_Departure_JunctionId(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt64(sysThreadId, reinterpret_cast<unsigned char*>(reinterpret_cast<uint64_t*>(*objObject))));
+        objObject = listOfObject->begin();
+        std::advance(objObject, 3);
+        ticket->set_Departure_AccessId(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt8(sysThreadId, reinterpret_cast<unsigned char*>(reinterpret_cast<uint8_t*>(*objObject))));
+        return ticket;
     }
     class zinc::Object* zinc::CLIB_SystemBus_Framework_Global::stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_MsbByteArray_To_VUALUEofOBJ(std::byte* sysThreadId, unsigned char* byteArray_DATA) {
         return reinterpret_cast<zinc::Object*>(byteArray_DATA);
@@ -78,6 +102,26 @@
     unsigned char* zinc::CLIB_SystemBus_Framework_Global::stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_VUALUEofOBJ_To_MsbByteArray(std::byte* sysThreadId, class zinc::Object* DATA) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= unsigned char* : stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_VUALUEofOBJ_To_MsbByteArray(sysThreadId)." << std::endl;
         return reinterpret_cast<unsigned char*>(DATA);
+    }
+    unsigned char* zinc::CLIB_SystemBus_Framework_Global::stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_STRUCT_StemTicket_To_MsbByteArray(std::byte* sysThreadId, zinc::StemTicket* StemTicket) {
+        std::list<unsigned char*>* listOfObject = new std::list<unsigned char*>();
+        listOfObject->resize(5);
+        auto temp = listOfObject->begin();
+        std::advance(temp, 0);
+        *temp = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(sysThreadId, StemTicket->get_busId(sysThreadId));
+        temp = listOfObject->begin();
+        std::advance(temp, 1);
+        *temp = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt8_To_MsbByteArray(sysThreadId, StemTicket->get_Departure_AccessId(sysThreadId));
+        temp = listOfObject->begin();
+        std::advance(temp, 2);
+        *temp = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, StemTicket->get_Departure_JunctionId(sysThreadId));
+        temp = listOfObject->begin();
+        std::advance(temp, 3);
+        *temp = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, StemTicket->get_Arrival_JunctionId(sysThreadId));
+        temp = listOfObject->begin();
+        std::advance(temp, 4);
+        *temp = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt8_To_MsbByteArray(sysThreadId, StemTicket->get_Arrival_AccessId(sysThreadId));
+        return reinterpret_cast<unsigned char*>(reinterpret_cast<class Object*>(listOfObject));
     }
     unsigned char* zinc::CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbBool_to_MsbByteArray(std::byte* sysThreadId, bool newValue_Bool) {
         unsigned char* buffer = nullptr;
@@ -224,7 +268,6 @@
         stat_REG_CLIB_SystemBus_Framework_Global_NUMBER_OF_BUSSES = new uint16_t(std::pow((*reinterpret_cast<double*>(zinc::CLIB_SystemBus_Framework_Global::stat_REG_get_CLIB_SystemBus_Framework_Global_MAX_NUMBER_OF_JUNCTIONS(sysThreadId)) / 2.0), 2) - (*reinterpret_cast<double*>(zinc::CLIB_SystemBus_Framework_Global::stat_REG_get_CLIB_SystemBus_Framework_Global_MAX_NUMBER_OF_JUNCTIONS(sysThreadId)) / 2.0));;
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_SystemBus_Framework_Global : stat_REG_boot3_INITIALISE_CLIB_SystemBus_Framework_Global_NUMBER_OF_BUSSES(sysThreadId)." << std::endl;
     }
-
     void zinc::CLIB_SystemBus_Framework_Global::stat_REG_boot3_INITIALISE_CLIB_SystemBus_Framework_Global_MAX_NUMBER_OF_JUNCTIONS(std::byte* sysThreadId) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_SystemBus_Framework_Global : stat_REG_boot3_INITIALISE_CLIB_SystemBus_Framework_Global_MAX_NUMBER_OF_JUNCTIONS(sysThreadId)." << std::endl;
         *stat_REG_CLIB_SystemBus_Framework_Global_MAX_NUMBER_OF_JUNCTIONS = UINT64_MAX;
