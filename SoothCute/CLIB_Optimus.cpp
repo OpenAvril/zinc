@@ -33,6 +33,7 @@
 	void zinc::SoothCute::zinc_SoothCute_PhoenixPrime(std::byte* sysThreadId) {
 		auto BYTE = new std::byte{0x00};
 		auto SHORT = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(sysThreadId, new uint16_t(INT16_MAX));
+		auto INT = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(sysThreadId, new uint16_t(INT16_MIN));
 		auto ULLONG = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(INT64_MAX));
 		auto ticket = new class StemTicket(sysThreadId, new uint16_t(UINT16_MAX), new uint8_t(UINT8_MAX), new uint64_t(UINT64_MAX), new uint64_t(UINT64_MAX), new uint8_t(UINT8_MAX));
 		auto TICKET = CLIB_SystemBus_Framework_Global::stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_STRUCT_StemTicket_To_MsbByteArray(sysThreadId, ticket);
@@ -79,10 +80,9 @@
 
 		std::byte* tempD0 = zinc::Stemisphore::generateHandle(sysThreadId);
 		//zinc::SystemBusses::generateProgram(sysThreadId);
-		zinc::Stemisphore::load(sysThreadId, BYTE, TICKET, bytes_Cargo);
-		unsigned char* tempD1 = zinc::Stemisphore::generateBusTicket(BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE);
-		zinc::Stemisphore::reInitialiseHandle(sysThreadId, BYTE, praiseId);
-		unsigned char* tempD2 = zinc::Stemisphore::unload(sysThreadId, BYTE, TICKET);
+		zinc::Stemisphore::load(sysThreadId, BYTE, INT, BYTE, ULLONG, ULLONG, BYTE, bytes_Cargo);
+		zinc::Stemisphore::reInitialiseHandle(sysThreadId, BYTE, ULLONG, ULLONG);
+		unsigned char* tempD2 = zinc::Stemisphore::unload(sysThreadId, BYTE, INT, BYTE, ULLONG, ULLONG, BYTE);
 		zinc::Stemisphore::terminateProgram(sysThreadId);
 
 		std::byte* tempE0 = zinc::Epicentre::gernerateHandle(sysThreadId);

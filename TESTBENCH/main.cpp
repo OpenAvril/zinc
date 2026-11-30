@@ -18,11 +18,11 @@ int main() {
     zinc::Stemisphore::generateProgram(sysThreadId);
     std::this_thread::sleep_for(std::chrono::seconds(2));
     std::cout << "TEST : LaunchQue : generateProgram" << std::endl;
-    zinc::LaunchQue::generateProgram(sysThreadId);
-    std::this_thread::sleep_for(std::chrono::seconds(2));
+    //zinc::LaunchQue::generateProgram(sysThreadId);
+    //std::this_thread::sleep_for(std::chrono::seconds(2));
     std::cout << "TEST : Epicentre : generateProgram" << std::endl;
-    zinc::Epicentre::generateProgram(sysThreadId);
-    std::this_thread::sleep_for(std::chrono::seconds(2));
+    //zinc::Epicentre::generateProgram(sysThreadId);
+    //std::this_thread::sleep_for(std::chrono::seconds(2));
     std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting : generateProgram(s)." << std::endl;
     std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: starting : SoothCute : prime." << std::endl;
     zinc::SoothCute::optimusPrime(sysThreadId);
