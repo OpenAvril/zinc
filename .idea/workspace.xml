@@ -32,9 +32,9 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2fb33d3f-99ba-4f2a-b0ec-fe17b1bccdcf" name="Changes" comment="DEVELOPMENT_2026_11_30_1402 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_30_1402.&#10; - zinc_mutex_que v1.5.2.&#10; - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10; - zinc_launch_que v1.5.2.&#10; - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;IMPLEMENTED:&#10; - boot - generateProgram();&#10; - public global for static mangle converts.&#10;   - zinc_mutex_que v1.5.2.&#10;   - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;     - Ticket class mangler, Java &lt;=&gt; C++.&#10;     - DATA: isNewDataReadyForInput.&#10;     - DATA: isNewDataReadyForOutput.&#10;   - zinc_launch_que v1.5.2.&#10;   - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;TODO:&#10; - TEST-BENCH of zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;   - generateProgram() PASS&#10;   - generateHandle() PASS&#10;   - load() ERROR&#10; &#10;---&#10;---">
+    <list default="true" id="2fb33d3f-99ba-4f2a-b0ec-fe17b1bccdcf" name="Changes" comment="DEVELOPMENT_2026_11_30_1428 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_30_1428.&#10; - zinc_mutex_que v1.5.2.&#10; - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10; - zinc_launch_que v1.5.2.&#10; - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;IMPLEMENTED:&#10; - boot - generateProgram();&#10; - public global for static mangle converts.&#10;   - zinc_mutex_que v1.5.2.&#10;   - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;     - Ticket class mangler, Java &lt;=&gt; C++.&#10;     - DATA: isNewDataReadyForInput.&#10;     - DATA: isNewDataReadyForOutput.&#10;   - zinc_launch_que v1.5.2.&#10;   - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;TODO:&#10; - TEST-BENCH of zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;   - generateProgram() PASS&#10;   - generateHandle() PASS&#10;   - reInitialiseHandle() ERROR&#10;   - load() ERROR&#10; &#10;---&#10;---">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus_Framework_Global.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus_Framework_Global.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/TESTBENCH/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/TESTBENCH/main.cpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -71,61 +71,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.4265749529817437E-15" />
-      <entry key="MS500" value="0.0011939846461836603" />
-      <entry key="S2" value="0.18588728551533157" />
-      <entry key="S5" value="0.5101523296242289" />
-      <entry key="S10" value="0.714249486961124" />
-      <entry key="S30" value="0.8938884224347756" />
-      <entry key="S60" value="0.9454607312192073" />
-      <entry key="M2" value="0.9777547961327839" />
-      <entry key="M5" value="1.5223713929474205" />
-      <entry key="M10" value="5.355596657944455" />
-      <entry key="M15" value="12.845892176840847" />
-      <entry key="M30" value="46.65759960005691" />
-      <entry key="H1" value="126.60509959795935" />
-      <entry key="H2" value="276.3301986317311" />
-      <entry key="H4" value="503.5095313281157" />
-      <entry key="D1" value="1442.4637427427629" />
-      <entry key="W1" value="2090.018754193632" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.2545768875518423E-178" />
+      <entry key="S2" value="3.346758080401673E-45" />
+      <entry key="S5" value="1.6212490262530381E-18" />
+      <entry key="S10" value="1.273282775449118E-9" />
+      <entry key="S30" value="0.0010839957709794692" />
+      <entry key="S60" value="0.03384115656997072" />
+      <entry key="M2" value="0.2984510005100527" />
+      <entry key="M5" value="3.8896333706799666" />
+      <entry key="M10" value="13.390424921961111" />
+      <entry key="M15" value="21.938888390417127" />
+      <entry key="M30" value="47.35740998720594" />
+      <entry key="H1" value="112.01817572547004" />
+      <entry key="H2" value="252.9021139130123" />
+      <entry key="H4" value="484.7347881904476" />
+      <entry key="D1" value="1461.1420177086993" />
+      <entry key="W1" value="2137.4580019262817" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000008838827" />
-      <entry key="S2" value="1.008245126974398" />
-      <entry key="S5" value="1.2611659825379045" />
-      <entry key="S10" value="1.8705360605444779" />
-      <entry key="S30" value="2.978375852419419" />
-      <entry key="S60" value="3.434993217831007" />
-      <entry key="M2" value="3.70423782842352" />
-      <entry key="M5" value="4.225115525961053" />
-      <entry key="M10" value="6.708065436964841" />
-      <entry key="M15" value="10.31807689866224" />
-      <entry key="M30" value="21.12395046058217" />
-      <entry key="H1" value="39.364039349405374" />
-      <entry key="H2" value="72.47300062385729" />
-      <entry key="H4" value="128.07942972952054" />
-      <entry key="D1" value="379.63825461702345" />
-      <entry key="W1" value="558.1097605710822" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000000011595" />
+      <entry key="S30" value="1.000105652157901" />
+      <entry key="S60" value="1.0121776666166404" />
+      <entry key="M2" value="1.2257714960985011" />
+      <entry key="M5" value="3.11140095393248" />
+      <entry key="M10" value="6.178054232885129" />
+      <entry key="M15" value="8.719119882487213" />
+      <entry key="M30" value="16.671729445480246" />
+      <entry key="H1" value="33.55682702889893" />
+      <entry key="H2" value="66.58605670505787" />
+      <entry key="H4" value="123.64596024653235" />
+      <entry key="D1" value="384.1421050188136" />
+      <entry key="W1" value="570.1002023566242" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="3.2438618508293473E-4" />
-      <entry key="MS500" value="0.20149646785986794" />
-      <entry key="S2" value="0.849629358590294" />
-      <entry key="S5" value="1.549447137235563" />
-      <entry key="S10" value="2.3822885219710135" />
-      <entry key="S30" value="3.7459397665273286" />
-      <entry key="S60" value="4.304734180679479" />
-      <entry key="M2" value="4.64038293917462" />
-      <entry key="M5" value="5.727602674510297" />
-      <entry key="M10" value="12.043539365454325" />
-      <entry key="M15" value="23.13866975732491" />
-      <entry key="M30" value="67.74688125544074" />
-      <entry key="H1" value="165.9284019982308" />
-      <entry key="H2" value="348.76069072708503" />
-      <entry key="H4" value="631.5490237948046" />
-      <entry key="D1" value="1822.0785028757884" />
-      <entry key="W1" value="2648.123300617581" />
+      <entry key="MS100" value="1.2732907572467336E-20" />
+      <entry key="MS500" value="1.0495074294958563E-4" />
+      <entry key="S2" value="0.10121534955756334" />
+      <entry key="S5" value="0.4000355170207379" />
+      <entry key="S10" value="0.6324836113519107" />
+      <entry key="S30" value="0.8595732717942633" />
+      <entry key="S60" value="0.9723185275993945" />
+      <entry key="M2" value="1.4835589669510099" />
+      <entry key="M5" value="6.967820616460471" />
+      <entry key="M10" value="19.53621301921144" />
+      <entry key="M15" value="30.627954652857838" />
+      <entry key="M30" value="64.00000405673735" />
+      <entry key="H1" value="145.54170588991448" />
+      <entry key="H2" value="319.45074966040437" />
+      <entry key="H4" value="608.3432841537682" />
+      <entry key="D1" value="1845.2606739427779" />
+      <entry key="W1" value="2707.5529317057126" />
     </decayedShown>
   </component>
   <component name="ProjectApplicationVersion">
@@ -300,7 +300,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="DEVELOPMENT_2026_11_14_1713, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;BUILT: DEVELOPMENT_2026_11_14_1713.&#10;   - LIBRARIES:&#10;     - zinc_mutex_que v1.2.1.&#10;     - zinc_launch_que v1.2.1.&#10;     - zinc_stemisphore v1.2.1.&#10;PHASE: Design, Implementation, **Testing**, *Review*.&#10;&#10;IMPLEMENTED:&#10;   - LIBRARIES:&#10;     - zinc_mutex_que v1.2.1.&#10;       - gernerateProgram();&#10;       - generateHandle();&#10;     - zinc_launch_que v1.2.1.&#10;       - gernerateProgram();&#10;       - generateHandle();&#10;     - zinc_stemisphore v1.2.1.&#10;       - gernerateProgram();&#10;       - generateHandle();&#10;TODO:&#10; - zinc_stemisphore v1.2.1.&#10;   - generateHandle();&#10; - zinc_epicentre v1.2.1.&#10;&#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_11_14_1713, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;BUILT: DEVELOPMENT_2026_11_14_1713.&#10;   - LIBRARIES:&#10;     - zinc_mutex_que v1.2.1.&#10;     - zinc_launch_que v1.2.1.&#10;     - zinc_stemisphore v1.2.1.&#10;PHASE: Design, Implementation, **Testing**, *Review*.&#10;&#10;IMPLEMENTED:&#10;   - LIBRARIES:&#10;     - zinc_mutex_que v1.2.1.&#10;       - gernerateProgram();&#10;       - generateHandle();&#10;     - zinc_launch_que v1.2.1.&#10;       - gernerateProgram();&#10;       - generateHandle();&#10;     - zinc_stemisphore v1.2.1.&#10;       - gernerateProgram();&#10;       - generateHandle();&#10;TODO:&#10; - zinc_stemisphore v1.2.1.&#10;   - generatereInitialiseHandle();&#10; - zinc_epicentre v1.2.1.&#10;&#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_11_18_1012, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;BUILT: DEVELOPMENT_2026_11_18_1012.&#10;   - LIBRARIES:&#10;     - zinc_mutex_que v1.2.1.&#10;     - zinc_launch_que v1.2.1.&#10;     - UNDER DEVELOPMENT zinc_stemisphore v1.2.1.&#10;PHASE: Design, Implementation, **Testing**, *Review*.&#10;&#10;IMPLEMENTED:&#10;   - LIBRARIES:&#10;     - zinc_mutex_que v1.2.1.&#10;       - gernerateProgram();&#10;       - generateHandle();&#10;     - zinc_launch_que v1.2.1.&#10;       - gernerateProgram();&#10;       - generateHandle();&#10;     - UNDER DEVELOPMENT zinc_stemisphore v1.2.1.&#10;       - gernerateProgram();&#10;       - generateHandle();&#10;TODO:&#10; - UNDER DEVELOPMENT zinc_stemisphore v1.2.1.&#10;   - generatereInitialiseHandle();&#10; - UNDER DEVELOPMENT zinc_epicentre v1.2.1.&#10;&#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_11_18_1107, &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;BUILT: DEVELOPMENT_2026_11_18_1107.&#10;   - LIBRARIES:&#10;     - zinc_mutex_que v1.2.1.&#10;     - zinc_launch_que v1.2.1.&#10;     - UNDER DEVELOPMENT zinc_stemisphore v1.2.1.&#10;PHASE: Design, Implementation, **Testing**, *Review*.&#10;&#10;IMPLEMENTED:&#10;   - LIBRARIES:&#10;     - zinc_mutex_que v1.2.1.&#10;       - gernerateProgram();&#10;       - generateHandle();&#10;     - zinc_launch_que v1.2.1.&#10;       - gernerateProgram();&#10;       - generateHandle();&#10;     - UNDER DEVELOPMENT zinc_stemisphore v1.2.1.&#10;       - gernerateProgram();&#10;       - generateHandle();&#10;TODO:&#10; - UNDER DEVELOPMENT zinc_stemisphore v1.2.1.&#10;   - generatereInitialiseHandle();&#10; - UNDER DEVELOPMENT zinc_epicentre v1.2.1.&#10;&#10;---&#10;---" />
@@ -325,7 +324,8 @@
     <MESSAGE value="DEVELOPMENT_2026_11_29_2044 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_29_2044.&#10; - zinc_mutex_que v1.5.2.&#10; - zinc_stemisphore, v-1.5.2. **UNDER DEVELOPMENT**&#10; - zinc_launch_que v1.5.2.&#10; - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;IMPLEMENTED:&#10; - boot - generateProgram();&#10; - public global for static mangle converts.&#10;   - zinc_mutex_que v1.5.2.&#10;   - zinc_stemisphore, v-1.5.2. **UNDER DEVELOPMENT**&#10;   - zinc_launch_que v1.5.2.&#10;   - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;TODO:&#10; - zinc_stemisphore, v-1.5.2.&#10;   - DATA: isNewDataReadyForInput.&#10;   - DATA: isNewDataReadyForOutput.&#10; - TEST-BENCH of **UNDER DEVELOPMENT**&#10; &#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_11_230_1315 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_230_1315.&#10; - zinc_mutex_que v1.5.2.&#10; - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10; - zinc_launch_que v1.5.2.&#10; - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;IMPLEMENTED:&#10; - boot - generateProgram();&#10; - public global for static mangle converts.&#10;   - zinc_mutex_que v1.5.2.&#10;   - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;     - Ticket class mangler, Java &lt;=&gt; C++.&#10;     - DATA: isNewDataReadyForInput.&#10;     - DATA: isNewDataReadyForOutput.&#10;   - zinc_launch_que v1.5.2.&#10;   - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;TODO:&#10; - TEST-BENCH of **UNDER DEVELOPMENT**&#10; &#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_11_30_1402 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_30_1402.&#10; - zinc_mutex_que v1.5.2.&#10; - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10; - zinc_launch_que v1.5.2.&#10; - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;IMPLEMENTED:&#10; - boot - generateProgram();&#10; - public global for static mangle converts.&#10;   - zinc_mutex_que v1.5.2.&#10;   - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;     - Ticket class mangler, Java &lt;=&gt; C++.&#10;     - DATA: isNewDataReadyForInput.&#10;     - DATA: isNewDataReadyForOutput.&#10;   - zinc_launch_que v1.5.2.&#10;   - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;TODO:&#10; - TEST-BENCH of zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;   - generateProgram() PASS&#10;   - generateHandle() PASS&#10;   - load() ERROR&#10; &#10;---&#10;---" />
-    <option name="LAST_COMMIT_MESSAGE" value="DEVELOPMENT_2026_11_30_1402 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_30_1402.&#10; - zinc_mutex_que v1.5.2.&#10; - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10; - zinc_launch_que v1.5.2.&#10; - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;IMPLEMENTED:&#10; - boot - generateProgram();&#10; - public global for static mangle converts.&#10;   - zinc_mutex_que v1.5.2.&#10;   - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;     - Ticket class mangler, Java &lt;=&gt; C++.&#10;     - DATA: isNewDataReadyForInput.&#10;     - DATA: isNewDataReadyForOutput.&#10;   - zinc_launch_que v1.5.2.&#10;   - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;TODO:&#10; - TEST-BENCH of zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;   - generateProgram() PASS&#10;   - generateHandle() PASS&#10;   - load() ERROR&#10; &#10;---&#10;---" />
+    <MESSAGE value="DEVELOPMENT_2026_11_30_1428 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_30_1428.&#10; - zinc_mutex_que v1.5.2.&#10; - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10; - zinc_launch_que v1.5.2.&#10; - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;IMPLEMENTED:&#10; - boot - generateProgram();&#10; - public global for static mangle converts.&#10;   - zinc_mutex_que v1.5.2.&#10;   - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;     - Ticket class mangler, Java &lt;=&gt; C++.&#10;     - DATA: isNewDataReadyForInput.&#10;     - DATA: isNewDataReadyForOutput.&#10;   - zinc_launch_que v1.5.2.&#10;   - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;TODO:&#10; - TEST-BENCH of zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;   - generateProgram() PASS&#10;   - generateHandle() PASS&#10;   - reInitialiseHandle() ERROR&#10;   - load() ERROR&#10; &#10;---&#10;---" />
+    <option name="LAST_COMMIT_MESSAGE" value="DEVELOPMENT_2026_11_30_1428 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_30_1428.&#10; - zinc_mutex_que v1.5.2.&#10; - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10; - zinc_launch_que v1.5.2.&#10; - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;IMPLEMENTED:&#10; - boot - generateProgram();&#10; - public global for static mangle converts.&#10;   - zinc_mutex_que v1.5.2.&#10;   - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;     - Ticket class mangler, Java &lt;=&gt; C++.&#10;     - DATA: isNewDataReadyForInput.&#10;     - DATA: isNewDataReadyForOutput.&#10;   - zinc_launch_que v1.5.2.&#10;   - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;TODO:&#10; - TEST-BENCH of zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;   - generateProgram() PASS&#10;   - generateHandle() PASS&#10;   - reInitialiseHandle() ERROR&#10;   - load() ERROR&#10; &#10;---&#10;---" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -356,12 +356,12 @@
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus.cpp</url>
-          <line>185</line>
+          <line>201</line>
           <option name="timeStamp" value="10" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus.cpp</url>
-          <line>226</line>
+          <line>242</line>
           <option name="timeStamp" value="12" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">

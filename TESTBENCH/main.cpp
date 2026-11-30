@@ -31,9 +31,17 @@ int main() {
     std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting : SoothCute : prime." << std::endl;
 
     auto handleId = zinc::Stemisphore::generateHandle(sysThreadId);
-
-    zinc::Stemisphore::reInitialiseHandle(sysThreadId, handleId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(2)), CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(2)));
-
+    std::cout << "*****A" << std::endl;
+    std::cout << "*****A" << std::endl;
+    std::cout << "*****A" << std::endl;
+    std::cout << "*****A" << std::endl;
+    std::cout << "*****A" << std::endl;
+    zinc::Stemisphore::reInitialiseHandle(sysThreadId, handleId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(2)), CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(3)));
+    std::cout << "*****B" << std::endl;
+    std::cout << "*****B" << std::endl;
+    std::cout << "*****B" << std::endl;
+    std::cout << "*****B" << std::endl;
+    std::cout << "*****B" << std::endl;
     auto byteList = new std::byte[1028];
     for(int index = 0; index < 1028; ++index) {
         byteList[index] = std::byte{0xFF};
@@ -48,7 +56,11 @@ int main() {
         CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(2)),
         reinterpret_cast<std::byte*>(reinterpret_cast<uint8_t*>(1)),
         DATA);
-
+    std::cout << "*****C" << std::endl;
+    std::cout << "*****C" << std::endl;
+    std::cout << "*****C" << std::endl;
+    std::cout << "*****C" << std::endl;
+    std::cout << "*****C" << std::endl;
     //todo /\ /\ /\
     std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: Main : End!." << std::endl;
     return 0;
