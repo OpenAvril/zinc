@@ -32,10 +32,8 @@ int main() {
 
     auto handleId = zinc::Stemisphore::generateHandle(sysThreadId);
 
-    //zinc::Stemisphore::reInitialiseHandle(sysThreadId, handleId, )
+    zinc::Stemisphore::reInitialiseHandle(sysThreadId, handleId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(2)), CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(2)));
 
-
-    auto ticket = new StemTicket(sysThreadId, reinterpret_cast<uint16_t*>(1), reinterpret_cast<uint8_t*>(1), reinterpret_cast<uint64_t*>(1), reinterpret_cast<uint64_t*>(1), reinterpret_cast<uint8_t*>(1));
     auto byteList = new std::byte[1028];
     for(int index = 0; index < 1028; ++index) {
         byteList[index] = std::byte{0xFF};
@@ -44,11 +42,11 @@ int main() {
     zinc:Stemisphore::load(
         sysThreadId,
         handleId,
-        CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(sysThreadId, ticket->get_busId(sysThreadId)),
-        reinterpret_cast<std::byte*>(ticket->get_busId(sysThreadId)),
-        CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, ticket->get_Departure_JunctionId(sysThreadId)),
-        CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, ticket->get_Arrival_JunctionId(sysThreadId)),
-        reinterpret_cast<std::byte*>(ticket->get_Arrival_AccessId(sysThreadId)),
+        CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(sysThreadId, reinterpret_cast<uint16_t*>(1)),
+        reinterpret_cast<std::byte*>(reinterpret_cast<uint8_t*>(1)),
+        CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(1)),
+        CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(2)),
+        reinterpret_cast<std::byte*>(reinterpret_cast<uint8_t*>(1)),
         DATA);
 
     //todo /\ /\ /\
