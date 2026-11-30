@@ -3,6 +3,7 @@
 #include "../CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/include/CLIB_LaunchQue.h"
 #include "../CLIB_ZincNeuralChip/libs/CLIB_MutexQue/io/include/CLIB_MutexQue.h"
 #include "../CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/include/CLIB_SystemBus.h"
+#include "../CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/include/independent/CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA_CLASS_StemTicket.h"
 #include <iostream>
 #include <thread>
 using namespace zinc;
@@ -28,6 +29,27 @@ int main() {
     zinc::SoothCute::optimusPrime(sysThreadId);
     zinc::SoothCute::optimusPrime(sysThreadId);
     std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting : SoothCute : prime." << std::endl;
+
+    auto handleId = zinc::Stemisphore::generateHandle(sysThreadId);
+
+    //zinc::Stemisphore::reInitialiseHandle(sysThreadId, handleId, )
+
+
+    auto ticket = new StemTicket(sysThreadId, reinterpret_cast<uint16_t*>(1), reinterpret_cast<uint8_t*>(1), reinterpret_cast<uint64_t*>(1), reinterpret_cast<uint64_t*>(1), reinterpret_cast<uint8_t*>(1));
+    auto byteList = new std::byte[1028];
+    for(int index = 0; index < 1028; ++index) {
+        byteList[index] = std::byte{0xFF};
+    }
+    auto DATA = CLIB_SystemBus_Framework_Global::stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_VUALUEofOBJ_To_MsbByteArray(sysThreadId, reinterpret_cast<Object*>(byteList));
+    zinc:Stemisphore::load(
+        sysThreadId,
+        handleId,
+        CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(sysThreadId, ticket->get_busId(sysThreadId)),
+        reinterpret_cast<std::byte*>(ticket->get_busId(sysThreadId)),
+        CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, ticket->get_Departure_JunctionId(sysThreadId)),
+        CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, ticket->get_Arrival_JunctionId(sysThreadId)),
+        reinterpret_cast<std::byte*>(ticket->get_Arrival_AccessId(sysThreadId)),
+        DATA);
 
     //todo /\ /\ /\
     std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: Main : End!." << std::endl;
