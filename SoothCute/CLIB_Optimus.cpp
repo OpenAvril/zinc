@@ -59,7 +59,7 @@
 		//zinc::ThreadLogs::terminateProgram(sysThreadId);
 
 		zinc::MutexQue::endByUnlock(sysThreadId, handleId, BYTE);
-		int* tempF0 = msbByteArray_To_valueOfmsbInt(sysThreadId, zinc::MutexQue::generateHandle(sysThreadId));
+		unsigned char* tempF0 = zinc::MutexQue::generateHandle(sysThreadId);
 		//zinc::MutexQue::generateProgram(sysThreadId);
 		zinc::MutexQue::reInitialiseHandle(sysThreadId, handleId, BYTE);
 		zinc::MutexQue::startByLock(sysThreadId, handleId, BYTE);
@@ -78,11 +78,13 @@
 		zinc::LaunchQue::threadRequestlaunch(sysThreadId, BYTE, BYTE);
 		zinc::LaunchQue::threadEnd(sysThreadId, BYTE, BYTE);
 
-		std::byte* tempD0 = zinc::Stemisphore::generateHandle(sysThreadId);
-		//zinc::SystemBusses::generateProgram(sysThreadId);
-		zinc::Stemisphore::load(sysThreadId, BYTE, INT, BYTE, ULLONG, ULLONG, BYTE, bytes_Cargo);
+		bool tempD0 = zinc::Stemisphore::get_FLAG_isNewDataReadyForInput(sysThreadId, BYTE, SHORT);
+		bool tempD1 = zinc::Stemisphore::get_FLAG_isNewDataReadyForOutput(sysThreadId, BYTE, SHORT);
+		std::byte* tempD2 = zinc::Stemisphore::generateHandle(sysThreadId);
+		//void zinc::Stemisphore::generateProgram(std::byte* sysThreadId);
+		zinc::Stemisphore::load(sysThreadId, BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE, bytes_Cargo);
 		zinc::Stemisphore::reInitialiseHandle(sysThreadId, BYTE, ULLONG, ULLONG);
-		unsigned char* tempD2 = zinc::Stemisphore::unload(sysThreadId, BYTE, INT, BYTE, ULLONG, ULLONG, BYTE);
+		unsigned char* tempD3 = zinc::Stemisphore::unload(sysThreadId, BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE);
 		zinc::Stemisphore::terminateProgram(sysThreadId);
 
 		std::byte* tempE0 = zinc::Epicentre::gernerateHandle(sysThreadId);
