@@ -8,11 +8,11 @@ extern "C" {
     namespace zinc {
         class MutexQue {
         public:
-            static void endByUnlock(std::byte* sysThreadId, unsigned char* handleId, std::byte* byte_ACCESS_ID);
+            static void endByUnlock(std::byte* sysThreadId, unsigned char* handleId, unsigned char* byte_ACCESS_ID);
             static unsigned char* generateHandle(std::byte* sysThreadId);
             static void generateProgram(std::byte* sysThreadId);
             static void reInitialiseHandle(std::byte* sysThreadId, unsigned char* handleId, std::byte* MAX_NUMBER_OF_THREADS_FOR_ACCESS);
-            static void startByLock(std::byte* sysThreadId, unsigned char* handleId, std::byte* byte_ACCESS_ID);
+            static void startByLock(std::byte* sysThreadId, unsigned char* handleId, unsigned char* byte_ACCESS_ID);
             static void terminateProgram(std::byte* sysThreadId, unsigned char* handleId);
         private:
             static void CLIB_MutexQue_App_FUNCT_generate_Program(std::byte* sysThreadId);

@@ -58,11 +58,11 @@
 		//zinc::ThreadLogs::reInitialiseProgram(sysThreadId, MAX_NUMBER_OF_THREADS_FOR_ACCESS);
 		//zinc::ThreadLogs::terminateProgram(sysThreadId);
 
-		zinc::MutexQue::endByUnlock(sysThreadId, handleId, BYTE);
+		zinc::MutexQue::endByUnlock(sysThreadId, handleId, ULLONG);
 		unsigned char* tempF0 = zinc::MutexQue::generateHandle(sysThreadId);
 		//zinc::MutexQue::generateProgram(sysThreadId);
 		zinc::MutexQue::reInitialiseHandle(sysThreadId, handleId, BYTE);
-		zinc::MutexQue::startByLock(sysThreadId, handleId, BYTE);
+		zinc::MutexQue::startByLock(sysThreadId, handleId, ULLONG);
 		zinc::MutexQue::terminateProgram(sysThreadId, handleId);
 
 		std::byte* tempC0 = zinc::LaunchQue::generateHandle(sysThreadId);

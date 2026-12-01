@@ -6,7 +6,7 @@
     std::array<bool,2>* zinc::CLIB_MutexQue_Framework_Global::stat_REG_CONST_CLIB_MutexQue_2bitFLAG_IDLE;
     std::array<bool,2>* zinc::CLIB_MutexQue_Framework_Global::stat_REG_CONST_CLIB_MutexQue_2bitFLAG_WAIT;
     std::array<bool,2>* zinc::CLIB_MutexQue_Framework_Global::stat_REG_CONST_CLIB_MutexQue_2bitFLAG_WRITE;
-    uint8_t* zinc::CLIB_MutexQue_Framework_Global::stat_REG_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID;
+    uint64_t* zinc::CLIB_MutexQue_Framework_Global::stat_REG_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID;
 // public.
     zinc::CLIB_MutexQue_Framework_Global::CLIB_MutexQue_Framework_Global(std::byte* sysThreadId) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: entered LIB :: CLIB : CLIB_MutexQue_Global : CLIB_MutexQue_Global(sysThreadId)" << std::endl;
@@ -50,13 +50,13 @@
         stat_REG_boot3_INITIALISE_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(sysThreadId);
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting LIB :: CLIB : CLIB_MutexQue_Global : dyn_REG_boot3_INITIALISE_CLIB_MutexQue_Global(sysThreadId)" << std::endl;
     }
-    void zinc::CLIB_MutexQue_Framework_Global::dyn_REG_boot3_REINITIALISE_CLIB_MutexQue_Global_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(std::byte* sysThreadId, uint8_t* MAX_NUMBER_OF_THREADS_FOR_ACCESS) {
+    void zinc::CLIB_MutexQue_Framework_Global::dyn_REG_boot3_REINITIALISE_CLIB_MutexQue_Global_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(std::byte* sysThreadId, uint64_t* MAX_NUMBER_OF_THREADS_FOR_ACCESS) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: entered LIB :: CLIB : CLIB_MutexQue_Global : dyn_REG_boot3_REINITIALISE_CLIB_MutexQue_Global_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(sysThreadId)" << std::endl;
         stat_REG_set_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(sysThreadId, *MAX_NUMBER_OF_THREADS_FOR_ACCESS);
         stat_REG_boot3_INITIALISE_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(sysThreadId);
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting LIB :: CLIB : CLIB_MutexQue_Global : dyn_REG_boot3_REINITIALISE_CLIB_MutexQue_Global_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(sysThreadId)" << std::endl;
     }
-    void zinc::CLIB_MutexQue_Framework_Global::dyn_REG_set_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(std::byte* sysThreadId, uint8_t* MAX_NUMBER_OF_THREADS_FOR_ACCESS) {
+    void zinc::CLIB_MutexQue_Framework_Global::dyn_REG_set_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(std::byte* sysThreadId, uint64_t* MAX_NUMBER_OF_THREADS_FOR_ACCESS) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: => std::uint64_t* : dyn_REG_set_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(sysThreadId)" << std::endl;
         stat_REG_set_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(sysThreadId, *MAX_NUMBER_OF_THREADS_FOR_ACCESS);
     }
@@ -72,7 +72,7 @@
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: <= CONST : stat_REG_get_ptr_CONST_CLIB_MutexQue_2bitFLAG_WRITE(sysThreadId)" << std::endl;
         return pr_stat_REG_get_ptr_CONST_CLIB_MutexQue_2bitFLAG_WRITE(sysThreadId);
     }
-    uint8_t* zinc::CLIB_MutexQue_Framework_Global::stat_REG_get_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(std::byte* sysThreadId) {
+    uint64_t* zinc::CLIB_MutexQue_Framework_Global::stat_REG_get_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(std::byte* sysThreadId) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: <= std::byte : stat_REG_get_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(sysThreadId)" << std::endl;
         return pr_stat_REG_get_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(sysThreadId);
     }
@@ -127,9 +127,9 @@
         std::memcpy(buffer, &newValue_stdbyte, sizeof(int));
         return buffer;
     }
-    unsigned char* zinc::CLIB_MutexQue_Framework_Global::stat_CONVERT_CLIB_MutexQue_Framework_Global_VUALUEofMsbStdByteOf_uint8_t_To_MsbUnsignedLongLong_In_ByteArray(std::byte* sysThreadId, std::byte* newValue_stdbyte) {
+    unsigned char* zinc::CLIB_MutexQue_Framework_Global::stat_CONVERT_CLIB_MutexQue_Framework_Global_VUALUEofMsbStdByteOf_uint64_t_To_MsbUnsignedLongLong_In_ByteArray(std::byte* sysThreadId, std::byte* newValue_stdbyte) {
         auto ULL = new uint64_t();
-        auto temp = std::to_integer<uint8_t>(*newValue_stdbyte);
+        auto temp = std::to_integer<uint64_t>(*newValue_stdbyte);
         *ULL = temp;
         return reinterpret_cast<unsigned char*>(ULL);
     }
@@ -137,9 +137,9 @@
     uint64_t* zinc::CLIB_MutexQue_Framework_Global::stat_CONVERT_CLIB_MutexQue_Framework_Global_VUALUEofMsbStdByte_To_MsbUnsignedLongLong(std::byte* sysThreadId, std::byte* newValue_stdbyte) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= uint64_t* : stat_CONVERT_CLIB_MutexQue_Framework_Global_VUALUEofMsbStdByte_To_MsbUnsignedLongLong(sysThreadId)." << std::endl;
         auto tempA = new uint64_t(UINT64_MAX);
-        auto tempB = new std::uint8_t(UINT8_MAX);
-        uint8_t bytes[8] = {0xFF, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00};
-        std::memcpy(&tempB, newValue_stdbyte, sizeof(uint8_t));
+        auto tempB = new std::uint64_t(UINT8_MAX);
+        uint64_t bytes[8] = {0xFF, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00};
+        std::memcpy(&tempB, newValue_stdbyte, sizeof(uint64_t));
         tempB[0] = *tempB;
         std::memcpy(&tempA, bytes, sizeof(uint64_t));
         return tempA;
@@ -185,8 +185,8 @@
     }
     void zinc::CLIB_MutexQue_Framework_Global::stat_REG_boot2_SUBSTANTIATE_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(std::byte* sysThreadId) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: entered LIB :: CLIB : CLIB_MutexQue_Global : stat_REG_boot2_SUBSTANTIATE_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(sysThreadId)." << std::endl;
-        stat_REG_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID = new uint8_t();
-        *stat_REG_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID = static_cast<uint8_t>(255);
+        stat_REG_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID = new uint64_t();
+        *stat_REG_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID = static_cast<uint64_t>(255);
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting LIB :: CLIB : CLIB_MutexQue_Global : stat_REG_boot2_SUBSTANTIATE_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(sysThreadId)." << std::endl;
     }
     void zinc::CLIB_MutexQue_Framework_Global::stat_REG_boot3_INITIALISE_CONST_CLIB_MutexQue_2bitFLAG_IDLE(std::byte* sysThreadId) {
@@ -206,7 +206,7 @@
     }
     void zinc::CLIB_MutexQue_Framework_Global::stat_REG_boot3_INITIALISE_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(std::byte* sysThreadId) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: entered LIB :: CLIB : CLIB_MutexQue_Global : stat_REG_boot3_INITIALISE_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(sysThreadId)." << std::endl;
-        *stat_REG_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID = static_cast<uint8_t>(2);
+        *stat_REG_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID = static_cast<uint64_t>(2);
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting LIB :: CLIB : CLIB_MutexQue_Global : stat_REG_boot3_INITIALISE_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(sysThreadId)." << std::endl;
     }
     std::array<bool,2>* zinc::CLIB_MutexQue_Framework_Global::pr_stat_REG_get_ptr_CONST_CLIB_MutexQue_2bitFLAG_IDLE(std::byte* sysThreadId) {
@@ -221,11 +221,11 @@
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: <= std::array<bool,2>* : pr_stat_REG_get_ptr_CONST_CLIB_MutexQue_2bitFLAG_WRITE(sysThreadId)." << std::endl;
         return stat_REG_CONST_CLIB_MutexQue_2bitFLAG_WRITE;
     }
-    uint8_t* zinc::CLIB_MutexQue_Framework_Global::pr_stat_REG_get_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(std::byte* sysThreadId) {
+    uint64_t* zinc::CLIB_MutexQue_Framework_Global::pr_stat_REG_get_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(std::byte* sysThreadId) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: <= std::byte* : pr_stat_REG_get_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(sysThreadId)." << std::endl;
         return stat_REG_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID;
     }
-    void zinc::CLIB_MutexQue_Framework_Global::stat_REG_set_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(std::byte* sysThreadId, uint8_t MAX_NUMBER_OF_THREADS_FOR_ACCESS) {
-        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: => uint8_t : stat_REG_set_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(sysThreadId)." << std::endl;
+    void zinc::CLIB_MutexQue_Framework_Global::stat_REG_set_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(std::byte* sysThreadId, uint64_t MAX_NUMBER_OF_THREADS_FOR_ACCESS) {
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: => uint64_t : stat_REG_set_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID(sysThreadId)." << std::endl;
         *stat_REG_ptr_CLIB_MutexQue_MAX_NUMBER_OF_THREADS_FOR_ACCESS_ID = MAX_NUMBER_OF_THREADS_FOR_ACCESS;
     }
