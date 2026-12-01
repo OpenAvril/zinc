@@ -32,11 +32,11 @@
 // private.
 	void zinc::SoothCute::zinc_SoothCute_PhoenixPrime(std::byte* sysThreadId) {
 		auto BYTE = new std::byte{0x00};
-		auto SHORT = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(sysThreadId, new uint16_t(INT16_MAX));
-		auto INT = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(sysThreadId, new uint16_t(INT16_MIN));
-		auto ULLONG = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(INT64_MAX));
-		auto ticket = new class StemTicket(sysThreadId, new uint16_t(UINT16_MAX), new uint8_t(UINT8_MAX), new uint64_t(UINT64_MAX), new uint64_t(UINT64_MAX), new uint8_t(UINT8_MAX));
-		auto TICKET = CLIB_SystemBus_Framework_Global::stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_STRUCT_StemTicket_To_MsbByteArray(sysThreadId, ticket);
+		//auto SHORT = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(sysThreadId, new uint16_t(INT16_MAX));
+		//auto INT = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(sysThreadId, new uint16_t(INT16_MIN));
+		auto ULLONG = CLIB_MutexQue_Framework_Global::stat_CONVERT_CLIB_MutexQue_Framework_Global_VUALUEofMsbUnsignedLongLong_to_ByteArray(sysThreadId, new uint64_t(INT64_MAX));
+		//auto ticket = new class StemTicket(sysThreadId, new uint16_t(UINT16_MAX), new uint8_t(UINT8_MAX), new uint64_t(UINT64_MAX), new uint64_t(UINT64_MAX), new uint8_t(UINT8_MAX));
+		//auto TICKET = CLIB_SystemBus_Framework_Global::stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_STRUCT_StemTicket_To_MsbByteArray(sysThreadId, ticket);
 
 		auto handleId = new unsigned char();
 		handleId = valueofMsbInt_To_MsbByteArray(sysThreadId,new int(INT_MAX));
@@ -64,7 +64,7 @@
 		zinc::MutexQue::reInitialiseHandle(sysThreadId, handleId, BYTE);
 		zinc::MutexQue::startByLock(sysThreadId, handleId, ULLONG);
 		zinc::MutexQue::terminateProgram(sysThreadId, handleId);
-
+/*
 		std::byte* tempC0 = zinc::LaunchQue::generateHandle(sysThreadId);
 		//zinc::LaunchQue::generateProgram(sysThreadId);
 		std::byte* tempC1 = zinc::LaunchQue::get_coreIdTolaunch(sysThreadId, BYTE);
@@ -101,6 +101,7 @@
 		zinc::Epicentre::set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);
 		zinc::Epicentre::reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);
 		zinc::Epicentre::terminateProgram(sysThreadId);
+		*/
 }
 	std::array<bool, 1> zinc::SoothCute::zinc_SoothCute_stat_REG_get_array_of_isMemberFunctionINSTANTIATED(std::byte* sysThreadId) {
 		return stat_REG_ptr_CLIB_SoothCute_array_of_array_of_isMemberFunctionINSTANTIATED;

@@ -30,13 +30,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2fb33d3f-99ba-4f2a-b0ec-fe17b1bccdcf" name="Changes" comment="**UNDER DEVELOPMENT**&#10;DEVELOPMENT_2026_12_01_1400 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_12_01_1400.&#10; - zinc_mutex_que v1.5.4.&#10; - zinc_stemisphore, v-1.5.4.&#10; - zinc_launch_que v1.5.4.&#10; - zinc_epicentre v11.5.4.&#10;&#10;---&#10;IMPLEMENTED:&#10; - public global for static mangle converts.&#10; - generateProgram();&#10;   - zinc_mutex_que v1.5.4.&#10;   - zinc_stemisphore, v-1.5.4.&#10;   - zinc_launch_que v1.5.4.&#10;   - zinc_epicentre v11.5.4.&#10; - generateHandle();&#10;   - zinc_mutex_que v1.5.4.&#10;   - zinc_stemisphore, v-1.5.4.&#10;   - zinc_launch_que v1.5.4.&#10;   - zinc_epicentre v11.5.4.&#10; - reInitialiseHandle();&#10;   - zinc_mutex_que v1.5.4.&#10;   - zinc_stemisphore, v-1.5.4.&#10;   - zinc_launch_que v1.5.4.&#10;   - zinc_epicentre v11.5.4.&#10;&#10;---&#10;TODO:&#10; - TESTBENCH&#10;   - zinc_mutex_que v1.5.4.&#10;     - endByUnlock&#10;     - startByLock&#10;     - terminateProgram&#10;   - zinc_stemisphore, v-1.5.4.&#10;     - get_FLAG_isNewDataReadyForInput&#10;     - get_FLAG_isNewDataReadyForOutput&#10;     - load&#10;     - unload&#10;     - terminateProgram&#10;   - zinc_launch_que v1.5.4.&#10;     - get_coreIdTolaunch&#10;     - get_FlagSTATEisActive&#10;     - get_FlagSTATEofConcurrentCore&#10;     - get_FlagisIdle&#10;     - get_FlagSTATEofThreadToLaunch&#10;     - set_FlagSTATEofConcurrentCore&#10;     - terminateProgaram&#10;     - threadRequestlaunch&#10;     - threadEnd&#10;   - zinc_epicentre v11.5.4.&#10;     - get_Output&#10;     - get_FLAG_isINITIALISED&#10;     - get_FLAG_isStackLoaded_ServerInputReceive&#10;     - get_FLAG_isStackLoaded_ServerOutputSend&#10;     - get_MetaData_PraiseEventId&#10;     - get_PGM_HandleId_For_MutexQue_At_InputStackBuffer&#10;     - get_PGM_HandleId_For_MutexQue_At_OutputStackBuffer&#10;     - set_InputItemsFor_praise0&#10;     - set_InputItemsFor_praise1&#10;     - set_InputItemsFor_praise2&#10;     - set_InputItemsFor_praise3&#10;     - set_MetaData_PraiseEventId&#10;     - terminateProgram&#10; &#10;---&#10;---">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/include/CLIB_LaunchQue.h" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/include/CLIB_LaunchQue.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/src/CLIB_LaunchQue.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/src/CLIB_LaunchQue.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/threads/CLIB_LeftHemisphore_STRUCT_Concurrent.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/threads/CLIB_LeftHemisphore_STRUCT_Concurrent.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/CMakeLists.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeLists.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/SoothCute/CLIB_Optimus.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/SoothCute/CLIB_Optimus.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TESTBENCH/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/TESTBENCH/CMakeLists.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/TESTBENCH/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/TESTBENCH/main.cpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -160,7 +156,7 @@
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "DEVELOPMENT",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/home/brenton-james/CLionProjects/zinc/CLIB_ZincNeuralChip/libs/CLIB_MutexQue",
     "node.js.detected.package.eslint": "true",
@@ -386,6 +382,11 @@
           <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/src/CLIB_LaunchQue.cpp</url>
           <line>261</line>
           <option name="timeStamp" value="26" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
+          <url>file://$PROJECT_DIR$/TESTBENCH/main.cpp</url>
+          <line>75</line>
+          <option name="timeStamp" value="28" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
