@@ -16,14 +16,14 @@ int main() {
     //zinc::ThreadLogs::generateProgram(sysThreadId);
     //std::this_thread::sleep_for(std::chrono::seconds(2));
     std::cout << "TEST : Stemisphore : generateProgram" << std::endl;
-    //zinc::Stemisphore::generateProgram(sysThreadId);
-    //std::this_thread::sleep_for(std::chrono::seconds(2));
+    zinc::Stemisphore::generateProgram(sysThreadId);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
     std::cout << "TEST : LaunchQue : generateProgram" << std::endl;
-    //zinc::LaunchQue::generateProgram(sysThreadId);
-    //std::this_thread::sleep_for(std::chrono::seconds(2));
+    zinc::LaunchQue::generateProgram(sysThreadId);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
     std::cout << "TEST : Epicentre : generateProgram" << std::endl;
-    //zinc::Epicentre::generateProgram(sysThreadId);
-    //std::this_thread::sleep_for(std::chrono::seconds(2));
+    zinc::Epicentre::generateProgram(sysThreadId);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
     std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting : generateProgram(s)." << std::endl;
     std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: starting : SoothCute : prime." << std::endl;
     zinc::SoothCute::optimusPrime(sysThreadId);
@@ -32,31 +32,27 @@ int main() {
 
     auto handleId_mutexque = zinc::MutexQue::generateHandle(sysThreadId);
     std::this_thread::sleep_for(std::chrono::seconds(2));
- /*
     auto handleId_launchque = zinc::LaunchQue::generateHandle(sysThreadId);
     std::this_thread::sleep_for(std::chrono::seconds(2));
     auto handleId_epicentre = zinc::Epicentre::gernerateHandle(sysThreadId);
     std::this_thread::sleep_for(std::chrono::seconds(2));
     auto handleId_stemisphore = zinc::Stemisphore::generateHandle(sysThreadId);
     std::this_thread::sleep_for(std::chrono::seconds(2));
-*/
+
     zinc::MutexQue::reInitialiseHandle(sysThreadId, handleId_mutexque, new std::byte{0x06});
     std::this_thread::sleep_for(std::chrono::seconds(2));
-    /*
     zinc::LaunchQue::reInitialiseHandle(sysThreadId, handleId_launchque, new std::byte{0x03});
     std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::Epicentre::reInitialiseHandle(sysThreadId, handleId_epicentre, new std::byte{0x03},new std::byte{0x01});
     std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::Stemisphore::reInitialiseHandle(sysThreadId, handleId_stemisphore, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(2)), CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(3)));
     std::this_thread::sleep_for(std::chrono::seconds(2));
-*/
+
     zinc::MutexQue::startByLock(sysThreadId, handleId_mutexque, CLIB_MutexQue_Framework_Global::stat_CONVERT_CLIB_MutexQue_Framework_Global_VUALUEofMsbUnsignedLongLong_to_ByteArray(sysThreadId , new uint64_t(1)));
     std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::MutexQue::endByUnlock(sysThreadId, handleId_mutexque, CLIB_MutexQue_Framework_Global::stat_CONVERT_CLIB_MutexQue_Framework_Global_VUALUEofMsbUnsignedLongLong_to_ByteArray(sysThreadId , new uint64_t(1)));
     std::this_thread::sleep_for(std::chrono::seconds(2));
-    zinc::MutexQue::terminateProgram(sysThreadId, handleId_mutexque);
-    std::this_thread::sleep_for(std::chrono::seconds(2));
-/*
+
     std::byte* TEMPB0 = zinc::LaunchQue::get_coreIdTolaunch(sysThreadId, handleId_launchque);
     std::this_thread::sleep_for(std::chrono::seconds(2));
     bool TEMPB1 = zinc::LaunchQue::get_FlagSTATEisActive(sysThreadId, handleId_launchque, TEMPB0);
@@ -73,8 +69,11 @@ int main() {
     std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::LaunchQue::threadEnd(sysThreadId, handleId_launchque, TEMPB0);
     std::this_thread::sleep_for(std::chrono::seconds(2));
-*/
     
+    zinc::MutexQue::terminateProgram(sysThreadId, handleId_mutexque);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
+    zinc::LaunchQue::terminateProgaram(sysThreadId);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
     /*
     auto byteList = new std::byte[1028];
     for(int index = 0; index < 1028; ++index) {
