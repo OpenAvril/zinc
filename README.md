@@ -1,7 +1,9 @@
 # Zinc Insulate Neural Chip Open Source Package:
 
- - MutexQue : libzinc_mutex_que, v-1.5.2.
+## PUBLISHED:
+ - MutexQue : libzinc_mutex_que, v-1.5.4.
 
+## UNDER DEVELOPMENT:
  - LaunchQue : libzinc_launch_que, v-1.5.2.
 
  - LeftHemisphore : libzinc_epicentre, v-1.5.2. ***TEMPLATE for user Compilation*** **UNDER DEVELOPMENT**
