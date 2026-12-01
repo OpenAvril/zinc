@@ -33,7 +33,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2fb33d3f-99ba-4f2a-b0ec-fe17b1bccdcf" name="Changes" comment="PUBLISHED_2026_12_01_1430 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_SUCCESS&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation*, Testing, Review: -&gt; **Publish**.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_01_1430.&#10; - zinc_mutex_que v1.5.4. PUBLISHED&#10; - zinc_launch_que v1.5.4. ERROR&#10; &#10;---&#10;IMPLEMENTED:&#10; - zinc_mutex_que v1.5.4.&#10;   - generateProgram(&#10;   - generateHandle(&#10;   - reInitialiseHandle(&#10;   - endByUnlock(&#10;   - startByLock(&#10;   - terminateProgram(&#10; - zinc_launch_que v1.5.4.&#10;   - get_coreIdTolaunch(&#10;   - get_FlagSTATEisActive(&#10;   - get_FlagSTATEofConcurrentCore(&#10;   - get_FlagisIdle(&#10;   - get_FlagSTATEofThreadToLaunch(&#10;   - set_FlagSTATEofConcurrentCore(&#10;   - threadRequestlaunch(&#10;   - terminateProgaram(&#10;      &#10;TODO:&#10; - zinc_launch_que v1.5.4.&#10;   - threadEnd(&#10;---&#10;---">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/src/CLIB_LaunchQue.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/src/CLIB_LaunchQue.cpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -47,7 +47,7 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="main" />
+        <entry key="$PROJECT_DIR$" value="DEVELOPMENT" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
