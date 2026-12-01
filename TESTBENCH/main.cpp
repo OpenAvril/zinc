@@ -52,8 +52,6 @@ int main() {
     std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::MutexQue::endByUnlock(sysThreadId, handleId_mutexque, CLIB_MutexQue_Framework_Global::stat_CONVERT_CLIB_MutexQue_Framework_Global_VUALUEofMsbUnsignedLongLong_to_ByteArray(sysThreadId , new uint64_t(1)));
     std::this_thread::sleep_for(std::chrono::seconds(2));
-    zinc::MutexQue::terminateProgram(sysThreadId, handleId_mutexque);
-    std::this_thread::sleep_for(std::chrono::seconds(2));
 
     std::byte* TEMPB0 = zinc::LaunchQue::get_coreIdTolaunch(sysThreadId, handleId_launchque);
     std::this_thread::sleep_for(std::chrono::seconds(2));
@@ -72,7 +70,10 @@ int main() {
     zinc::LaunchQue::threadEnd(sysThreadId, handleId_launchque, TEMPB0);
     std::this_thread::sleep_for(std::chrono::seconds(2));
     
-    
+    zinc::MutexQue::terminateProgram(sysThreadId, handleId_mutexque);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
+    zinc::LaunchQue::terminateProgaram(sysThreadId);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
     /*
     auto byteList = new std::byte[1028];
     for(int index = 0; index < 1028; ++index) {
