@@ -9,7 +9,7 @@ extern "C" {
         public:
             static std::byte* generateHandle(std::byte* sysThreadId);
             static void generateProgram(std::byte* sysThreadId);
-            static std::byte* get_coreIdTolaunch(std::byte* sysThreadId, std::byte* handleId, std::byte* concurrentThreadId);
+            static std::byte* get_coreIdTolaunch(std::byte* sysThreadId, std::byte* handleId);
             static bool get_FlagSTATEisActive(std::byte* sysThreadId, std::byte* handleId, std::byte* concurrentThreadId);
             static bool get_FlagSTATEofConcurrentCore(std::byte* sysThreadId, std::byte* handleId, std::byte* concurrentThreadId);
             static bool get_FlagisIdle(std::byte* sysThreadId, std::byte* handleId, std::byte* concurrentThreadId);
