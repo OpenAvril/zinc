@@ -63,7 +63,7 @@ int main() {
     std::this_thread::sleep_for(std::chrono::seconds(2));
     bool TEMPB4 =  zinc::LaunchQue::get_FlagSTATEofThreadToLaunch(sysThreadId, handleId_launchque, TEMPB0);
     std::this_thread::sleep_for(std::chrono::seconds(2));
-    zinc::LaunchQue::set_FlagSTATEofConcurrentCore(sysThreadId, handleId_launchque, TEMPB0, true);
+    zinc::LaunchQue::set_FlagSTATEofConcurrentCore(sysThreadId, handleId_launchque, TEMPB0, false);
     std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::LaunchQue::threadRequestlaunch(sysThreadId, handleId_launchque, TEMPB0);
     std::this_thread::sleep_for(std::chrono::seconds(2));
