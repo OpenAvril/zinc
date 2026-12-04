@@ -51,21 +51,28 @@ A master by coursework with five specialisation electives, I propose Convener of
   
 Exclusive Cohesion Mutex Queue:   
 
-CLIB Request, Wait, Write-Read for 'ThreadId' at 'DataCluster'.
+CLIB Request, Wait, Write-Read for 'DataCluster' and 'ThreadId' for access .
 
-Via concurrency, 'zinc' and 'slif' libraries double the combined input and output efficiency with three "Threads; Input, Output, Task." on Raspberry Pi & Arduino via respectivly. 
+Via concurrency,  libraries, 'zinc' and 'slif': MutexQue - double the combined input and output efficiency with three "Threads; Input, Output, Task." on Raspberry Pi & Arduino via respectivly. 
 
 ---
 ### Stemisphore : zinc_stemisphore, v-1.5.2. ***UNDER DEVELOPMENT***
 
 Concurrent Bussing On A Chip / CLIB Concurrent System Bussing / Open Concurrent SCADA.
 
-Triple MutexQue into a set/get data buffer of bus for route of paired junctions.
+MainStreamBussing: CLIB Compound of ExclusiveCohesionMutexQueue(s) - Triple MutexQue into a set/get data buffer of bus for route of paired junctions.
 
-MainStreamBussing: CLIB Compound of ExclusiveCohesionMutexQueue(s). An array of a single Bus with route array of Stations. A single Bus deploying an ExclusiveCohesionMutexQueue('AccessId_A=StationId','DataClusterId_A=BusId'), and each Station deploying an ExclusiveCohesionMutexQueue('AccessId_B','DataClusterId_B=StationId').
+An array of a single Bus with route array of Stations. 
+
+A single Bus deploying an MutexQue('AccessId_A=StationId','DataClusterId_A=BusId'), 
+
+and each Station deploying an MutexQue('AccessId_B','DataClusterId_B=StationId').
+
 
 ---
 ### LaunchQue : zinc_launch_que, v-1.5.2.
+
+CIRST Launcher - Concurrent Interrupt Request Packet Launcher.
 
 Left Hemisphore Task Launcher:
 
