@@ -1,3 +1,5 @@
+#include <cfloat>
+
 #include "../SoothCute/CLIB_Optimus.h"
 #include "../CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/include/CLIB_LeftHemisphore.h"
 #include "../CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/include/CLIB_LaunchQue.h"
@@ -69,7 +71,33 @@ int main() {
     std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::LaunchQue::threadEnd(sysThreadId, handleId_launchque, TEMPB0);
     std::this_thread::sleep_for(std::chrono::seconds(2));
-    
+
+    auto BYTE = new std::byte{0x00};
+    auto praiseId = new unsigned char();
+    praiseId = CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_VUALUEofMsbUnsignedLongLong_to_ByteArray(sysThreadId, new uint64_t(ULLONG_MAX));
+    auto bytes_Double = new unsigned char();
+    bytes_Double = CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_VUALUEofMsbDouble_To_MsbByteArray(sysThreadId, new double(DBL_MAX));
+    bool tempE2 = zinc::Epicentre::get_FLAG_isINITIALISED(sysThreadId, BYTE);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
+    zinc::Epicentre::set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
+    zinc::Epicentre::set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
+    zinc::Epicentre::set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
+    zinc::Epicentre::set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
+    bool tempE4 = zinc::Epicentre::get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
+    bool tempE5 = zinc::Epicentre::get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
+    unsigned char* tempE6 = zinc::Epicentre::get_MetaData_PraiseEventId(sysThreadId, BYTE);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
+    unsigned char* tempE1 = zinc::Epicentre::get_Output(sysThreadId, BYTE, praiseId);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
+
+    zinc::Epicentre::terminateProgram(sysThreadId);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::MutexQue::terminateProgram(sysThreadId, handleId_mutexque);
     std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::LaunchQue::terminateProgaram(sysThreadId);
