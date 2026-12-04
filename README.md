@@ -72,7 +72,7 @@ and each Station deploying an MutexQue('AccessId_B','DataClusterId_B=StationId')
 ---
 ### LaunchQue : zinc_launch_que, v-1.5.2.
 
-CIRST Launcher - Concurrent Interrupt Request Packet Launcher.
+CIRQ Launcher - Concurrent Interrupt Request Launcher.
 
 Left Hemisphore Task Launcher:
 
