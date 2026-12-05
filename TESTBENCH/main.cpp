@@ -18,8 +18,8 @@ int main() {
     //zinc::ThreadLogs::generateProgram(sysThreadId);
     //std::this_thread::sleep_for(std::chrono::seconds(2));
     std::cout << "TEST : Stemisphore : generateProgram" << std::endl;
-    zinc::Stemisphore::generateProgram(sysThreadId);
-    std::this_thread::sleep_for(std::chrono::seconds(2));
+    //zinc::Stemisphore::generateProgram(sysThreadId);
+    //std::this_thread::sleep_for(std::chrono::seconds(2));
     std::cout << "TEST : LaunchQue : generateProgram" << std::endl;
     zinc::LaunchQue::generateProgram(sysThreadId);
     std::this_thread::sleep_for(std::chrono::seconds(2));
@@ -38,8 +38,8 @@ int main() {
     std::this_thread::sleep_for(std::chrono::seconds(2));
     auto handleId_epicentre = zinc::Epicentre::gernerateHandle(sysThreadId);
     std::this_thread::sleep_for(std::chrono::seconds(2));
-    auto handleId_stemisphore = zinc::Stemisphore::generateHandle(sysThreadId);
-    std::this_thread::sleep_for(std::chrono::seconds(2));
+    //auto handleId_stemisphore = zinc::Stemisphore::generateHandle(sysThreadId);
+    //std::this_thread::sleep_for(std::chrono::seconds(2));
 
     zinc::MutexQue::reInitialiseHandle(sysThreadId, handleId_mutexque, new std::byte{0x06});
     std::this_thread::sleep_for(std::chrono::seconds(2));
@@ -47,8 +47,8 @@ int main() {
     std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::Epicentre::reInitialiseHandle(sysThreadId, handleId_epicentre, new std::byte{0x03},new std::byte{0x01});
     std::this_thread::sleep_for(std::chrono::seconds(2));
-    zinc::Stemisphore::reInitialiseHandle(sysThreadId, handleId_stemisphore, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(2)), CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(3)));
-    std::this_thread::sleep_for(std::chrono::seconds(2));
+    //zinc::Stemisphore::reInitialiseHandle(sysThreadId, handleId_stemisphore, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(2)), CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(3)));
+    //std::this_thread::sleep_for(std::chrono::seconds(2));
 /*
     zinc::MutexQue::startByLock(sysThreadId, handleId_mutexque, CLIB_MutexQue_Framework_Global::stat_CONVERT_CLIB_MutexQue_Framework_Global_VUALUEofMsbUnsignedLongLong_to_ByteArray(sysThreadId , new uint64_t(1)));
     std::this_thread::sleep_for(std::chrono::seconds(2));
@@ -73,11 +73,13 @@ int main() {
     zinc::LaunchQue::threadEnd(sysThreadId, handleId_launchque, TEMPB0);
     std::this_thread::sleep_for(std::chrono::seconds(2));
 */
+
     auto BYTE = new std::byte{0x00};
     auto praiseId = new unsigned char();
-    praiseId = CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_VUALUEofMsbUnsignedLongLong_to_ByteArray(sysThreadId, new uint64_t(ULLONG_MAX));
+    praiseId = CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(ULLONG_MAX));
     auto bytes_Double = new unsigned char();
-    bytes_Double = CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_VUALUEofMsbDouble_To_MsbByteArray(sysThreadId, new double(DBL_MAX));
+    bytes_Double = CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbDouble_To_MsbByteArray(sysThreadId, new double(DBL_MAX));
+    /*
     bool tempE2 = zinc::Epicentre::get_FLAG_isINITIALISED(sysThreadId, BYTE);
     std::this_thread::sleep_for(std::chrono::seconds(2));
     //zinc::Epicentre::set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
@@ -96,7 +98,12 @@ int main() {
     std::this_thread::sleep_for(std::chrono::seconds(2));
     unsigned char* tempE1 = zinc::Epicentre::get_Output(sysThreadId, BYTE, praiseId);
     std::this_thread::sleep_for(std::chrono::seconds(2));
+*/
+    std::this_thread::sleep_for(std::chrono::seconds(2));
+    zinc::Epicentre::set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
 
+    std::cout << "Press Enter to terminate...";
+    std::cin.get();
     zinc::Epicentre::terminateProgram(sysThreadId);
     std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::LaunchQue::terminateProgaram(sysThreadId);

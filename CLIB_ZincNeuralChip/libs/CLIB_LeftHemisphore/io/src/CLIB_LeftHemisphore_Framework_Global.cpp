@@ -91,82 +91,75 @@
         return temp;
     }
     zinc::Object* zinc::CLIB_LeftHemisphore_Framework_Global::stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_MsbByteArray_To_VUALUEofOBJ(std::byte* sysThreadId, unsigned char* byteArray_DATA) {
-        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: <= uint64_t* : stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_MsbByteArray_To_VUALUEofOBJ(sysThreadId). " << std::endl;
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: <= uint64_t* : stat_APP_CONVERT_CLIB_LeftHemisphore_Framework_Global_MsbByteArray_To_VUALUEofOBJ(sysThreadId). " << std::endl;
         return reinterpret_cast<zinc::Object*>(byteArray_DATA);
     }
-    int* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_MsbByteArray_To_VUALUEofMsbInt(std::byte* sysThreadId, unsigned char* bytes_Array) {
-            int* temp;
-            temp = new int();
-            std::memcpy(&temp, bytes_Array, sizeof(int));
-            std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= std::byte* : stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_MsbByteArray_To_MsbStdByte(sysThreadId)." << std::endl;
-            return temp;
-        }
-    double* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_MsbByteArray_To_VUALUEofMsbDouble(std::byte* sysThreadId, unsigned char* bytes_Array) {
-            double* temp;
-            temp = new double();
-            std::memcpy(&temp, bytes_Array, sizeof(double));
-            std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= std::byte* : stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_MsbByteArray_To_MsbStdByte(sysThreadId)." << std::endl;
-            return temp;
-        }
-    uint64_t* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_MsbByteArray_To_VUALUEofMsbunsignedLongLong(std::byte* sysThreadId, unsigned char* bytes_Array) {
-            uint64_t* temp;
-            temp = new uint64_t();
-            std::memcpy(&temp, bytes_Array, sizeof(uint64_t));
-            std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= std::byte* : stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_MsbByteArray_To_MsbStdByte(sysThreadId)." << std::endl;
-            return temp;
+        uint8_t* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt8(std::byte* sysThreadId, unsigned char* bytes_Array) {
+        auto temp = new uint8_t(UINT8_MAX);
+        std::memcpy(&temp, bytes_Array, sizeof(uint8_t));
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= uint8_t* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt8(sysThreadId)." << std::endl;
+        return temp;
+    }
+    uint16_t* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt16(std::byte* sysThreadId, unsigned char* bytes_Array) {
+        auto temp = new uint16_t(UINT16_MAX);
+        std::memcpy(&temp, bytes_Array, sizeof(uint16_t));
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= uint16_t* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt16(sysThreadId)." << std::endl;
+        return temp;
+    }
+    uint32_t* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt32(std::byte* sysThreadId, unsigned char* bytes_Array) {
+        auto temp = new uint32_t(UINT32_MAX);
+        std::memcpy(&temp, bytes_Array, sizeof(uint32_t));
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= uint32_t* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt32(sysThreadId)." << std::endl;
+        return temp;
+    }
+    uint64_t* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt64(std::byte* sysThreadId, unsigned char* bytes_Array) {
+        auto temp = new uint64_t(UINT64_MAX);
+        std::memcpy(&temp, bytes_Array, sizeof(uint64_t));
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= uint64_t* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt64(sysThreadId)." << std::endl;
+        return temp;
+    }
+    double* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbDouble(std::byte* sysThreadId, unsigned char* bytes_Array) {
+        double* temp;
+        temp = new double();
+        std::memcpy(&temp, bytes_Array, sizeof(double));
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= double* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbDouble(sysThreadId)." << std::endl;
+        return temp;
     }
     unsigned char* zinc::CLIB_LeftHemisphore_Framework_Global::stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_VUALUEofOBJ_To_MsbByteArray(std::byte* sysThreadId, class zinc::Object* DATA) {
-        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: <= uint64_t* : stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_VUALUEofOBJ_To_MsbByteArray(sysThreadId). " << std::endl;
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= unsigned char* : stat_APP_CONVERT_CLIB_LeftHemisphore_Framework_Global_VUALUEofOBJ_To_MsbByteArray(sysThreadId)." << std::endl;
         return reinterpret_cast<unsigned char*>(DATA);
     }
-    unsigned char* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_VUALUEofMsb_uint8_t_To_VALUEofMsbULongLong_In_MsbByteArray(std::byte* sysThreadId, uint8_t* newValue_uint8_t) {
-        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= unsigned char* : stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_VUALUEofMsb_uint8_t_To_VALUEofMsbULongLong_In_MsbByteArray(sysThreadId)." << std::endl;
-        return reinterpret_cast<unsigned char*>(reinterpret_cast<uint64_t*>(newValue_uint8_t));
+    unsigned char* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt8_To_MsbByteArray(std::byte* sysThreadId, uint8_t* newValue_Int) {
+        auto buffer = new unsigned char(static_cast<unsigned char>(UINT8_MAX));
+        std::memcpy(buffer, &newValue_Int, sizeof(uint8_t));
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= unsigned char* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt8_To_MsbByteArray(sysThreadId)." << std::endl;
+        return buffer;
     }
-    unsigned char* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_VUALUEofMsbInt_To_MsbByteArray(std::byte* sysThreadId, int* newValue_Int) {
-            unsigned char* buffer = nullptr;
-            buffer = new unsigned char(static_cast<unsigned char>(INT_MAX));
-            std::memcpy(buffer, &newValue_Int, sizeof(int));
-            std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= unsigned char* : stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_unsignedLongLong_to_ByteArray(sysThreadId)." << std::endl;
-            return buffer;
-        }
-    unsigned char* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_VUALUEofMsbDouble_To_MsbByteArray(std::byte* sysThreadId, double* newValue_Double) {
-            unsigned char* buffer = nullptr;
-            buffer = new unsigned char(static_cast<unsigned char>(DBL_MAX));
-            std::memcpy(buffer, &newValue_Double, sizeof(double));
-            std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= unsigned char* : stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_unsignedLongLong_to_ByteArray(sysThreadId)." << std::endl;
-            return buffer;
-        }
-    unsigned char* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_VUALUEofMsbUnsignedLongLong_to_ByteArray(std::byte* sysThreadId, uint64_t* value) {
-            unsigned char* buffer = nullptr;
-            buffer = new unsigned char(static_cast<unsigned char>(UINT64_MAX));
-            std::memcpy(buffer, &value, sizeof(uint64_t));
-            std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= unsigned char* : stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_unsignedLongLong_to_ByteArray(sysThreadId)." << std::endl;
-            return buffer;
-        }
-    int* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_VUALUEofMsbStdByte_To_Msbint(std::byte* sysThreadId, std::byte* newValue_stdbyte) {
-            std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= int* : stat_CONVERT_CLIB_MutexQue_Framework_Global_VUALUEofMsbStdByte_To_Msbint(sysThreadId)." << std::endl;
-            auto buffer = new int();
-            std::memcpy(buffer, &newValue_stdbyte, sizeof(int));
-            return buffer;
-        }
-    unsigned char* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_VUALUEofMsbStdByteOf_uint8_t_To_MsbUnsignedLongLong_In_ByteArray(std::byte* sysThreadId, std::byte* newValue_stdbyte) {
-            auto ULL = new uint64_t();
-            auto temp = std::to_integer<uint8_t>(*newValue_stdbyte);
-            *ULL = temp;
-            return reinterpret_cast<unsigned char*>(ULL);
-        }
-
-    uint64_t* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_VUALUEofMsbStdByte_To_MsbUnsignedLongLong(std::byte* sysThreadId, std::byte* newValue_stdbyte) {
-            std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= uint64_t* : stat_CONVERT_CLIB_MutexQue_Framework_Global_VUALUEofMsbStdByte_To_MsbUnsignedLongLong(sysThreadId)." << std::endl;
-            auto tempA = new uint64_t(UINT64_MAX);
-            auto tempB = new std::uint8_t(UINT8_MAX);
-            uint8_t bytes[8] = {0xFF, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00};
-            std::memcpy(&tempB, newValue_stdbyte, sizeof(uint8_t));
-            tempB[0] = *tempB;
-            std::memcpy(&tempA, bytes, sizeof(uint64_t));
-            return tempA;
-        }
+    unsigned char* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(std::byte* sysThreadId, uint16_t* newValue_Int) {
+        auto buffer = new unsigned char(static_cast<unsigned char>(UINT16_MAX));
+        std::memcpy(buffer, &newValue_Int, sizeof(uint16_t));
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= unsigned char* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(sysThreadId)." << std::endl;
+        return buffer;
+    }
+    unsigned char* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt32_To_MsbByteArray(std::byte* sysThreadId, uint32_t* newValue_Int) {
+        auto buffer = new unsigned char(static_cast<unsigned char>(UINT32_MAX));
+        std::memcpy(buffer, &newValue_Int, sizeof(uint32_t));
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= unsigned char* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt32_To_MsbByteArray(sysThreadId)." << std::endl;
+        return buffer;
+    }
+    unsigned char* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(std::byte* sysThreadId, uint64_t* newValue_Int) {
+        auto buffer = new unsigned char(static_cast<unsigned char>(UINT64_MAX));
+        std::memcpy(buffer, &newValue_Int, sizeof(uint64_t));
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= unsigned char* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId)." << std::endl;
+        return buffer;
+    }
+    unsigned char* zinc::CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbDouble_To_MsbByteArray(std::byte* sysThreadId, double* newValue_Double) {
+        unsigned char* buffer = nullptr;
+        buffer = new unsigned char(static_cast<unsigned char>(DBL_MAX));
+        std::memcpy(buffer, &newValue_Double, sizeof(double));
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "  :: <= unsigned char* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbDouble_To_MsbByteArray(sysThreadId)." << std::endl;
+        return buffer;
+    }
 // private.
     void zinc::CLIB_LeftHemisphore_Framework_Global::stat_REG_boot1_DEFINE_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(std::byte* sysThreadId) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_Framework_Global : stat_REG_boot1_DEFINE_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId). " << std::endl;
