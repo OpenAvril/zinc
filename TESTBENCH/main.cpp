@@ -49,12 +49,13 @@ int main() {
     std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::Stemisphore::reInitialiseHandle(sysThreadId, handleId_stemisphore, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(2)), CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(3)));
     std::this_thread::sleep_for(std::chrono::seconds(2));
-
+/*
     zinc::MutexQue::startByLock(sysThreadId, handleId_mutexque, CLIB_MutexQue_Framework_Global::stat_CONVERT_CLIB_MutexQue_Framework_Global_VUALUEofMsbUnsignedLongLong_to_ByteArray(sysThreadId , new uint64_t(1)));
     std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::MutexQue::endByUnlock(sysThreadId, handleId_mutexque, CLIB_MutexQue_Framework_Global::stat_CONVERT_CLIB_MutexQue_Framework_Global_VUALUEofMsbUnsignedLongLong_to_ByteArray(sysThreadId , new uint64_t(1)));
     std::this_thread::sleep_for(std::chrono::seconds(2));
-
+/*
+/*
     std::byte* TEMPB0 = zinc::LaunchQue::get_coreIdTolaunch(sysThreadId, handleId_launchque);
     std::this_thread::sleep_for(std::chrono::seconds(2));
     bool TEMPB1 = zinc::LaunchQue::get_FlagSTATEisActive(sysThreadId, handleId_launchque, TEMPB0);
@@ -71,7 +72,7 @@ int main() {
     std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::LaunchQue::threadEnd(sysThreadId, handleId_launchque, TEMPB0);
     std::this_thread::sleep_for(std::chrono::seconds(2));
-
+*/
     auto BYTE = new std::byte{0x00};
     auto praiseId = new unsigned char();
     praiseId = CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_VUALUEofMsbUnsignedLongLong_to_ByteArray(sysThreadId, new uint64_t(ULLONG_MAX));
@@ -79,14 +80,14 @@ int main() {
     bytes_Double = CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_LeftHemisphore_Framework_Global_VUALUEofMsbDouble_To_MsbByteArray(sysThreadId, new double(DBL_MAX));
     bool tempE2 = zinc::Epicentre::get_FLAG_isINITIALISED(sysThreadId, BYTE);
     std::this_thread::sleep_for(std::chrono::seconds(2));
-    zinc::Epicentre::set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
-    std::this_thread::sleep_for(std::chrono::seconds(2));
-    zinc::Epicentre::set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
-    std::this_thread::sleep_for(std::chrono::seconds(2));
-    zinc::Epicentre::set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
-    std::this_thread::sleep_for(std::chrono::seconds(2));
-    zinc::Epicentre::set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
-    std::this_thread::sleep_for(std::chrono::seconds(2));
+    //zinc::Epicentre::set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
+    //std::this_thread::sleep_for(std::chrono::seconds(2));
+    //zinc::Epicentre::set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
+    //std::this_thread::sleep_for(std::chrono::seconds(2));
+   // zinc::Epicentre::set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
+   // std::this_thread::sleep_for(std::chrono::seconds(2));
+    //zinc::Epicentre::set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
+    //std::this_thread::sleep_for(std::chrono::seconds(2));
     bool tempE4 = zinc::Epicentre::get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);
     std::this_thread::sleep_for(std::chrono::seconds(2));
     bool tempE5 = zinc::Epicentre::get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);
@@ -98,9 +99,9 @@ int main() {
 
     zinc::Epicentre::terminateProgram(sysThreadId);
     std::this_thread::sleep_for(std::chrono::seconds(2));
-    zinc::MutexQue::terminateProgram(sysThreadId, handleId_mutexque);
-    std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::LaunchQue::terminateProgaram(sysThreadId);
+    std::this_thread::sleep_for(std::chrono::seconds(2));
+    zinc::MutexQue::terminateProgram(sysThreadId, handleId_mutexque);
     std::this_thread::sleep_for(std::chrono::seconds(2));
     /*
     auto byteList = new std::byte[1028];
