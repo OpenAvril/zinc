@@ -147,6 +147,8 @@ static std::list<zinc::CLIB_LeftHemisphore_Framework*>* stat_CLASS_CLIB_LeftHemi
 		CLIB_LeftHemisphore_stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_isFLAG_INSTANTIATED(sysThreadId);
 		std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: done Program - INSTANTIATE." << std::endl;
 
+		CLIB_LeftHemisphore_stat_CLASS_get_ptr_CLIB_LeftHemisphore_Framework(sysThreadId, reinterpret_cast<uint8_t*>(handleId))->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Execute(sysThreadId)->dyn_REG_boot3_INITIALISE_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sysThreadId, CLIB_LeftHemisphore_stat_CLASS_get_ptr_CLIB_LeftHemisphore_Framework(sysThreadId, reinterpret_cast<uint8_t*>(handleId)));
+
 		std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "" << std::endl;
 		std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "        ,     \\      /      ," << std::endl;
 		std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "       / \\    )\\ __ /(     / \\ " << std::endl;
