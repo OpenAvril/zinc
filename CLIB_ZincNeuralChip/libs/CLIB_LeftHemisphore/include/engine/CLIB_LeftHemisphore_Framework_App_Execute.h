@@ -3,6 +3,7 @@
 #include "../../include/engine/CLIB_LeftHemisphore_Framework.h"
 #include "../../include/engine/CLIB_LeftHemisphore_Framework_App_Execute_Control.h"
 #include <cstddef>
+#include <thread>
 namespace zinc {
     class CLIB_LeftHemisphore_Framework_App_Execute {
     public:

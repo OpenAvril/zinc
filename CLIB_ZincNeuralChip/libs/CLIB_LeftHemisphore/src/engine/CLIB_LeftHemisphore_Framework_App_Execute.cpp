@@ -4,7 +4,7 @@
 #include "../../io/include/CLIB_LeftHemisphore_Framework_Global.h"
 #include <filesystem>
 #include <iostream>
-#include <thread>
+
     zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_CLASS_CLIB_LeftHemisphore_Framework_App_Execute_Control;
     std::list<std::thread*>* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads;
     uint8_t* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_REG_HandleId_For_CLIB_LaunchQue_Server;
