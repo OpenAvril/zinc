@@ -151,6 +151,7 @@
 		bytes_Double = CLIB_LaunchQue_Framework_Global::stat_CONVERT_CLIB_LaunchQue_Framework_Global_VUALUEofMsbDouble_To_MsbByteArray(sysThreadId, new double(0));
 		auto boolValue = new bool();
 		boolValue = new bool(true);
+		std::this_thread::sleep_for(std::chrono::seconds(2));
 
 		zinc::MutexQue::endByUnlock(sysThreadId, handleId, ULLONG);
 		unsigned char* tempF0 = zinc::MutexQue::generateHandle(sysThreadId);
@@ -158,6 +159,7 @@
 		zinc::MutexQue::reInitialiseHandle(sysThreadId, handleId, BYTE);
 		zinc::MutexQue::startByLock(sysThreadId, handleId, ULLONG);
 		zinc::MutexQue::terminateProgram(sysThreadId, handleId);
+		std::this_thread::sleep_for(std::chrono::seconds(2));
 
 		std::byte* tempC0 = zinc::LaunchQue::generateHandle(sysThreadId);
 		//zinc::LaunchQue::generateProgram(sysThreadId);
@@ -171,6 +173,7 @@
 		zinc::LaunchQue::terminateProgaram(sysThreadId);
 		zinc::LaunchQue::threadRequestlaunch(sysThreadId, BYTE, BYTE);
 		zinc::LaunchQue::threadEnd(sysThreadId, BYTE, BYTE);
+		std::this_thread::sleep_for(std::chrono::seconds(2));
 
 		std::byte* tempE0 = zinc::Epicentre::gernerateHandle(sysThreadId);
 		//zinc::Epicentre::generateProgram(sysThreadId);
@@ -187,9 +190,11 @@
 		zinc::Epicentre::reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);
 		zinc::Epicentre::terminateProgram(sysThreadId);
 		std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: done Program - INSTANTIATE." << std::endl;
+		std::this_thread::sleep_for(std::chrono::seconds(2));
 
 		std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: started Program - LAUNCH." << std::endl;
 		CLIB_LeftHemisphore_stat_CLASS_get_ptr_CLIB_LeftHemisphore_Framework(sysThreadId, reinterpret_cast<uint8_t*>(handleId))->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Execute(sysThreadId)->dyn_REG_boot3_INITIALISE_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sysThreadId, reinterpret_cast<std::byte*>(handleId), CLIB_LeftHemisphore_stat_CLASS_get_ptr_CLIB_LeftHemisphore_Framework(sysThreadId, reinterpret_cast<uint8_t*>(handleId)));
+		std::this_thread::sleep_for(std::chrono::seconds(2));
 		std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting Program - LAUNCH." << std::endl;
 
 		std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << "" << std::endl;
