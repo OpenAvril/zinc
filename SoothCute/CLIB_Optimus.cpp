@@ -90,7 +90,7 @@
 		std::byte* tempE0 = zinc::Epicentre::gernerateHandle(sysThreadId);
 		//zinc::Epicentre::generateProgram(sysThreadId);
 		unsigned char* tempE1 = zinc::Epicentre::get_Output(sysThreadId, BYTE, praiseId);
-		bool tempE2 = zinc::Epicentre::get_FLAG_isINITIALISED(sysThreadId, BYTE);
+		bool tempE2 = zinc::Epicentre::get_FLAG_isPrimed(sysThreadId, BYTE);
 		bool tempE4 = zinc::Epicentre::get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);
 		bool tempE5 = zinc::Epicentre::get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);
 		unsigned char* tempE6 = zinc::Epicentre::get_MetaData_PraiseEventId(sysThreadId, BYTE);

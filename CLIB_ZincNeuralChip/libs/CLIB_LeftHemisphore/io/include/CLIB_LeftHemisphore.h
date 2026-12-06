@@ -11,7 +11,7 @@ extern "C" {
 			static std::byte* gernerateHandle(std::byte* sysThreadId);
 			static void generateProgram(std::byte* sysThreadId);
 			static unsigned char* get_Output(std::byte* sysThreadId, std::byte* handleId, unsigned char* bytes_praiseId);
-			static bool get_FLAG_isINITIALISED(std::byte* sysThreadId, std::byte* handleId);
+			static bool get_FLAG_isPrimed(std::byte* sysThreadId, std::byte* handleId);
 			static bool get_FLAG_isStackLoaded_ServerInputReceive(std::byte* sysThreadId, std::byte* handleId);
 			static bool get_FLAG_isStackLoaded_ServerOutputSend(std::byte* sysThreadId, std::byte* handleId);
 			static unsigned char* get_MetaData_PraiseEventId(std::byte* sysThreadId, std::byte* handleId);

@@ -12,7 +12,7 @@ namespace zinc {
         void dyn_REG_boot3_INITIALISE_Concurrent(std::byte* sysThreadId, CLIB_LeftHemisphore_Framework* obj);
         uint8_t* dyn_REG_get_CLIB_LeftHemisphore_Concurrent_ThreadId(std::byte* sysThreadId);
         void dyn_REG_set_CLIB_LeftHemisphore_Concurrent_ThreadId(std::byte* sysThreadId, uint8_t* concurrentThreadId);
-        static void stat_app_thread_Concurrency(std::byte* sysThreadId, CLIB_LeftHemisphore_Framework* obj, uint8_t* concurrentThreadId);
+        static void stat_app_thread_Concurrency(std::byte* sysThreadId, std::byte* handleId, CLIB_LeftHemisphore_Framework* obj, uint8_t* concurrentThreadId);
         static void stat_STRUCT_boot0_DECLARE_Concurrent(std::byte* sysThreadId);
         static void stat_STRUCT_boot1_DEFINE_Concurrent(std::byte* sysThreadId);
         static void stat_STRUCT_boot3_INITIALISE_Concurrent(std::byte* sysThreadId);
