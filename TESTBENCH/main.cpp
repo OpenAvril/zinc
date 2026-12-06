@@ -102,14 +102,13 @@ int main() {
     std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::Epicentre::set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
 
-    std::cout << "Press Enter to terminate...";
-    std::cin.get();
-    zinc::Epicentre::terminateProgram(sysThreadId);
-    std::this_thread::sleep_for(std::chrono::seconds(2));
-    zinc::LaunchQue::terminateProgaram(sysThreadId);
-    std::this_thread::sleep_for(std::chrono::seconds(2));
-    zinc::MutexQue::terminateProgram(sysThreadId, handleId_mutexque);
-    std::this_thread::sleep_for(std::chrono::seconds(2));
+
+    //zinc::Epicentre::terminateProgram(sysThreadId);
+    //std::this_thread::sleep_for(std::chrono::seconds(2));
+    //zinc::LaunchQue::terminateProgaram(sysThreadId);
+    //std::this_thread::sleep_for(std::chrono::seconds(2));
+    //zinc::MutexQue::terminateProgram(sysThreadId, handleId_mutexque);
+    //std::this_thread::sleep_for(std::chrono::seconds(2));
     /*
     auto byteList = new std::byte[1028];
     for(int index = 0; index < 1028; ++index) {

@@ -46,11 +46,11 @@
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_LeftHemisphore_Framework_Global : dyn_REG_boot3_INITIALISE_CLIB_LeftHemisphore_Framework_Global(sysThreadId)." << std::endl;
     }
     uint8_t* zinc::CLIB_LeftHemisphore_Framework_Global::stat_REG_get_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(std::byte* sysThreadId) {
-        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: <= std::byte : dyn_REG_get_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId). " << std::endl;
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: <= uint8_t : dyn_REG_get_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId). " << std::endl;
         return pr_stat_REG_get_ptr_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId);
     }
     uint8_t* zinc::CLIB_LeftHemisphore_Framework_Global::stat_REG_get_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_THREADS_FOR_ONE_SIDE_OF_INJECTORS_EXTRACTORS(std::byte* sysThreadId) {
-        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: <= std::byte : dyn_REG_get_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId). " << std::endl;
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: <= suint8_t : dyn_REG_get_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId). " << std::endl;
         return pr_stat_REG_get_ptr_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_THREADS_FOR_ONE_SIDE_OF_INJECTORS_EXTRACTORS(sysThreadId);
     }
     uint64_t* zinc::CLIB_LeftHemisphore_Framework_Global::stat_REG_get_CLIB_LeftHemisphore_Framework_Global_Item_NUMBER_OF_PRAISE_EVENTS(std::byte* sysThreadId) {
@@ -63,7 +63,7 @@
     void zinc::CLIB_LeftHemisphore_Framework_Global::stat_REG_set_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_THREADS_FOR_ONE_SIDE_OF_INJECTORS_EXTRACTORS(std::byte* sysThreadId, uint8_t* NUMBER_OF_THREADS_FOR_ONE_SIDE_OF_INJECTORS_EXTRACTORS) {
         pr_stat_REG_set_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_THREADS_FOR_ONE_SIDE_OF_INJECTORS_EXTRACTORS(sysThreadId, *NUMBER_OF_THREADS_FOR_ONE_SIDE_OF_INJECTORS_EXTRACTORS);
     }
-    void zinc::CLIB_LeftHemisphore_Framework_Global::stat_REG_set_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_PRAISE_EVENTS(std::byte* sysThreadId, uint8_t* NUMBER_OF_PRAISE_EVENTS) {
+    void zinc::CLIB_LeftHemisphore_Framework_Global::stat_REG_set_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_PRAISE_EVENTS(std::byte* sysThreadId, uint64_t* NUMBER_OF_PRAISE_EVENTS) {
         pr_stat_REG_set_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_PRAISE_EVENTS(sysThreadId, *NUMBER_OF_PRAISE_EVENTS);
     }
     void zinc::CLIB_LeftHemisphore_Framework_Global::stat_CLASS_boot0_DECLARE_CLIB_LeftHemisphore_Framework_Global(std::byte* sysThreadId) {
@@ -196,7 +196,7 @@
     }
     void zinc::CLIB_LeftHemisphore_Framework_Global::stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(std::byte* sysThreadId) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_Framework_Global : stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId). " << std::endl;
-        *stat_REG_ptr_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS = static_cast<uint8_t>(2);
+        *stat_REG_ptr_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS = static_cast<uint8_t>(3);
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_LeftHemisphore_Framework_Global : stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId). " << std::endl;
     }
     void zinc::CLIB_LeftHemisphore_Framework_Global::stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_THREADS_FOR_ONE_SIDE_OF_INJECTORS_EXTRACTORS(std::byte* sysThreadId) {
@@ -221,15 +221,15 @@
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: <= uint64_t* : pr_stat_REG_get_ptr_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_PRAISE_EVENTS(sysThreadId). " << std::endl;
         return stat_REG_ptr_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_PRAISE_EVENTS;
     }
-    void zinc::CLIB_LeftHemisphore_Framework_Global::pr_stat_REG_set_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_PRAISE_EVENTS(std::byte* sysThreadId, uint8_t NUMBER_OF_THREADS_FOR_ONE_SIDE_OF_INJECTORS_EXTRACTORS) {
-        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: => std::byte* : pr_stat_REG_set_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_PRAISE_EVENTS(sysThreadId). " << std::endl;
+    void zinc::CLIB_LeftHemisphore_Framework_Global::pr_stat_REG_set_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_PRAISE_EVENTS(std::byte* sysThreadId, uint64_t NUMBER_OF_THREADS_FOR_ONE_SIDE_OF_INJECTORS_EXTRACTORS) {
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: => uint8_t : pr_stat_REG_set_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_PRAISE_EVENTS(sysThreadId). " << std::endl;
         *stat_REG_ptr_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_PRAISE_EVENTS = NUMBER_OF_THREADS_FOR_ONE_SIDE_OF_INJECTORS_EXTRACTORS;
     }
     void zinc::CLIB_LeftHemisphore_Framework_Global::pr_stat_REG_set_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(std::byte* sysThreadId, uint8_t MAX_NUMBER_OF_THREADS) {
-        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: => std::byte* : pr_stat_REG_set_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId). " << std::endl;
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: => uint8_t : pr_stat_REG_set_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId). " << std::endl;
         *stat_REG_ptr_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS = MAX_NUMBER_OF_THREADS;
     }
     void zinc::CLIB_LeftHemisphore_Framework_Global::pr_stat_REG_set_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_THREADS_FOR_ONE_SIDE_OF_INJECTORS_EXTRACTORS(std::byte* sysThreadId, uint8_t NUMBER_OF_THREADS_FOR_ONE_SIDE_OF_INJECTORS_EXTRACTORS) {
-        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: => std::byte* : pr_stat_REG_set_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_THREADS_FOR_ONE_SIDE_OF_INJECTORS_EXTRACTORS(sysThreadId). " << std::endl;
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: => uint8_t : pr_stat_REG_set_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_THREADS_FOR_ONE_SIDE_OF_INJECTORS_EXTRACTORS(sysThreadId). " << std::endl;
         *stat_REG_ptr_CLIB_LeftHemisphore_Framework_Global_NUMBER_OF_THREADS_FOR_ONE_SIDE_OF_INJECTORS_EXTRACTORS = NUMBER_OF_THREADS_FOR_ONE_SIDE_OF_INJECTORS_EXTRACTORS;
     }

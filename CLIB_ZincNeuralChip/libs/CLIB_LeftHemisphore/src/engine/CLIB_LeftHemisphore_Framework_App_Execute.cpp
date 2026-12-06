@@ -4,9 +4,8 @@
 #include "../../io/include/CLIB_LeftHemisphore_Framework_Global.h"
 #include <filesystem>
 #include <iostream>
-
     zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_CLASS_CLIB_LeftHemisphore_Framework_App_Execute_Control;
-    std::list<std::thread*>* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads;
+    std::list<std::thread>* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads;
     uint8_t* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_REG_HandleId_For_CLIB_LaunchQue_Server;
     uint64_t* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_REG_HandleId_For_CLIB_MutexQue_LaunchQue_MetaData;
     uint64_t* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_REG_HandleId_For_CLIB_MutexQue_ServerInputReceive;
@@ -59,11 +58,14 @@
     void zinc::CLIB_LeftHemisphore_Framework_App_Execute::dyn_REG_boot3_INITIALISE_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(std::byte* sysThreadId, class CLIB_LeftHemisphore_Framework* obj) {
         stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sysThreadId, obj);
     }
+    void zinc::CLIB_LeftHemisphore_Framework_App_Execute::dyn_REG_boot3_REINITIALISE_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(std::byte* sysThreadId, class CLIB_LeftHemisphore_Framework* obj) {
+        stat_REG_boot3_REINITIALISE_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sysThreadId, obj);
+    }
     void zinc::CLIB_LeftHemisphore_Framework_App_Execute::dyn_REG_boot4_INSTANTIATE_CLIB_LeftHemisphore_Framework_App_Execute(std::byte* sysThreadId, CLIB_LeftHemisphore_Framework* obj) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Execute : dyn_REG_boot4_INSTANTIATE_CLIB_LeftHemisphore_Framework_App_Execute(sysThreadId)." << std::endl;
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Execute : dyn_REG_boot4_INSTANTIATE_CLIB_LeftHemisphore_Framework_App_Execute(sysThreadId)." << std::endl;
     }
-    std::list<std::thread*>* zinc::CLIB_LeftHemisphore_Framework_App_Execute::dyn_REG_get_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(std::byte* sysThreadId) {
+    std::list<std::thread>* zinc::CLIB_LeftHemisphore_Framework_App_Execute::dyn_REG_get_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(std::byte* sysThreadId) {
         return stat_REG_get_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sysThreadId);
     }
     uint8_t* zinc::CLIB_LeftHemisphore_Framework_App_Execute::dyn_PGM_get_HandleId_For_CLIB_LaunchQue_Server(std::byte* sysThreadId) {
@@ -208,37 +210,32 @@
     }
     void zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_REG_boot2_SUBSTANTIATE_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(std::byte* sysThreadId) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Execute : stat_REG_boot2_SUBSTANTIATE_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sysThreadId). " << std::endl;
-        stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads = new std::list<std::thread*>();
-        stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads->resize(*CLIB_LeftHemisphore_Framework_Global::stat_REG_get_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId));
-        for (auto* concurrentThreadId = new uint64_t(0); *concurrentThreadId < stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads->size(); concurrentThreadId++) {
-            auto temp = stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads->begin();
-            std::advance(temp,*concurrentThreadId);
-            *temp = nullptr;
-        }
+        stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads = new std::list<std::thread>();
+        stat_REG_get_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sysThreadId)->resize(*CLIB_LeftHemisphore_Framework_Global::stat_REG_get_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId));
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Execute : stat_REG_boot2_SUBSTANTIATE_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sysThreadId). " << std::endl;
     }
     void zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(std::byte* sysThreadId, class CLIB_LeftHemisphore_Framework* obj) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Execute : stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sysThreadId). " << std::endl;
-        stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads->resize(*CLIB_LeftHemisphore_Framework_Global::stat_REG_get_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId));
         for (auto concurrentThreadId = new uint8_t(0); *concurrentThreadId < *CLIB_LeftHemisphore_Framework_Global::stat_REG_get_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId); concurrentThreadId++) {
-            obj->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Algorithms(sysThreadId)->dyn_STRUCT_get_Item_On_list_Of_ptr_Concurrent(sysThreadId, concurrentThreadId)->dyn_REG_set_CLIB_LeftHemisphore_Concurrent_ThreadId(sysThreadId, reinterpret_cast<std::byte*>(concurrentThreadId));
-            auto temp = stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads->begin();
+            auto sys_thread_id = new std::byte();
+            sys_thread_id = reinterpret_cast<std::byte*>(concurrentThreadId + 3);
+            auto temp = stat_REG_get_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sysThreadId)->begin();
             std::advance(temp, *concurrentThreadId);
-            **temp = std::thread(zinc::CLIB_LeftHemisphore_STRUCT_Concurrent::stat_app_thread_Concurrency, reinterpret_cast<std::byte*>(concurrentThreadId + 3), obj, concurrentThreadId);
+            *temp = std::thread(zinc::CLIB_LeftHemisphore_STRUCT_Concurrent::stat_app_thread_Concurrency, sys_thread_id, obj, concurrentThreadId);
         }
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Execute : stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sysThreadId). " << std::endl;
     }
     void zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_REG_boot3_REINITIALISE_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(std::byte* sysThreadId, class CLIB_LeftHemisphore_Framework* obj) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Execute : stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sysThreadId). " << std::endl;
-        auto oldSize = stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads->size();
-        stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads->resize(*CLIB_LeftHemisphore_Framework_Global::stat_REG_get_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId));
+        auto oldSize = stat_REG_get_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sysThreadId)->size();
+        stat_REG_get_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sysThreadId)->resize(*CLIB_LeftHemisphore_Framework_Global::stat_REG_get_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId));
         for (auto concurrentThreadId = new uint8_t(oldSize); *concurrentThreadId < *CLIB_LeftHemisphore_Framework_Global::stat_REG_get_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId); concurrentThreadId++) {
-            auto temp = stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads->begin();
+            auto temp = stat_REG_get_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sysThreadId)->begin();
             std::advance(temp, *concurrentThreadId);
-            **temp = std::thread(zinc::CLIB_LeftHemisphore_STRUCT_Concurrent::stat_app_thread_Concurrency, reinterpret_cast<std::byte*>(concurrentThreadId + 3), obj, concurrentThreadId);
+            *temp = std::thread(zinc::CLIB_LeftHemisphore_STRUCT_Concurrent::stat_app_thread_Concurrency, reinterpret_cast<std::byte*>(concurrentThreadId + 3), obj, concurrentThreadId);
         }
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Execute : stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sysThreadId). " << std::endl;
     }
-    std::list<std::thread*>* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_REG_get_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(std::byte* sysThreadId) {
+    std::list<std::thread>* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_REG_get_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(std::byte* sysThreadId) {
         return stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads;
     }
