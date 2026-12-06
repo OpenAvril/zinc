@@ -1,12 +1,11 @@
 #include "../../include/engine/CLIB_LeftHemisphore_Framework_App_Execute.h"
+#include "../../io/include/CLIB_LeftHemisphore.h"
 #include "../../../CLIB_MutexQue/io/include/CLIB_MutexQue.h"
 #include "../../../CLIB_LaunchQue/io/include/CLIB_LaunchQue.h"
 #include "../../io/include/CLIB_LeftHemisphore_Framework_Global.h"
 #include <filesystem>
 #include <iostream>
-
-#include "../../io/include/CLIB_LeftHemisphore.h"
-zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_CLASS_CLIB_LeftHemisphore_Framework_App_Execute_Control;
+    zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_CLASS_CLIB_LeftHemisphore_Framework_App_Execute_Control;
     std::list<std::thread>* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads;
     uint8_t* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_REG_HandleId_For_CLIB_LaunchQue_Server;
     uint64_t* zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_REG_HandleId_For_CLIB_MutexQue_LaunchQue_MetaData;
@@ -117,7 +116,6 @@ zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control* zinc::CLIB_LeftHemispho
     void zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_boot3_INITIALISE_PGMs(std::byte* sysThreadId) {
         zinc::MutexQue::generateProgram(sysThreadId);
         zinc::LaunchQue::generateProgram(sysThreadId);
-        zinc::Epicentre::generateProgram(sysThreadId);
     }
     void zinc::CLIB_LeftHemisphore_Framework_App_Execute::stat_CLASS_boot1_DEFINE_Execute_Control(std::byte* sysThreadId) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Execute : stat_CLASS_boot1_DEFINE_Execute_Control(sysThreadId). " << std::endl;

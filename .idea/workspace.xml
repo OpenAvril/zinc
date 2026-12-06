@@ -33,9 +33,12 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2fb33d3f-99ba-4f2a-b0ec-fe17b1bccdcf" name="Changes" comment="PUBLISHED_2026_12_06_1724 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10; &#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_06_1724.&#10; - zinc_epicentre-v1.5.x.&#10; &#10;---&#10;IMPLEMENTED:&#10; - NOT ALL member functions return with accuracy, JAM in INSTANTIATION.&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS. &#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'   &#10;---&#10;---">
+    <list default="true" id="2fb33d3f-99ba-4f2a-b0ec-fe17b1bccdcf" name="Changes" comment="PUBLISHED_2026_12_06_1822 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10; &#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_06_1822.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR LOG &lt;&lt;&lt; hung in INSTANTIATION @ &quot;thread 0 :: =&gt; uint64_t : dyn_REG_set_ptr_CLIB_LeftHemisphore_STRUCT_Input_praiseEventId(sysThreadId).&quot;&#10; &#10;---&#10;IMPLEMENTED:&#10; - NOT ALL member functions return with accuracy, JAM in INSTANTIATION.&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS. &#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'   &#10;---&#10;---">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/src/CLIB_LaunchQue.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/src/CLIB_LaunchQue.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_App_Control.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_App_Control.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Execute.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Execute.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/TESTBENCH/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/TESTBENCH/main.cpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -77,61 +80,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000078994663248" />
-      <entry key="MS500" value="1.1554264997090409" />
-      <entry key="S2" value="2.5903971806527775" />
-      <entry key="S5" value="3.7744821611445425" />
-      <entry key="S10" value="4.896620496566163" />
-      <entry key="S30" value="9.81918660065373" />
-      <entry key="S60" value="14.241744592432852" />
-      <entry key="M2" value="18.232649158661715" />
-      <entry key="M5" value="23.863672103977525" />
-      <entry key="M10" value="36.95600992651642" />
-      <entry key="M15" value="50.9196608984644" />
-      <entry key="M30" value="81.665642269939" />
-      <entry key="H1" value="116.46492181643555" />
-      <entry key="H2" value="165.42680123635083" />
-      <entry key="H4" value="293.27170719638815" />
-      <entry key="D1" value="1508.6480622341437" />
-      <entry key="W1" value="2669.2284581689205" />
+      <entry key="MS100" value="1.00254168331141" />
+      <entry key="MS500" value="1.3027082709876392" />
+      <entry key="S2" value="1.741911639408423" />
+      <entry key="S5" value="1.9179933799938773" />
+      <entry key="S10" value="2.117009551974924" />
+      <entry key="S30" value="2.5397578803148972" />
+      <entry key="S60" value="2.7628276839346846" />
+      <entry key="M2" value="3.2144273614786303" />
+      <entry key="M5" value="4.879084019344921" />
+      <entry key="M10" value="7.7784830410436" />
+      <entry key="M15" value="12.387947299380164" />
+      <entry key="M30" value="33.58811355554994" />
+      <entry key="H1" value="74.33117034710125" />
+      <entry key="H2" value="134.52140207051718" />
+      <entry key="H4" value="265.1024006479596" />
+      <entry key="D1" value="1484.911061740841" />
+      <entry key="W1" value="2675.828876943694" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="2.6153885312549376E-97" />
-      <entry key="S5" value="2.3310703238191536E-39" />
-      <entry key="S10" value="4.9954469995013146E-20" />
-      <entry key="S30" value="4.834838468159052E-7" />
-      <entry key="S60" value="9.491383714072517E-4" />
-      <entry key="M2" value="0.04400437966260054" />
-      <entry key="M5" value="0.6815221818624808" />
-      <entry key="M10" value="3.1263167606593285" />
-      <entry key="M15" value="5.96505873148621" />
-      <entry key="M30" value="12.455925026330487" />
-      <entry key="H1" value="20.182039839815854" />
-      <entry key="H2" value="32.53860323038975" />
-      <entry key="H4" value="63.40505896034195" />
-      <entry key="D1" value="368.2276343917857" />
-      <entry key="W1" value="674.6915602189126" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="5.5429422636393883E-244" />
+      <entry key="S10" value="2.4359414490492525E-122" />
+      <entry key="S30" value="3.805509397899765E-41" />
+      <entry key="S60" value="8.420637003238652E-21" />
+      <entry key="M2" value="1.3107009388742212E-10" />
+      <entry key="M5" value="2.649006833364392E-4" />
+      <entry key="M10" value="0.06163601049433188" />
+      <entry key="M15" value="0.4353271481168332" />
+      <entry key="M30" value="3.364933604559389" />
+      <entry key="H1" value="10.489754304009407" />
+      <entry key="H2" value="23.45843496567062" />
+      <entry key="H4" value="53.836147578184665" />
+      <entry key="D1" value="358.3230300584506" />
+      <entry key="W1" value="672.0686114535027" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9265949394208207" />
-      <entry key="MS500" value="1.1360706092722905" />
-      <entry key="S2" value="2.575559046702401" />
-      <entry key="S5" value="3.7652202534712584" />
-      <entry key="S10" value="4.890479647808676" />
-      <entry key="S30" value="9.814926750810818" />
-      <entry key="S60" value="14.239347895635905" />
-      <entry key="M2" value="18.273697618085276" />
-      <entry key="M5" value="24.537886366246628" />
-      <entry key="M10" value="40.06080013287802" />
-      <entry key="M15" value="56.854958663138135" />
-      <entry key="M30" value="94.08819627361285" />
-      <entry key="H1" value="136.61899900444712" />
-      <entry key="H2" value="197.9420428680322" />
-      <entry key="H4" value="356.65364877141525" />
-      <entry key="D1" value="1876.8528936833206" />
-      <entry key="W1" value="3343.9137992853075" />
+      <entry key="MS100" value="0.8373005832668378" />
+      <entry key="MS500" value="1.2590288819828843" />
+      <entry key="S2" value="1.7278163316674766" />
+      <entry key="S5" value="1.9118453424242596" />
+      <entry key="S10" value="2.1136373349712922" />
+      <entry key="S30" value="2.5384198953573858" />
+      <entry key="S60" value="2.762077909089554" />
+      <entry key="M2" value="3.2138337085946236" />
+      <entry key="M5" value="4.878727188856748" />
+      <entry key="M10" value="7.839166425391325" />
+      <entry key="M15" value="12.820661564406004" />
+      <entry key="M30" value="36.94374569512197" />
+      <entry key="H1" value="84.8062247740225" />
+      <entry key="H2" value="157.96290477398213" />
+      <entry key="H4" value="318.91887280784766" />
+      <entry key="D1" value="1843.211894125934" />
+      <entry key="W1" value="3347.8912923101307" />
     </decayedShown>
   </component>
   <component name="ProjectApplicationVersion">
@@ -310,7 +313,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Merge branch 'DEVELOPMENT'&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml&#10;#&#9;CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/CMakeLists.txt&#10;#&#9;CLIB_ZincNeuralChip/libs/CLIB_MutexQue/CMakeLists.txt&#10;#&#9;README.md" />
     <MESSAGE value="DEVELOPMENT_2026_11_27_1717 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: *Design*, **Implementation**, Testing, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_27_1717.&#10; - zinc_mutex_que v1.4.4.&#10; - zinc_launch_que v1.4.4.&#10;&#10;IMPLEMENTED:&#10; - zinc_stemisphore, v-1.2.3.&#10;   - TestBench/Development boot.&#10;&#10;TODO:&#10; - zinc_epicentre v1.4.1.&#10;&#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_11_28_1650 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_28_1650.&#10; - zinc_mutex_que v1.5.0.&#10; - zinc_stemisphore, v-1.5.0.&#10; - zinc_launch_que v1.5.0.&#10; - zinc_epicentre v11.5.0.&#10;&#10;---&#10;IMPLEMENTED:&#10; - zinc_mutex_que v1.5.0.&#10; - zinc_stemisphore, v-1.5.0.&#10; - zinc_launch_que v1.5.0.&#10; - zinc_epicentre v11.5.0.&#10; &#10;---&#10;TODO:&#10; TEST-BENCH.&#10;&#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_11_28_1654 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_28_1654.&#10; - zinc_mutex_que v1.5.0.&#10; - zinc_stemisphore, v-1.5.0.&#10; - zinc_launch_que v1.5.0.&#10; - zinc_epicentre v11.5.0.&#10;&#10;---&#10;IMPLEMENTED:&#10; - zinc_mutex_que v1.5.0.&#10; - zinc_stemisphore, v-1.5.0.&#10; - zinc_launch_que v1.5.0.&#10; - zinc_epicentre v11.5.0.&#10; &#10;---&#10;TODO:&#10; TEST-BENCH.&#10;&#10;---&#10;---" />
@@ -335,7 +337,8 @@
     <MESSAGE value="PUBLISHED_2026_12_05_1751 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10; &#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_05_1751.&#10; - zinc_epicentre-v1.5.x.&#10; &#10;---&#10;IMPLEMENTED:&#10; - folder structure 'concurrent_interput_request_packet'&#10; - list of threads for concurrency.&#10; - Threads launched - stat_app_thread_Concurrency(.&#10;   &#10;---&#10;---" />
     <MESSAGE value="PUBLISHED_2026_12_06_1527 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10; &#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_06_1527.&#10; - zinc_epicentre-v1.5.x.&#10; &#10;---&#10;IMPLEMENTED:&#10; - added folder structure 'concurrent_interput_request_packet'&#10; - added list of threads for concurrency.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.   &#10;---&#10;---" />
     <MESSAGE value="PUBLISHED_2026_12_06_1724 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10; &#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_06_1724.&#10; - zinc_epicentre-v1.5.x.&#10; &#10;---&#10;IMPLEMENTED:&#10; - NOT ALL member functions return with accuracy, JAM in INSTANTIATION.&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS. &#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'   &#10;---&#10;---" />
-    <option name="LAST_COMMIT_MESSAGE" value="PUBLISHED_2026_12_06_1724 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10; &#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_06_1724.&#10; - zinc_epicentre-v1.5.x.&#10; &#10;---&#10;IMPLEMENTED:&#10; - NOT ALL member functions return with accuracy, JAM in INSTANTIATION.&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS. &#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'   &#10;---&#10;---" />
+    <MESSAGE value="PUBLISHED_2026_12_06_1744 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10; &#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_06_1744.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR LOG &lt;&lt;&lt; hung in &quot;thread 0  :: entered LIB :: wq : CLIB_LaunchQue_Framework_App_Control : stat_REG_boot3_INITIALISE_CLIB_LaunchQue_ptr_list_for_Que_Of_CoreTolaunch(sysThreadId).&quot;&#10; &#10;---&#10;IMPLEMENTED:&#10; - NOT ALL member functions return with accuracy, JAM in INSTANTIATION.&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS. &#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'   &#10;---&#10;---" />
+    <option name="LAST_COMMIT_MESSAGE" value="PUBLISHED_2026_12_06_1744 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10; &#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_06_1744.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR LOG &lt;&lt;&lt; hung in &quot;thread 0  :: entered LIB :: wq : CLIB_LaunchQue_Framework_App_Control : stat_REG_boot3_INITIALISE_CLIB_LaunchQue_ptr_list_for_Que_Of_CoreTolaunch(sysThreadId).&quot;&#10; &#10;---&#10;IMPLEMENTED:&#10; - NOT ALL member functions return with accuracy, JAM in INSTANTIATION.&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS. &#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'   &#10;---&#10;---" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -410,7 +413,7 @@
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/src/CLIB_LaunchQue.cpp</url>
-          <line>280</line>
+          <line>279</line>
           <option name="timeStamp" value="26" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">

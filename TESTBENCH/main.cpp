@@ -12,9 +12,7 @@ using namespace zinc;
 int main() {
     auto sysThreadId = new std::byte{0x00};
     std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: Main : Running..." << std::endl;
-
     zinc::Epicentre::generateProgram(sysThreadId);
-    std::this_thread::sleep_for(std::chrono::seconds(2));
 
     //todo /\ /\ /\
     std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: Main : End!." << std::endl;
