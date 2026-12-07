@@ -1,7 +1,6 @@
-#include "../../../include/independent/CLIB_LeftHemisphore_STRUCT_Input.h"
+#include "../../../include/independent/concurrent_interput_request_packet/CLIB_LeftHemisphore_STRUCT_Input.h"
 #include "../../../include/engine/CLIB_LeftHemisphore_Framework_App.h"
 #include "../../../include/engine/CLIB_LeftHemisphore_Framework_App_Data.h"
-#include <cstddef>
 #include <cstdint>
 #include <iostream>
 #include <list>
@@ -72,7 +71,7 @@
         stat_REG_set_CLIB_LeftHemisphore_STRUCT_Input_playerId(sysThreadId, *newPlayerId);
     }
     void zinc::CLIB_LeftHemisphore_STRUCT_Input::dyn_REG_set_ptr_CLIB_LeftHemisphore_STRUCT_Input_praiseEventId(std::byte* sysThreadId, uint64_t* new_unsignedLongLong) {
-        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: => uint64_t : dyn_REG_set_ptr_CLIB_LeftHemisphore_STRUCT_Input_praiseEventId(sysThreadId)." << std::endl;
+        std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: => uint64_t* : dyn_REG_set_ptr_CLIB_LeftHemisphore_STRUCT_Input_praiseEventId(sysThreadId)." << std::endl;
         stat_REG_set_ptr_CLIB_LeftHemisphore_STRUCT_Input_praiseEventId(sysThreadId, *new_unsignedLongLong);
     }
     void zinc::CLIB_LeftHemisphore_STRUCT_Input::dyn_REG_set_ptr_CLIB_LeftHemisphore_STRUCT_Input_Item_Of_ptr_Inputs_Subset(std::byte* sysThreadId, CLIB_LeftHemisphore_STRUCT_Input_praise0* objInputSubset) {

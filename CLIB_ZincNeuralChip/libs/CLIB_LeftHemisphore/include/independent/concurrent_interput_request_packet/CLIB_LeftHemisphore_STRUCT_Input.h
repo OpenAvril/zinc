@@ -1,10 +1,11 @@
 #ifndef CLIB_OPENEPICENTRE_STRUCT_INPUT_H
 #define CLIB_OPENEPICENTRE_STRUCT_INPUT_H
-#include "../engine/CLIB_LeftHemisphore_Framework.h"
-#include "../independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise0.h"
-#include "../independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise1.h"
-#include "../independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise2.h"
-#include "../independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise3.h"
+#include "../../engine/CLIB_LeftHemisphore_Framework.h"
+#include "../../independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise0.h"
+#include "../../independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise1.h"
+#include "../../independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise2.h"
+#include "../../independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise3.h"
+#include <cstddef>
 #include <list>
 namespace zinc {
     struct CLIB_LeftHemisphore_STRUCT_Input {
@@ -44,7 +45,7 @@ namespace zinc {
         static uint64_t* stat_REG_get_ptr_CLIB_LeftHemisphore_STRUCT_Input_praiseEventId(std::byte* sysThreadId);
         static std::list<class Object*>* stat_REG_get_ptr_CLIB_LeftHemisphore_STRUCT_Input_Subset(std::byte* sysThreadId);
         void stat_REG_set_CLIB_LeftHemisphore_STRUCT_Input_playerId(std::byte* sysThreadId, uint8_t newPraiseId);
-        static void stat_REG_set_ptr_CLIB_LeftHemisphore_STRUCT_Input_praiseEventId(std::byte* sysThreadId, uint64_t new_unsignedLongLong);
+        static void stat_REG_set_ptr_CLIB_LeftHemisphore_STRUCT_Input_praiseEventId(std::byte* sysThreadId, uint64_t );
     };
 }
 #endif

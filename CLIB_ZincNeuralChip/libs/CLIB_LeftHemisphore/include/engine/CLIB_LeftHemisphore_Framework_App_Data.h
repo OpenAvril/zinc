@@ -2,8 +2,8 @@
 #define CLIB_OPENEPICENTRE_FRAMEWORK_APP_DATA_H
 #include "CLIB_LeftHemisphore_Framework_App_Data_Control.h"
 #include "../engine/CLIB_LeftHemisphore_Framework.h"
-#include "../independent/CLIB_LeftHemisphore_STRUCT_Input.h"
-#include "../independent/CLIB_LeftHemisphore_STRUCT_Output.h"
+#include "../independent/concurrent_interput_request_packet/CLIB_LeftHemisphore_STRUCT_Input.h"
+#include "../independent/concurrent_interput_request_packet/CLIB_LeftHemisphore_STRUCT_Output.h"
 #include <array>
 #include <cstddef>
 #include <cstdint>
