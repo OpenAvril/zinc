@@ -35,13 +35,8 @@
   <component name="ChangeListManager">
     <list default="true" id="2fb33d3f-99ba-4f2a-b0ec-fe17b1bccdcf" name="Changes" comment="PUBLISHED_2026_12_07_1442 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10; &#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_07_1442.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR @ set_InputItemsFor_praise0(.&#10;LOG hung in &lt;&lt;&lt; &quot;thread 0 :: entered LIB :: zinc : Epicentre : stat_app_do_CLIB_LeftHemisphore_STRUCT_Input_MetaData(std::byte* sysThreadId, CLIB_LeftHemisphore_Framework* obj, std::byte* handleId, unsigned char* bytesPraiseId)&quot;&#10; &#10;---&#10;IMPLEMENTED:&#10; - member function returns with accuracy.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   -&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS. &#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10; &#10;TODO:&#10; - member function returns with accuracy.&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10;    &#10;---&#10;---">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/include/engine/CLIB_LeftHemisphore_Framework.h" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/include/engine/CLIB_LeftHemisphore_Framework.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/include/engine/CLIB_LeftHemisphore_Framework_App_Data.h" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/include/engine/CLIB_LeftHemisphore_Framework_App_Data.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/include/independent/CLIB_LeftHemisphore_STRUCT_Input.h" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/include/independent/concurrent_interput_request_packet/CLIB_LeftHemisphore_STRUCT_Input.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/include/independent/CLIB_LeftHemisphore_STRUCT_Output.h" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/include/independent/concurrent_interput_request_packet/CLIB_LeftHemisphore_STRUCT_Output.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/include/CLIB_LeftHemisphore.h" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/include/CLIB_LeftHemisphore.h" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/concurrent_interput_request_packet/CLIB_LeftHemisphore_STRUCT_Input.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/concurrent_interput_request_packet/CLIB_LeftHemisphore_STRUCT_Input.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/concurrent_interput_request_packet/CLIB_LeftHemisphore_STRUCT_Output.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/concurrent_interput_request_packet/CLIB_LeftHemisphore_STRUCT_Output.cpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -82,61 +77,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000000011229" />
-      <entry key="S2" value="1.0010293861555575" />
-      <entry key="S5" value="1.0638310847040733" />
-      <entry key="S10" value="1.2530393978685086" />
-      <entry key="S30" value="1.7344823965674263" />
-      <entry key="S60" value="2.238259528731736" />
-      <entry key="M2" value="2.8281418619320764" />
-      <entry key="M5" value="3.4297102136061843" />
-      <entry key="M10" value="3.6947072852073832" />
-      <entry key="M15" value="3.8063085524414495" />
-      <entry key="M30" value="4.696237293271963" />
-      <entry key="H1" value="14.275239566341186" />
-      <entry key="H2" value="54.654502682398956" />
-      <entry key="H4" value="166.68244466575064" />
-      <entry key="D1" value="1374.948594793892" />
-      <entry key="W1" value="2678.0543028195407" />
+      <entry key="MS100" value="1.0000000043691506" />
+      <entry key="MS500" value="1.0212852817912577" />
+      <entry key="S2" value="1.3819617294014002" />
+      <entry key="S5" value="1.6804683662008761" />
+      <entry key="S10" value="1.8249050649625544" />
+      <entry key="S30" value="1.9378527546667148" />
+      <entry key="S60" value="1.968660810576076" />
+      <entry key="M2" value="2.0615442232858863" />
+      <entry key="M5" value="4.854360401952479" />
+      <entry key="M10" value="12.389225431132132" />
+      <entry key="M15" value="18.5842695054766" />
+      <entry key="M30" value="29.700311696850687" />
+      <entry key="H1" value="43.70691200697691" />
+      <entry key="H2" value="81.12123309935191" />
+      <entry key="H4" value="186.801349200537" />
+      <entry key="D1" value="1386.7832494329368" />
+      <entry key="W1" value="2714.513623863447" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="5.308579185001656E-119" />
-      <entry key="S60" value="1.2582290802052244E-59" />
-      <entry key="M2" value="6.155922024927485E-30" />
-      <entry key="M5" value="4.714180062656026E-12" />
-      <entry key="M10" value="6.015328192122156E-6" />
-      <entry key="M15" value="7.333855106888368E-4" />
-      <entry key="M30" value="0.11110384331162847" />
-      <entry key="H1" value="1.8574094488644235" />
-      <entry key="H2" value="10.085722453287339" />
-      <entry key="H4" value="34.97769308844346" />
-      <entry key="D1" value="333.0776848573103" />
-      <entry key="W1" value="673.7823765448122" />
+      <entry key="S2" value="1.910858439972199E-136" />
+      <entry key="S5" value="5.1581195781512495E-55" />
+      <entry key="S10" value="7.182004997318818E-28" />
+      <entry key="S30" value="8.955336329732787E-10" />
+      <entry key="S60" value="2.9925902799199648E-5" />
+      <entry key="M2" value="0.005529942705064746" />
+      <entry key="M5" value="0.20550800827971974" />
+      <entry key="M10" value="1.2849079146363043" />
+      <entry key="M15" value="2.6151204455969514" />
+      <entry key="M30" value="5.557192952911591" />
+      <entry key="H1" value="9.141110189289" />
+      <entry key="H2" value="17.352145780131803" />
+      <entry key="H4" value="41.01900411240404" />
+      <entry key="D1" value="336.7242878254859" />
+      <entry key="W1" value="683.3715544336883" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.7169776240079136" />
-      <entry key="MS500" value="0.9356234978324579" />
-      <entry key="S2" value="0.9845162333275682" />
-      <entry key="S5" value="1.0568195928467419" />
-      <entry key="S10" value="1.2489651608886398" />
-      <entry key="S30" value="1.7326814839503761" />
-      <entry key="S60" value="2.237171039416561" />
-      <entry key="M2" value="2.82749659895772" />
-      <entry key="M5" value="3.4294122984719158" />
-      <entry key="M10" value="3.694555649154504" />
-      <entry key="M15" value="3.8069311507444366" />
-      <entry key="M30" value="4.807022888216039" />
-      <entry key="H1" value="16.13029171237421" />
-      <entry key="H2" value="64.73346551263592" />
-      <entry key="H4" value="201.64786678828014" />
-      <entry key="D1" value="1708.005799346471" />
-      <entry key="W1" value="3351.830495767583" />
+      <entry key="MS100" value="3.7103841683088378E-6" />
+      <entry key="MS500" value="0.08246376126973866" />
+      <entry key="S2" value="0.680836998980132" />
+      <entry key="S5" value="1.2415131450799968" />
+      <entry key="S10" value="1.5627380194393528" />
+      <entry key="S30" value="1.8386619701665659" />
+      <entry key="S60" value="1.9174442111028585" />
+      <entry key="M2" value="2.040576772026815" />
+      <entry key="M5" value="5.042576988367167" />
+      <entry key="M10" value="13.655082415372311" />
+      <entry key="M15" value="21.180281645326648" />
+      <entry key="M30" value="35.241863190652374" />
+      <entry key="H1" value="52.83651426766155" />
+      <entry key="H2" value="98.46246915528124" />
+      <entry key="H4" value="227.80660988513944" />
+      <entry key="D1" value="1723.4869966971546" />
+      <entry key="W1" value="3397.8789354351675" />
     </decayedShown>
   </component>
   <component name="ProjectApplicationVersion">
@@ -154,34 +149,34 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "CMake Application.TESTBENCH.executor": "Run",
-    "CidrDebugProfileConversion": "true",
-    "CidrDebugProfileConversion262": "true",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.RadMigrateCodeStyle": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cf.first.check.clang-format": "false",
-    "cidr.known.project.marker": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "DEVELOPMENT",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/brenton-james/CLionProjects/zinc/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/include/independent/concurrent_interput_request_packet",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;CMake Application.TESTBENCH.executor&quot;: &quot;Run&quot;,
+    &quot;CidrDebugProfileConversion&quot;: &quot;true&quot;,
+    &quot;CidrDebugProfileConversion262&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;DEVELOPMENT&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/brenton-james/CLionProjects/zinc/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/include/independent/concurrent_interput_request_packet&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/include/independent/concurrent_interput_request_packet" />
@@ -243,39 +238,18 @@
       <item itemvalue="CMake Application.zinc_stemisphore" />
     </list>
   </component>
-  <component name="SelectedDebugProfileService">{
-  &quot;profileIdByStamp&quot;: [
+  <component name="SelectedDebugProfileService"><![CDATA[{
+  "profileIdByStamp": [
     {
-      &quot;first&quot;: {
-        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.TESTBENCH&quot;,
-        &quot;cmake&quot;: &quot;CMakeBuildProfile:Debug&quot;
+      "first": {
+        "##RUN_CONFIGURATION##": "CMake Application.TESTBENCH",
+        "cmake": "CMakeBuildProfile:Debug"
       },
-      &quot;second&quot;: &quot;0f33b337-bf07-49b1-b36b-bed896229a10&quot;
-    },
-    {
-      &quot;first&quot;: {
-        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.SoothCute&quot;,
-        &quot;cmake&quot;: &quot;CMakeBuildProfile:Debug&quot;
-      },
-      &quot;second&quot;: &quot;0f33b337-bf07-49b1-b36b-bed896229a10&quot;
-    },
-    {
-      &quot;first&quot;: {
-        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.SoothCute&quot;,
-        &quot;cmake&quot;: null
-      },
-      &quot;second&quot;: &quot;0f33b337-bf07-49b1-b36b-bed896229a10&quot;
-    },
-    {
-      &quot;first&quot;: {
-        &quot;##RUN_CONFIGURATION##&quot;: &quot;CMake Application.TESTBENCH&quot;,
-        &quot;cmake&quot;: null
-      },
-      &quot;second&quot;: &quot;0f33b337-bf07-49b1-b36b-bed896229a10&quot;
+      "second": "5b331d3d-b57a-456c-81fc-9afdea81a896"
     }
   ],
-  &quot;modificationCount&quot;: 14
-}</component>
+  "modificationCount": 17
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -437,6 +411,21 @@
           <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus_Framework_Global.cpp</url>
           <line>165</line>
           <option name="timeStamp" value="33" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
+          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore.cpp</url>
+          <line>60</line>
+          <option name="timeStamp" value="42" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
+          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore.cpp</url>
+          <line>555</line>
+          <option name="timeStamp" value="43" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
+          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore.cpp</url>
+          <line>547</line>
+          <option name="timeStamp" value="44" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
