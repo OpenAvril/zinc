@@ -1,7 +1,6 @@
 #include "../include/CLIB_LeftHemisphore_Framework_Global.h"
 #include <cfloat>
 #include <climits>
-#include <cstdint>
 #include <cstring>
 #include <iostream>
 #include <ostream>

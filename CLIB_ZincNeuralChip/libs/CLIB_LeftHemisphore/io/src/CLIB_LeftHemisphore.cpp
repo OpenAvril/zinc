@@ -173,7 +173,7 @@
 		zinc::LaunchQue::terminateProgaram(sysThreadId);
 		zinc::LaunchQue::threadRequestlaunch(sysThreadId, BYTE, BYTE);
 		zinc::LaunchQue::threadEnd(sysThreadId, BYTE, BYTE);
-/*
+
 		std::byte* tempE0 = zinc::Epicentre::gernerateHandle(sysThreadId);
 		//zinc::Epicentre::generateProgram(sysThreadId);
 		unsigned char* tempE1 = zinc::Epicentre::get_Output(sysThreadId, BYTE, praiseId);
@@ -188,7 +188,6 @@
 		zinc::Epicentre::set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);
 		zinc::Epicentre::reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);
 		zinc::Epicentre::terminateProgram(sysThreadId);
-*/
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: done Program - INSTANTIATE." << std::endl;
 
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: started Program - LAUNCH." << std::endl;

@@ -14,10 +14,8 @@ int main() {
     std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: Main : Running..." << std::endl;
     zinc::Epicentre::generateProgram(sysThreadId);
 
-
     //todo /\ /\ /\
 
-    while (true) {}
     std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: Main : End!." << std::endl;
     return 0;
 }
