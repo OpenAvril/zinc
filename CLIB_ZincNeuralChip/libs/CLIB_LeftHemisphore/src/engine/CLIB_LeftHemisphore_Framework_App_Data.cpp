@@ -248,14 +248,14 @@
     void zinc::CLIB_LeftHemisphore_Framework_App_Data::stat_REG_boot2_SUBSTANTIATE_CLIB_LeftHemisphore_Framework_App_Data_stack_Of_InputPraise(std::byte* sysThreadId, CLIB_LeftHemisphore_Framework* obj) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Data : stat_REG_boot2_SUBSTANTIATE_CLIB_LeftHemisphore_Framework_App_Data_stack_Of_InputPraise(sysThreadId)." << std::endl;
         stat_REG_ptr_vector_Of_stack_Of_InputPraise = new std::vector<zinc::CLIB_LeftHemisphore_STRUCT_Input*>();
-        while (stat_REG_get_ptr_CLIB_LeftHemisphore_Framework_App_Data_vector_Of_stack_Of_InputPraise(sysThreadId) == nullptr) {}
+        stat_REG_get_ptr_CLIB_LeftHemisphore_Framework_App_Data_vector_Of_stack_Of_InputPraise(sysThreadId)->resize(1);
         *stat_REG_ptr_vector_Of_stack_Of_InputPraise = { nullptr };
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Data : stat_REG_boot2_SUBSTANTIATE_CLIB_LeftHemisphore_Framework_App_Data_stack_Of_InputPraise(sysThreadId)." << std::endl;
     }
     void zinc::CLIB_LeftHemisphore_Framework_App_Data::stat_REG_boot2_SUBSTANTIATE_CLIB_LeftHemisphore_Framework_App_Data_stack_Of_OutputPraise(std::byte* sysThreadId, CLIB_LeftHemisphore_Framework* obj) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Data : stat_REG_boot2_SUBSTANTIATE_CLIB_LeftHemisphore_Framework_App_Data_stack_Of_OutputPraise(sysThreadId)." << std::endl;
         stat_REG_ptr_vector_Of_stack_Of_OutputPraise = new std::vector<zinc::CLIB_LeftHemisphore_STRUCT_Output*>();
-        while (stat_REG_get_ptr_CLIB_LeftHemisphore_Framework_App_Data_vector_Of_stack_Of_OutputPraise(sysThreadId) == nullptr) {}
+        stat_REG_get_ptr_CLIB_LeftHemisphore_Framework_App_Data_vector_Of_stack_Of_OutputPraise(sysThreadId)->resize(1);
         *stat_REG_ptr_vector_Of_stack_Of_OutputPraise = { nullptr };
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Data : stat_REG_boot2_SUBSTANTIATE_CLIB_LeftHemisphore_Framework_App_Data_stack_Of_OutputPraise(sysThreadId)." << std::endl;
     }

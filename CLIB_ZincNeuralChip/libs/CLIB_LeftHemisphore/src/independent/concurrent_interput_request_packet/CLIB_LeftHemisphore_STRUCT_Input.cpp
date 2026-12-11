@@ -5,7 +5,7 @@
 #include <iostream>
 #include <list>
     uint8_t* zinc::CLIB_LeftHemisphore_STRUCT_Input::stat_REG_ptr_LeftHemishpore_STRUCT_Input_playerId;
-    uint64_t* zinc::CLIB_LeftHemisphore_STRUCT_Input::stat_REG_ptr_LeftHemishpore_STRUCT_Input_praiseEventId;
+    uint64_t* zinc::CLIB_LeftHemisphore_STRUCT_Input::stat_REG_ptr_LeftHemishpore_STRUCT_Input_praiseEventId;//
     std::list<zinc::Object*>* zinc::CLIB_LeftHemisphore_STRUCT_Input::stat_REG_ptr_LeftHemishpore_STRUCT_Input_Subset;
 // public.
     void zinc::CLIB_LeftHemisphore_STRUCT_Input::dyn_APP_select_And_Set_LeftHemishpore_STRUCT_Input_Subset(std::byte* sysThreadId, CLIB_LeftHemisphore_Framework* obj, uint64_t* praiseEventId) {
