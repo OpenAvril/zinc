@@ -33,12 +33,59 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2fb33d3f-99ba-4f2a-b0ec-fe17b1bccdcf" name="Changes" comment="PUBLISHED_2026_12_11_1500 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_11_1500.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR exits @ &quot;thread   :: =&gt; double : stat_REG_set_Item_Input_praise2_valueA(sysThreadId).&quot;&#10;&#10;---&#10;IMPLEMENTED:&#10; - member function returns with accuracy.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   -&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - member function returns with accuracy.&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10;&#10;---&#10;---">
+    <list default="true" id="2fb33d3f-99ba-4f2a-b0ec-fe17b1bccdcf" name="Changes" comment="PUBLISHED_2026_12_11_1600 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_11_1600.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR exits @ &quot;threads booting.&#10;&#10;---&#10;IMPLEMENTED:&#10; - member function returns.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - implement library .a file instead of native source.&#10; - member function returns with accuracy.&#10;&#10;---&#10;---">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/include/CLIB_LeftHemisphore.h" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/include/CLIB_LeftHemisphore.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/BNI/BNITT/io/src/BNITT.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/BNI/BNITT/io/src/BNITT.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/BNI/BNN/BNN_Archiving/io/src/BNN_Arch.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/BNI/BNN/BNN_Archiving/io/src/BNN_Arch.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/BNI/BNN/CLIB_BNI_BNN_Design_Suite/io/src/BNIDS.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/BNI/BNN/CLIB_BNI_BNN_Design_Suite/io/src/BNIDS.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/src/CLIB_LaunchQue.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/src/CLIB_LaunchQue.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/src/CLIB_LaunchQue_Framework_Global.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/src/CLIB_LaunchQue_Framework_Global.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_App.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_App.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_App_Control.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_App_Control.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_Execute.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/src/CLIB_LaunchQue_Framework_Execute.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore_Framework_Global.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore_Framework_Global.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Algorithms.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Algorithms.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Data.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Data.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Data_Control.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Data_Control.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Execute.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Execute.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Execute_Control.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Execute_Control.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/concurrent_interput_request_packet/CLIB_LeftHemisphore_STRUCT_Input.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/concurrent_interput_request_packet/CLIB_LeftHemisphore_STRUCT_Input.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/concurrent_interput_request_packet/CLIB_LeftHemisphore_STRUCT_Output.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/concurrent_interput_request_packet/CLIB_LeftHemisphore_STRUCT_Output.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise0.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise0.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise1.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise1.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise2.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise2.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise3.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise3.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Output_praise0.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Output_praise0.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Output_praise1.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Output_praise1.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Output_praise2.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Output_praise2.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Output_praise3.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Output_praise3.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_User_Algorithm.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_User_Algorithm.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_User_Input.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_User_Input.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_User_Output.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_User_Output.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/threads/CLIB_LeftHemisphore_STRUCT_Concurrent.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/threads/CLIB_LeftHemisphore_STRUCT_Concurrent.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/io/src/CLIB_MutexQue.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/io/src/CLIB_MutexQue.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/io/src/CLIB_MutexQue_Framework_Global.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/io/src/CLIB_MutexQue_Framework_Global.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/src/CLIB_MutexQue_Framework.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/src/CLIB_MutexQue_Framework.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/src/CLIB_MutexQue_Framework_App.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/src/CLIB_MutexQue_Framework_App.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/src/CLIB_MutexQue_Framework_App_Control.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/src/CLIB_MutexQue_Framework_App_Control.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus_Framework_Global.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus_Framework_Global.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/CLIB_SystemBus_Framework.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/CLIB_SystemBus_Framework.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/CLIB_SystemBus_Framework_App.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/CLIB_SystemBus_Framework_App.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/CLIB_SystemBus_Framework_App_Execute.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/CLIB_SystemBus_Framework_App_Execute.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/independent/CLIB_Bus_STRUCT_SingleBus.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/independent/CLIB_Bus_STRUCT_SingleBus.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/independent/CLIB_Bus_STRUCT_SingleBus_Framework.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/independent/CLIB_Bus_STRUCT_SingleBus_Framework.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/independent/CLIB_Bus_STRUCT_SingleBus_Framework_App.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/independent/CLIB_Bus_STRUCT_SingleBus_Framework_App.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/independent/CLIB_Bus_STRUCT_SingleBus_Framework_App_Data.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/independent/CLIB_Bus_STRUCT_SingleBus_Framework_App_Data.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/independent/CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/independent/CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/independent/CLIB_Bus_STRUCT_SingleBus_Framework_Global.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/independent/CLIB_Bus_STRUCT_SingleBus_Framework_Global.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_ThreadsLog/libs/CLIB_MutexQueForThreadsLog/io/src/CLIB_MutexQueForThreadsLog.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_ThreadsLog/libs/CLIB_MutexQueForThreadsLog/io/src/CLIB_MutexQueForThreadsLog.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_ThreadsLog/libs/CLIB_MutexQueForThreadsLog/src/CLIB_MutexQueForThreadsLog_Framework_App.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_ThreadsLog/libs/CLIB_MutexQueForThreadsLog/src/CLIB_MutexQueForThreadsLog_Framework_App.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TESTBENCH/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/TESTBENCH/main.cpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -79,61 +126,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.94195084886356E-310" />
-      <entry key="S5" value="1.6435718762290867E-124" />
-      <entry key="S10" value="1.9707889671560495E-62" />
-      <entry key="S30" value="5.543131271058938E-21" />
-      <entry key="S60" value="1.4974210360140748E-10" />
-      <entry key="M2" value="3.3155873010593894E-5" />
-      <entry key="M5" value="0.06980864086815206" />
-      <entry key="M10" value="0.9770445229930171" />
-      <entry key="M15" value="2.443174635885951" />
-      <entry key="M30" value="7.381257155998503" />
-      <entry key="H1" value="19.51916528186072" />
-      <entry key="H2" value="50.639047270998745" />
-      <entry key="H4" value="138.495339788918" />
-      <entry key="D1" value="1303.6871892320642" />
-      <entry key="W1" value="2721.844976355093" />
+      <entry key="MS100" value="2.2805417403478638E-259" />
+      <entry key="MS500" value="1.868992699993812E-52" />
+      <entry key="S2" value="1.16923525355147E-13" />
+      <entry key="S5" value="6.7167743874448195E-6" />
+      <entry key="S10" value="0.0025917757139291915" />
+      <entry key="S30" value="0.14511855514582742" />
+      <entry key="S60" value="0.5226653136607945" />
+      <entry key="M2" value="1.6160938407549108" />
+      <entry key="M5" value="7.514567096918441" />
+      <entry key="M10" value="17.570923574335733" />
+      <entry key="M15" value="24.97021375771043" />
+      <entry key="M30" value="38.47682943966717" />
+      <entry key="H1" value="55.194537865735214" />
+      <entry key="H2" value="86.84641929295285" />
+      <entry key="H4" value="170.9598951601676" />
+      <entry key="D1" value="1324.8742779437364" />
+      <entry key="W1" value="2767.426006688258" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0000089480477026" />
-      <entry key="MS500" value="1.1055064157209182" />
-      <entry key="S2" value="1.855497897150639" />
-      <entry key="S5" value="2.4072837942707674" />
-      <entry key="S10" value="2.6743012926188463" />
-      <entry key="S30" value="2.8840972506185762" />
-      <entry key="S60" value="2.941075041476168" />
-      <entry key="M2" value="2.9704918249948085" />
-      <entry key="M5" value="3.026556933076643" />
-      <entry key="M10" value="3.4163074622191285" />
-      <entry key="M15" value="4.191175694066782" />
-      <entry key="M30" value="7.092651093185474" />
-      <entry key="H1" value="12.49383606837197" />
-      <entry key="H2" value="21.89825060829256" />
-      <entry key="H4" value="43.26024754335397" />
-      <entry key="D1" value="330.4544686800207" />
-      <entry key="W1" value="699.0836926225152" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000000272606" />
+      <entry key="S30" value="1.0006071110438781" />
+      <entry key="S60" value="1.0426939765846266" />
+      <entry key="M2" value="1.3782883103977757" />
+      <entry key="M5" value="2.689158096080103" />
+      <entry key="M10" value="4.135710709977706" />
+      <entry key="M15" value="5.121119166906897" />
+      <entry key="M30" value="7.723827012756933" />
+      <entry key="H1" value="12.922666681706282" />
+      <entry key="H2" value="22.558917193156997" />
+      <entry key="H4" value="43.69160645343776" />
+      <entry key="D1" value="328.7339363284023" />
+      <entry key="W1" value="703.4228234080751" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0042745922730041234" />
-      <entry key="MS500" value="0.3617861180061525" />
-      <entry key="S2" value="1.3701426563703079" />
-      <entry key="S5" value="2.126669324290351" />
-      <entry key="S10" value="2.5126051004888317" />
-      <entry key="S30" value="2.824526538367173" />
-      <entry key="S60" value="2.910514294759825" />
-      <entry key="M2" value="2.9550426523670765" />
-      <entry key="M5" value="3.089888772920691" />
-      <entry key="M10" value="4.388484672614139" />
-      <entry key="M15" value="6.628555927831996" />
-      <entry key="M30" value="14.464688193981992" />
-      <entry key="H1" value="32.00036259488446" />
-      <entry key="H2" value="72.52359644133459" />
-      <entry key="H4" value="181.74080754888433" />
-      <entry key="D1" value="1634.1214364005016" />
-      <entry key="W1" value="3420.9222803233183" />
+      <entry key="MS100" value="3.752136673066435E-4" />
+      <entry key="MS500" value="0.20646941623392998" />
+      <entry key="S2" value="0.6740838658685833" />
+      <entry key="S5" value="0.8540594406618559" />
+      <entry key="S10" value="0.9263789786100747" />
+      <entry key="S30" value="1.1127536258848763" />
+      <entry key="S60" value="1.5400414880017785" />
+      <entry key="M2" value="2.9711374666685386" />
+      <entry key="M5" value="10.181394340816246" />
+      <entry key="M10" value="21.687898988869502" />
+      <entry key="M15" value="30.075630111921015" />
+      <entry key="M30" value="46.18854926204474" />
+      <entry key="H1" value="68.1051640320035" />
+      <entry key="H2" value="109.39252876107665" />
+      <entry key="H4" value="214.63743257664265" />
+      <entry key="D1" value="1653.58827251333" />
+      <entry key="W1" value="3470.8424295481364" />
     </decayedShown>
   </component>
   <component name="ProjectApplicationVersion">
@@ -151,34 +198,34 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;CMake Application.TESTBENCH.executor&quot;: &quot;Run&quot;,
-    &quot;CidrDebugProfileConversion&quot;: &quot;true&quot;,
-    &quot;CidrDebugProfileConversion262&quot;: &quot;true&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
-    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;DEVELOPMENT&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/brenton-james/CLionProjects/zinc/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/include/independent/concurrent_interput_request_packet&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "CMake Application.TESTBENCH.executor": "Run",
+    "CidrDebugProfileConversion": "true",
+    "CidrDebugProfileConversion262": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "DEVELOPMENT",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/brenton-james/CLionProjects/zinc/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/include/independent/concurrent_interput_request_packet",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/include/independent/concurrent_interput_request_packet" />
@@ -291,7 +338,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="DEVELOPMENT_2026_11_29_2044 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_29_2044.&#10; - zinc_mutex_que v1.5.2.&#10; - zinc_stemisphore, v-1.5.2. **UNDER DEVELOPMENT**&#10; - zinc_launch_que v1.5.2.&#10; - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;IMPLEMENTED:&#10; - boot - generateProgram();&#10; - public global for static mangle converts.&#10;   - zinc_mutex_que v1.5.2.&#10;   - zinc_stemisphore, v-1.5.2. **UNDER DEVELOPMENT**&#10;   - zinc_launch_que v1.5.2.&#10;   - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;TODO:&#10; - zinc_stemisphore, v-1.5.2.&#10;   - DATA: isNewDataReadyForInput.&#10;   - DATA: isNewDataReadyForOutput.&#10; - TEST-BENCH of **UNDER DEVELOPMENT**&#10; &#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_11_230_1315 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_230_1315.&#10; - zinc_mutex_que v1.5.2.&#10; - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10; - zinc_launch_que v1.5.2.&#10; - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;IMPLEMENTED:&#10; - boot - generateProgram();&#10; - public global for static mangle converts.&#10;   - zinc_mutex_que v1.5.2.&#10;   - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;     - Ticket class mangler, Java &lt;=&gt; C++.&#10;     - DATA: isNewDataReadyForInput.&#10;     - DATA: isNewDataReadyForOutput.&#10;   - zinc_launch_que v1.5.2.&#10;   - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;TODO:&#10; - TEST-BENCH of **UNDER DEVELOPMENT**&#10; &#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_11_30_1402 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_30_1402.&#10; - zinc_mutex_que v1.5.2.&#10; - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10; - zinc_launch_que v1.5.2.&#10; - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;IMPLEMENTED:&#10; - boot - generateProgram();&#10; - public global for static mangle converts.&#10;   - zinc_mutex_que v1.5.2.&#10;   - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;     - Ticket class mangler, Java &lt;=&gt; C++.&#10;     - DATA: isNewDataReadyForInput.&#10;     - DATA: isNewDataReadyForOutput.&#10;   - zinc_launch_que v1.5.2.&#10;   - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;TODO:&#10; - TEST-BENCH of zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;   - generateProgram() PASS&#10;   - generateHandle() PASS&#10;   - load() ERROR&#10; &#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_11_30_1428 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_30_1428.&#10; - zinc_mutex_que v1.5.2.&#10; - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10; - zinc_launch_que v1.5.2.&#10; - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;IMPLEMENTED:&#10; - boot - generateProgram();&#10; - public global for static mangle converts.&#10;   - zinc_mutex_que v1.5.2.&#10;   - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;     - Ticket class mangler, Java &lt;=&gt; C++.&#10;     - DATA: isNewDataReadyForInput.&#10;     - DATA: isNewDataReadyForOutput.&#10;   - zinc_launch_que v1.5.2.&#10;   - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;TODO:&#10; - TEST-BENCH of zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;   - generateProgram() PASS&#10;   - generateHandle() PASS&#10;   - reInitialiseHandle() ERROR&#10;   - load() ERROR&#10; &#10;---&#10;---" />
@@ -316,7 +362,8 @@
     <MESSAGE value="PUBLISHED_2026_12_11_1342 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_11_1342.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR exits @ &quot;thread 0 :: thread 0 :: =&gt; double : stat_REG_set_Item_Input_praise1_valueA(sysThreadId).&quot;&#10;---&#10;IMPLEMENTED:&#10; - member function returns with accuracy.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - member function returns with accuracy.&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10;&#10;---&#10;---" />
     <MESSAGE value="PUBLISHED_2026_12_11_1457 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_SUCCESS&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_11_1457.&#10; - zinc_mutex_que v1.5.4.&#10; - zinc_launch_que v1.5.4.&#10;&#10;---&#10;IMPLEMENTED:&#10;all execute and return, accuracy not sure.&#10; - zinc_mutex_que v1.5.4.&#10;   - generateProgram(&#10;   - generateHandle(&#10;   - reInitialiseHandle(&#10;   - endByUnlock(&#10;   - startByLock(&#10;   - terminateProgram(&#10; - zinc_launch_que v1.5.4.&#10;   - get_coreIdTolaunch(&#10;   - get_FlagSTATEisActive(&#10;   - get_FlagSTATEofConcurrentCore(&#10;   - get_FlagisIdle(&#10;   - get_FlagSTATEofThreadToLaunch(&#10;   - set_FlagSTATEofConcurrentCore(&#10;   - threadRequestlaunch(&#10;   - terminateProgaram(&#10;   - threadEnd(&#10;   &#10;---&#10;---" />
     <MESSAGE value="PUBLISHED_2026_12_11_1500 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_11_1500.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR exits @ &quot;thread   :: =&gt; double : stat_REG_set_Item_Input_praise2_valueA(sysThreadId).&quot;&#10;&#10;---&#10;IMPLEMENTED:&#10; - member function returns with accuracy.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   -&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - member function returns with accuracy.&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10;&#10;---&#10;---" />
-    <option name="LAST_COMMIT_MESSAGE" value="PUBLISHED_2026_12_11_1500 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_11_1500.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR exits @ &quot;thread   :: =&gt; double : stat_REG_set_Item_Input_praise2_valueA(sysThreadId).&quot;&#10;&#10;---&#10;IMPLEMENTED:&#10; - member function returns with accuracy.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   -&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - member function returns with accuracy.&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10;&#10;---&#10;---" />
+    <MESSAGE value="PUBLISHED_2026_12_11_1600 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_11_1600.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR exits @ &quot;threads booting.&#10;&#10;---&#10;IMPLEMENTED:&#10; - member function returns.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - implement library .a file instead of native source.&#10; - member function returns with accuracy.&#10;&#10;---&#10;---" />
+    <option name="LAST_COMMIT_MESSAGE" value="PUBLISHED_2026_12_11_1600 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_11_1600.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR exits @ &quot;threads booting.&#10;&#10;---&#10;IMPLEMENTED:&#10; - member function returns.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - implement library .a file instead of native source.&#10; - member function returns with accuracy.&#10;&#10;---&#10;---" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -421,22 +468,22 @@
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore.cpp</url>
-          <line>545</line>
+          <line>546</line>
           <option name="timeStamp" value="43" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore.cpp</url>
-          <line>538</line>
+          <line>539</line>
           <option name="timeStamp" value="44" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore.cpp</url>
-          <line>339</line>
+          <line>340</line>
           <option name="timeStamp" value="46" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore.cpp</url>
-          <line>421</line>
+          <line>422</line>
           <option name="timeStamp" value="47" />
         </line-breakpoint>
       </breakpoints>

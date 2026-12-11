@@ -11,10 +11,13 @@
 using namespace zinc;
 int main() {
     auto sysThreadId = new std::byte{0x00};
-    std::cout << "thread " << static_cast<uint8_t>(*sysThreadId) << " :: Main : Running..." << std::endl;
+    std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: Main : Running..." << std::endl;
     zinc::Epicentre::generateProgram(sysThreadId);
 
+
     //todo /\ /\ /\
-    std::cout << "thread " << static_cast<uint8_t>(*sysThreadId) << " :: Main : End!." << std::endl;
+
+    while (true) {}
+    std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: Main : End!." << std::endl;
     return 0;
 }
