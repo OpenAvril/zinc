@@ -35,7 +35,7 @@ extern "C" {
 			static void CLIB_LeftHemisphore_stat_REG_boot1_DEFINE_CLIB_LeftHemisphore_isFLAG_INSTANTIATED(std::byte* sysThreadId);
 			static void CLIB_LeftHemisphore_stat_REG_boot2_SUBSTANTIATE_CLIB_LeftHemisphore_isFLAG_INSTANTIATED(std::byte* sysThreadId);
 			static void CLIB_LeftHemisphore_stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_isFLAG_INSTANTIATED(std::byte* sysThreadId);
-			static std::array<bool, 15>* CLIB_LeftHemisphore_stat_REG_flag_CLIB_LeftHemisphore_array_isINSTANTIATED(std::byte* sysThreadId);
+			static std::array<bool, 15>* CLIB_LeftHemisphore_stat_REG_get_flag_CLIB_LeftHemisphore_array_isINSTANTIATED(std::byte* sysThreadId);
 		};
 	}
 }

@@ -55,7 +55,7 @@ bool* zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control::stat_REG_ptr_CLIB
 	}
 	bool zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control::dyn_REG_get_FLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInstantiated(std::byte* sysThreadId) {
 		std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: <= bool : dyn_REG_get_FLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised(sysThreadId)." << std::endl;
-		return stat_REG_get_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised(sysThreadId);
+		return stat_REG_get_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInstantiated(sysThreadId);
 	}
 	bool zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control::dyn_REG_get_LeftHemishpore_Execute_Control_ItemOnListOf_FLAGisThreadInitialised(std::byte* sysThreadId, uint8_t* concurrnetThreadId)	{
 		std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: <= bool : dyn_REG_get_LeftHemishpore_Execute_Control_ItemOnListOf_FLAGisThreadInitialised(sysThreadId)." << std::endl;
@@ -182,17 +182,7 @@ bool* zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control::stat_REG_ptr_CLIB
 	}
 	bool* zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control::stat_REG_get_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInstantiated(std::byte* sysThreadId) {
 		std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: <= std::array<bool, 3>* : stat_REG_get_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised(sysThreadId). " << std::endl;
-		bool* result = nullptr;
-		result = new bool(false);
-		for (auto* concurrentThreadId = new std::byte{0x00}; *concurrentThreadId < static_cast<std::byte>(stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised->size()); concurrentThreadId++) {
-			auto temp = stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised->begin();
-			std::advance(temp, std::to_integer<std::uint8_t>(*concurrentThreadId));
-			if (*temp == true) {
-				*result = true;
-				break;
-			}
-		}
-		stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised = result;
+
 		return stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInstantiated;
 	}
 	std::list<bool>* zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control::stat_get_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised(std::byte* sysThreadId) {

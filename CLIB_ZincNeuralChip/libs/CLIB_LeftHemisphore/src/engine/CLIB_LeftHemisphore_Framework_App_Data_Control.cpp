@@ -27,12 +27,12 @@
     }
     void zinc::CLIB_LeftHemisphore_Framework_App_Data_Control::app_FUNCT_flip_CLIB_LeftHemisphore_Framework_App_Data_Control_REG_Input_DoubleBuffer(std::byte* sysThreadId, class CLIB_LeftHemisphore_Framework* obj) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Data_Control : app_FUNCT_flip_CLIB_LeftHemisphore_Framework_App_Data_Control_REG_Input_DoubleBuffer(sysThreadId)." << std::endl;
-        obj->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Data(sysThreadId)->dyn_CLASS_get_ptr_dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App_Data_Control(sysThreadId)->app_FUNCT_flip_CLIB_LeftHemisphore_Framework_App_Data_Control_REG_Input_DoubleBuffer(sysThreadId, obj);
+        *stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Data_Control_ItemSideToWRITE_For_doubleBufferOfInput = !*stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Data_Control_ItemSideToWRITE_For_doubleBufferOfInput;
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Data_Control : app_FUNCT_flip_CLIB_LeftHemisphore_Framework_App_Data_Control_REG_Input_DoubleBuffer(sysThreadId)." << std::endl;
     }
     void zinc::CLIB_LeftHemisphore_Framework_App_Data_Control::app_FUNCT_flip_CLIB_LeftHemisphore_Framework_App_Data_Control_REG_Output_DoubleBuffer(std::byte* sysThreadId, class CLIB_LeftHemisphore_Framework* obj) {
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Data_Control : app_FUNCT_flip_CLIB_LeftHemisphore_Framework_App_Data_Control_REG_Output_DoubleBuffer(sysThreadId)." << std::endl;
-        obj->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Data(sysThreadId)->dyn_CLASS_get_ptr_dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App_Data_Control(sysThreadId)->app_FUNCT_flip_CLIB_LeftHemisphore_Framework_App_Data_Control_REG_Output_DoubleBuffer(sysThreadId, obj);
+        *stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Data_Control_ItemSideToWRITE_For_doubleBufferOfOutput = !*stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Data_Control_ItemSideToWRITE_For_doubleBufferOfOutput;
         std::cout << "thread " << static_cast<uint64_t>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Data_Control : app_FUNCT_flip_CLIB_LeftHemisphore_Framework_App_Data_Control_REG_Output_DoubleBuffer(sysThreadId)." << std::endl;
     }
     void zinc::CLIB_LeftHemisphore_Framework_App_Data_Control::app_FUNCT_pop_CLIB_LeftHemisphore_Framework_App_Data_Control_STACK_Of_Input(std::byte* sysThreadId, CLIB_LeftHemisphore_Framework* obj, uint8_t* concurrentThreadId) {
