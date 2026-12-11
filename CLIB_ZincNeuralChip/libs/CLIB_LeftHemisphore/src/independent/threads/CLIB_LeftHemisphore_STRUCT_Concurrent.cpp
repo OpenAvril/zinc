@@ -80,9 +80,6 @@ uint8_t* zinc::CLIB_LeftHemisphore_STRUCT_Concurrent::stat_REG_CLIB_LeftHemispho
         std::cout << "A" << std::endl;
         bool* checkPass = new bool(false);
         while (!checkPass) {
-            while (zinc::Epicentre::get_FLAG_isPrimed(sysThreadId, handleId)) {
-
-            }
             zinc::MutexQue::startByLock(sysThreadId, CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, obj->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Execute(sysThreadId)->dyn_PGM_get_HandleId_For_CLIB_MutexQue_Epicentre_MetaData(sysThreadId)), CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, reinterpret_cast<uint64_t*>(concurrentThreadId)));
             std::cout << "B" << std::endl;
             obj->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Execute(sysThreadId)->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control(sysThreadId)->dyn_REG_set_LeftHemishpore_Execute_Control_ItemOnListOf_FLAGisThreadInitialised(sysThreadId, concurrentThreadId, !*checkPass);

@@ -60,7 +60,7 @@
     void zinc::CLIB_LeftHemisphore_Framework_App_Data_Control::app_FUNCT_push_CLIB_LeftHemisphore_Framework_App_Data_Control_STACK_Of_Input(std::byte* sysThreadId, CLIB_LeftHemisphore_Framework* obj) {
         std::cout << "thread " << static_cast<uint8_t>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Data_Control : app_FUNCT_push_CLIB_LeftHemisphore_Framework_App_Data_Control_STACK_Of_Input(sysThreadId)." << std::endl;
         obj->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Data(sysThreadId)->dyn_REG_get_ptr_CLIB_LeftHemisphore_Framework_App_Data_vector_Of_stack_Of_InputPraise(sysThreadId)->push_back(obj->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Data(sysThreadId)->dyn_REG_get_ptr_CLIB_LeftHemisphore_Framework_App_Data_vector_Of_stack_Of_InputPraise(sysThreadId)->at(0));
-        obj->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Data(sysThreadId)->dyn_REG_get_ptr_CLIB_LeftHemisphore_Framework_App_Data_vector_Of_stack_Of_InputPraise(sysThreadId)->at(obj->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Data(sysThreadId)->dyn_REG_get_ptr_CLIB_LeftHemisphore_Framework_App_Data_vector_Of_stack_Of_InputPraise(sysThreadId)->size() - 1) = obj->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Data(sysThreadId)->dyn_REG_get_ptr_CLIB_LeftHemisphore_Framework_App_Data_Input_at_ItemSideToWRITE_For_doubleBufferInput(sysThreadId, obj);
+        obj->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Data(sysThreadId)->dyn_REG_get_ptr_CLIB_LeftHemisphore_Framework_App_Data_vector_Of_stack_Of_InputPraise(sysThreadId)->at(obj->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Data(sysThreadId)->dyn_REG_get_ptr_CLIB_LeftHemisphore_Framework_App_Data_vector_Of_stack_Of_InputPraise(sysThreadId)->size() - 1) = obj->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Data(sysThreadId)->dyn_REG_get_ptr_CLIB_LeftHemisphore_Framework_App_Data_Input_at_ItemSideToREAD_For_doubleBufferInput(sysThreadId, obj);
         if (obj->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Data(sysThreadId)->dyn_REG_get_ptr_CLIB_LeftHemisphore_Framework_App_Data_vector_Of_stack_Of_InputPraise(sysThreadId)->size() < 2) {
             obj->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Data(sysThreadId)->dyn_CLASS_get_ptr_dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App_Data_Control(sysThreadId)->dyn_REG_set_ptr_FLAG_isLoaded_Stack_InputAction(sysThreadId, false);
         } else {
@@ -178,25 +178,25 @@
     }
     void zinc::CLIB_LeftHemisphore_Framework_App_Data_Control::stat_REG_boot2_SUBSTANTIATE_FLAG_isLoaded_Stack_InputAction(std::byte* sysThreadId) {
         std::cout << "thread " << static_cast<uint8_t>(*sysThreadId) << " :: entered stat_REG_boot2_SUBSTANTIATE_FLAG_isLoaded_Stack_InputAction(sysThreadId) " << std::endl;
-        stat_REG_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Data_Control_isLoaded_Stack_InputAction = new bool(sysThreadId);
+        stat_REG_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Data_Control_isLoaded_Stack_InputAction = new bool();
         stat_REG_set_Item_FLAG_isLoaded_Stack_InputAction(sysThreadId, true);
         std::cout << "thread " << static_cast<uint8_t>(*sysThreadId) << " :: exiting stat_REG_boot2_SUBSTANTIATE_FLAG_isLoaded_Stack_InputAction(sysThreadId) " << std::endl;
     }
     void zinc::CLIB_LeftHemisphore_Framework_App_Data_Control::stat_REG_boot2_SUBSTANTIATE_FLAG_isLoaded_Stack_OutputSend(std::byte* sysThreadId) {
         std::cout << "thread " << static_cast<uint8_t>(*sysThreadId) << " :: entered stat_REG_boot2_SUBSTANTIATE_FLAG_isLoaded_Stack_OutputSend(sysThreadId) " << std::endl;
-        stat_REG_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Data_Control_isLoaded_Stack_OutputSend = new bool(sysThreadId);
+        stat_REG_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Data_Control_isLoaded_Stack_OutputSend = new bool();
         stat_REG_set_Item_FLAG_isLoaded_Stack_OutputSend(sysThreadId, true);
         std::cout << "thread " << static_cast<uint8_t>(*sysThreadId) << " :: exiting stat_REG_boot2_SUBSTANTIATE_FLAG_isLoaded_Stack_OutputSend(sysThreadId) " << std::endl;
     }
     void zinc::CLIB_LeftHemisphore_Framework_App_Data_Control::stat_REG_boot2_SUBSTANTIATE_ItemSideToWRITE_For_doubleBufferOfInput(std::byte* sysThreadId) {
         std::cout << "thread " << static_cast<uint8_t>(*sysThreadId) << " :: entered stat_REG_boot2_SUBSTANTIATE_side_To_Write_For_doubleBuffer_Input(sysThreadId) " << std::endl;
-        stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Data_Control_ItemSideToWRITE_For_doubleBufferOfInput = new bool(sysThreadId);
+        stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Data_Control_ItemSideToWRITE_For_doubleBufferOfInput = new bool();
         stat_REG_set_Item_ItemSideToWRITE_For_doubleBufferOfInput(sysThreadId, true);
         std::cout << "thread " << static_cast<uint8_t>(*sysThreadId) << " :: exiting stat_REG_boot2_SUBSTANTIATE_side_To_Write_For_doubleBuffer_Input(sysThreadId) " << std::endl;
     }
     void zinc::CLIB_LeftHemisphore_Framework_App_Data_Control::stat_REG_boot2_SUBSTANTIATE_ItemSideToWRITE_For_doubleBufferOfOutput(std::byte* sysThreadId) {
         std::cout << "thread " << static_cast<uint8_t>(*sysThreadId) << " :: entered stat_REG_boot2_SUBSTANTIATE_side_To_Write_For_doubleBuffer_Output(sysThreadId) " << std::endl;
-        stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Data_Control_ItemSideToWRITE_For_doubleBufferOfOutput = new bool(sysThreadId);
+        stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Data_Control_ItemSideToWRITE_For_doubleBufferOfOutput = new bool();
         stat_REG_set_Item_ItemSideToWRITE_For_doubleBufferOfOutput(sysThreadId, true);
         std::cout << "thread " << static_cast<uint8_t>(*sysThreadId) << " :: exiting stat_REG_boot2_SUBSTANTIATE_side_To_Write_For_doubleBuffer_Output(sysThreadId) " << std::endl;
     }
