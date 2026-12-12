@@ -82,7 +82,7 @@
         stat_REG_CLIB_LeftHemisphore_Concurrent_sysThreadId = new std::byte();
         *stat_REG_CLIB_LeftHemisphore_Concurrent_sysThreadId = *sysThreadId;
         stat_REG_CLIB_LeftHemisphore_Concurrent_handleId = new uint8_t();
-        *stat_REG_CLIB_LeftHemisphore_Concurrent_handleId = *reinterpret_cast<uint8_t*>(stat_REG_CLIB_LeftHemisphore_Concurrent_handleId);
+        *stat_REG_CLIB_LeftHemisphore_Concurrent_handleId = *reinterpret_cast<uint8_t*>(handleId);
         stat_REG_CLIB_LeftHemisphore_Concurrent_obj = nullptr;
         *stat_REG_CLIB_LeftHemisphore_Concurrent_obj = *obj;
         stat_REG_CLIB_LeftHemisphore_Concurrent_concurrentThreadId = new uint8_t();
@@ -123,7 +123,7 @@
                 std::cout << "#####" << std::endl;
                 std::cout << "#####" << std::endl;
                 std::cout << "#####" << std::endl;
-                std::cout << "thread " << std::to_integer<int>(*stat_REG_CLIB_LeftHemisphore_Concurrent_sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_STRUCT_Concurrent : isSystemInitialised = " << true << std::endl;
+                std::cout << "thread " << std::to_integer<int>(*stat_REG_CLIB_LeftHemisphore_Concurrent_sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_STRUCT_Concurrent : isSystemInitialised = " << false << std::endl;
                 std::cout << "#####" << std::endl;
                 std::cout << "#####" << std::endl;
                 std::cout << "#####" << std::endl;

@@ -130,7 +130,7 @@
 	void zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control::stat_REG_boot2_SUBSTANTIATE_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised(std::byte* sysThreadId, zinc::CLIB_LeftHemisphore_Framework* obj) {
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Execute_Control : stat_REG_boot2_SUBSTANTIATE_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised(sysThreadId). " << std::endl;
 		stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised = new std::list<bool>();
-		stat_get_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised(sysThreadId)->resize(1);
+		stat_get_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised(sysThreadId)->resize(3);//todo
 		for (auto* concurrentThreadId = new uint8_t(0); *concurrentThreadId < stat_get_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised(sysThreadId)->size(); concurrentThreadId++) {
 			auto temp = stat_get_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised(sysThreadId)->begin();
 			std::advance(temp, *concurrentThreadId);
@@ -170,32 +170,37 @@
 	}
 	void zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control::stat_REG_calcFLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised(std::byte* sysThreadId)	{
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Execute_Control : stat_REG_calcFLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised(sysThreadId)." << std::endl;
-		bool* result = nullptr;
-		result = new bool(false);
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " temp = " ;
+		auto result = new bool(false);
 		for (auto concurrentThreadId = new uint8_t(0); *concurrentThreadId < stat_get_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised(sysThreadId)->size(); concurrentThreadId++) {
 			auto temp = stat_get_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised(sysThreadId)->begin();
 			std::advance(temp, *concurrentThreadId);
-			std::cout << *temp;
 			if (*temp == true) {
 				*result = true;
 				break;
 			}
 		}
-		std::cout << std::endl;
-		*stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised = result;
+		*stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised = *result;
+		auto countIndex = new uint8_t(0);
+		std::cout << std::boolalpha;
+		for (bool b : *stat_get_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised(sysThreadId)) {
+			auto temp = stat_get_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised(sysThreadId)->begin();
+			std::advance(temp, *countIndex);
+			std::cout << *temp << " ";
+			countIndex++;
+		}
+		std::cout << std::noboolalpha << std::endl;
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Execute_Control : stat_REG_calcFLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised(sysThreadId)." << std::endl;
 	}
 	bool zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control::stat_REG_get_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised(std::byte* sysThreadId) {
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= std::array<bool, 3>* : stat_REG_get_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised(sysThreadId). " << std::endl;
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= bool : stat_REG_get_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised(sysThreadId). = " << *stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised << std::endl;
 		return *stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised;
 	}
 	bool zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control::stat_REG_get_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInstantiated(std::byte* sysThreadId) {
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= std::array<bool, 3>* : stat_REG_get_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised(sysThreadId). " << std::endl;
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= bool : stat_REG_get_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised(sysThreadId). " << std::endl;
 		return stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInstantiated;
 	}
 	std::list<bool>* zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control::stat_get_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised(std::byte* sysThreadId) {
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= std::array<bool, 3>* : stat_get_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised(sysThreadId). " << std::endl;
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= std::list<bool>* : stat_get_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised(sysThreadId). " << std::endl;
 		return stat_REG_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control_ListOf_FLAGisThreadInitialised;
 	}
 	void zinc::CLIB_LeftHemisphore_Framework_App_Execute_Control::stat_REG_set_FLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised(std::byte* sysThreadId, bool newFLAG) {
