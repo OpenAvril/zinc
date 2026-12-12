@@ -236,9 +236,6 @@
             std::advance(temp, *concurrentThreadId);
             *temp = std::thread(obj->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sys_threadId)->dyn_CLASS_get_ptr_Algorithms(sys_threadId)->dyn_STRUCT_get_Item_On_list_Of_ptr_Concurrent(sys_threadId, sys_cThreadId)->stat_app_thread_Concurrency, sys_threadId, handleId, obj, sys_cThreadId);
             temp->join();
-            while (!obj->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sys_threadId)->dyn_CLASS_get_ptr_Execute(sys_threadId)->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App_Execute_Control(sys_threadId)->dyn_REG_get_LeftHemishpore_Execute_Control_ItemOnListOf_FLAGisThreadInitialised(sysThreadId, sys_cThreadId)) {
-
-            }
         }
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_LeftHemisphore_Framework_App_Execute : stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sysThreadId). " << std::endl;
     }

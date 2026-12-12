@@ -33,24 +33,12 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2fb33d3f-99ba-4f2a-b0ec-fe17b1bccdcf" name="Changes" comment="PUBLISHED_2026_12_11_1825 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_11_1825.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR exits @ &#10;thread 0 :: entered LIB :: zinc : CLIB_LeftHemisphore_STRUCT_Concurrent : app_do_Concurrent_Algorithm_For_PraiseEventId(sysThreadId).&quot;&#10;.&#10;.&#10;.&#10;thread 0 :: &lt;= double* : stat_REG_get_Ptr_Input_praise0_valueA(sysThreadId).&#10;&#10;---&#10;IMPLEMENTED:&#10; - member function returns.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - implement library .a file instead of native source.&#10; - member function returns with accuracy.&#10;&#10;---&#10;---">
-      <change beforePath="$PROJECT_DIR$/.idea/editor.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/editor.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_rebase_[Changes]2/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_rebase_[Changes]3/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_rebase_[Changes]4/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_rebase_[Changes]5/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_rebase_[Changes]6/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_rebase__Changes_2.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_rebase__Changes_3.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_rebase__Changes_4.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_rebase__Changes_5.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_rebase__Changes_6.xml" beforeDir="false" />
+    <list default="true" id="2fb33d3f-99ba-4f2a-b0ec-fe17b1bccdcf" name="Changes" comment="PUBLISHED_2026_12_12_0954 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_12_0954.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR flag not set and loops forever without condition trigger. @ &quot;stat_REG_get_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised(sysThreadId).&quot;&#10;.&#10;.&#10;.&#10;thread 0 :: &lt;= double* : stat_REG_get_Ptr_Input_praise0_valueA(sysThreadId).&#10;&#10;---&#10;IMPLEMENTED:&#10; - member function returns.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - implement library .a file instead of native source.&#10; - member function returns with accuracy.&#10;&#10;---&#10;---">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore_Framework_Global.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore_Framework_Global.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/include/engine/CLIB_LeftHemisphore_Framework_App_Execute_Control.h" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/include/engine/CLIB_LeftHemisphore_Framework_App_Execute_Control.h" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Execute.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Execute.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Execute_Control.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Execute_Control.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/threads/CLIB_LeftHemisphore_STRUCT_Concurrent.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/independent/threads/CLIB_LeftHemisphore_STRUCT_Concurrent.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TESTBENCH/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/TESTBENCH/main.cpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -92,61 +80,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="2.0655536601699182E-90" />
+      <entry key="S5" value="1.3366404282406075E-36" />
+      <entry key="S10" value="1.1561316656162514E-18" />
+      <entry key="S30" value="1.0495483105215118E-6" />
+      <entry key="S60" value="0.0010245677219347666" />
+      <entry key="M2" value="0.032525561800242346" />
+      <entry key="M5" value="0.4505537775291327" />
+      <entry key="M10" value="2.9996448987605193" />
+      <entry key="M15" value="7.285121295331261" />
+      <entry key="M30" value="21.366749710087632" />
+      <entry key="H1" value="46.810601072399244" />
+      <entry key="H2" value="91.32218640840367" />
+      <entry key="H4" value="177.59574992010502" />
+      <entry key="D1" value="1299.429608875303" />
+      <entry key="W1" value="2847.7665713184715" />
+    </decayedCancelled>
+    <decayedSelected>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
       <entry key="S2" value="1.0" />
       <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0000000000067308" />
-      <entry key="S30" value="1.0004784173037704" />
-      <entry key="S60" value="1.0480804154972405" />
-      <entry key="M2" value="1.6329239451805355" />
-      <entry key="M5" value="5.184179529971086" />
-      <entry key="M10" value="9.7365797699564" />
-      <entry key="M15" value="12.727357802560073" />
-      <entry key="M30" value="21.071971974322352" />
-      <entry key="H1" value="41.37805218392862" />
-      <entry key="H2" value="81.81186946660462" />
-      <entry key="H4" value="166.03235897571034" />
-      <entry key="D1" value="1293.4375240983422" />
-      <entry key="W1" value="2817.642372617565" />
-    </decayedCancelled>
-    <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="9.867007531631225E-88" />
-      <entry key="S5" value="2.4729303271681186E-35" />
-      <entry key="S10" value="9.095977975837232E-18" />
-      <entry key="S30" value="6.345643362565112E-6" />
-      <entry key="S60" value="0.006351422535388323" />
-      <entry key="M2" value="0.210729630054943" />
-      <entry key="M5" value="1.8111468082239615" />
-      <entry key="M10" value="3.800706437248267" />
-      <entry key="M15" value="5.043952471459969" />
-      <entry key="M30" value="8.53062725420981" />
-      <entry key="H1" value="16.66136388243605" />
-      <entry key="H2" value="31.16610875832145" />
-      <entry key="H4" value="55.815256061450455" />
-      <entry key="D1" value="338.67373105745764" />
-      <entry key="W1" value="734.1957133955545" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0000000000275169" />
+      <entry key="M2" value="1.0000085158415035" />
+      <entry key="M5" value="1.0186642645796722" />
+      <entry key="M10" value="1.3113603952227646" />
+      <entry key="M15" value="1.9286072549888695" />
+      <entry key="M30" value="4.635693459961571" />
+      <entry key="H1" value="11.720021744795496" />
+      <entry key="H2" value="26.02610352686772" />
+      <entry key="H4" value="51.229498548245935" />
+      <entry key="D1" value="333.67546294740697" />
+      <entry key="W1" value="735.3859106271128" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.6467716011114897E-5" />
-      <entry key="MS500" value="0.1104909413829589" />
-      <entry key="S2" value="0.5765429533394963" />
-      <entry key="S5" value="0.8022923799838009" />
-      <entry key="S10" value="0.8957077536761819" />
-      <entry key="S30" value="0.9644330788248809" />
-      <entry key="S60" value="1.0357525905753229" />
-      <entry key="M2" value="1.8279210243868294" />
-      <entry key="M5" value="6.9693942240786075" />
-      <entry key="M10" value="13.511828720862706" />
-      <entry key="M15" value="17.749088347078537" />
-      <entry key="M30" value="29.58403099573225" />
-      <entry key="H1" value="58.02138727759668" />
-      <entry key="H2" value="112.96069149399446" />
-      <entry key="H4" value="221.8310511156701" />
-      <entry key="D1" value="1632.0912719094893" />
-      <entry key="W1" value="3551.8315062158927" />
+      <entry key="MS100" value="2.4077946887044905E-4" />
+      <entry key="MS500" value="0.1889399910395283" />
+      <entry key="S2" value="0.6592968072461832" />
+      <entry key="S5" value="0.8465105772548599" />
+      <entry key="S10" value="0.9200600943714817" />
+      <entry key="S30" value="0.9726110514573196" />
+      <entry key="S60" value="0.9872343187705256" />
+      <entry key="M2" value="1.0256091092528954" />
+      <entry key="M5" value="1.4657952413449788" />
+      <entry key="M10" value="4.30547944136426" />
+      <entry key="M15" value="9.205504709345789" />
+      <entry key="M30" value="25.990207540074884" />
+      <entry key="H1" value="58.51577094242464" />
+      <entry key="H2" value="117.33243623331356" />
+      <entry key="H4" value="228.8092974655211" />
+      <entry key="D1" value="1633.08528020514" />
+      <entry key="W1" value="3583.1458784922625" />
     </decayedShown>
   </component>
   <component name="ProjectApplicationVersion">
@@ -311,7 +299,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="DEVELOPMENT_2026_11_30_1547 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_11_30_1547.&#10; - zinc_mutex_que v1.5.2.&#10; - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10; - zinc_launch_que v1.5.2.&#10; - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;IMPLEMENTED:&#10; - boot - generateProgram();&#10; - public global for static mangle converts.&#10;   - zinc_mutex_que v1.5.2.&#10;   - zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;     - Ticket class mangler, Java &lt;=&gt; C++.&#10;     - DATA: isNewDataReadyForInput.&#10;     - DATA: isNewDataReadyForOutput.&#10;     - generateProgram() PASS&#10;     - generateHandle() PASS&#10;     - reInitialiseHandle() PASS&#10;   - zinc_launch_que v1.5.2.&#10;   - zinc_epicentre v11.5.2. **UNDER DEVELOPMENT**&#10;&#10;---&#10;TODO:&#10; - TEST-BENCH of zinc_stemisphore, v-1.5.3. **UNDER DEVELOPMENT**&#10;   - load() ERROR&#10; &#10;---&#10;---" />
     <MESSAGE value="**UNDER DEVELOPMENT**&#10;DEVELOPMENT_2026_12_01_1400 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_12_01_1400.&#10; - zinc_mutex_que v1.5.4.&#10; - zinc_stemisphore, v-1.5.4.&#10; - zinc_launch_que v1.5.4.&#10; - zinc_epicentre v11.5.4.&#10;&#10;---&#10;IMPLEMENTED:&#10; - public global for static mangle converts.&#10; - generateProgram();&#10;   - zinc_mutex_que v1.5.4.&#10;   - zinc_stemisphore, v-1.5.4.&#10;   - zinc_launch_que v1.5.4.&#10;   - zinc_epicentre v11.5.4.&#10; - generateHandle();&#10;   - zinc_mutex_que v1.5.4.&#10;   - zinc_stemisphore, v-1.5.4.&#10;   - zinc_launch_que v1.5.4.&#10;   - zinc_epicentre v11.5.4.&#10; - reInitialiseHandle();&#10;   - zinc_mutex_que v1.5.4.&#10;   - zinc_stemisphore, v-1.5.4.&#10;   - zinc_launch_que v1.5.4.&#10;   - zinc_epicentre v11.5.4.&#10;&#10;---&#10;TODO:&#10; - TESTBENCH&#10;   - zinc_mutex_que v1.5.4.&#10;     - endByUnlock&#10;     - startByLock&#10;     - terminateProgram&#10;   - zinc_stemisphore, v-1.5.4.&#10;     - get_FLAG_isNewDataReadyForInput&#10;     - get_FLAG_isNewDataReadyForOutput&#10;     - load&#10;     - unload&#10;     - terminateProgram&#10;   - zinc_launch_que v1.5.4.&#10;     - get_coreIdTolaunch&#10;     - get_FlagSTATEisActive&#10;     - get_FlagSTATEofConcurrentCore&#10;     - get_FlagisIdle&#10;     - get_FlagSTATEofThreadToLaunch&#10;     - set_FlagSTATEofConcurrentCore&#10;     - terminateProgaram&#10;     - threadRequestlaunch&#10;     - threadEnd&#10;   - zinc_epicentre v11.5.4.&#10;     - get_Output&#10;     - get_FLAG_isINITIALISED&#10;     - get_FLAG_isStackLoaded_ServerInputReceive&#10;     - get_FLAG_isStackLoaded_ServerOutputSend&#10;     - get_MetaData_PraiseEventId&#10;     - get_PGM_HandleId_For_MutexQue_At_InputStackBuffer&#10;     - get_PGM_HandleId_For_MutexQue_At_OutputStackBuffer&#10;     - set_InputItemsFor_praise0&#10;     - set_InputItemsFor_praise1&#10;     - set_InputItemsFor_praise2&#10;     - set_InputItemsFor_praise3&#10;     - set_MetaData_PraiseEventId&#10;     - terminateProgram&#10; &#10;---&#10;---" />
     <MESSAGE value="PUBLISHED_2026_12_01_1430 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_SUCCESS&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation*, Testing, Review: -&gt; **Publish**.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_01_1430.&#10; - zinc_mutex_que v1.5.4. PUBLISHED&#10; - zinc_launch_que v1.5.4. ERROR&#10; &#10;---&#10;IMPLEMENTED:&#10; - zinc_mutex_que v1.5.4.&#10;   - generateProgram(&#10;   - generateHandle(&#10;   - reInitialiseHandle(&#10;   - endByUnlock(&#10;   - startByLock(&#10;   - terminateProgram(&#10; - zinc_launch_que v1.5.4.&#10;   - get_coreIdTolaunch(&#10;   - get_FlagSTATEisActive(&#10;   - get_FlagSTATEofConcurrentCore(&#10;   - get_FlagisIdle(&#10;   - get_FlagSTATEofThreadToLaunch(&#10;   - set_FlagSTATEofConcurrentCore(&#10;   - threadRequestlaunch(&#10;   - terminateProgaram(&#10;      &#10;TODO:&#10; - zinc_launch_que v1.5.4.&#10;   - threadEnd(&#10;---&#10;---" />
     <MESSAGE value="PUBLISHED_2026_12_04_1233 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_SUCCESS&gt;.&#10;&#10;---&#10;PHASE: Design, Implementation*, Testing, Review: -&gt; **Publish**.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_04_1233.&#10; - zinc_mutex_que v1.5.4.&#10; - zinc_launch_que v1.5.4.&#10; &#10;---&#10;IMPLEMENTED:&#10; - zinc_mutex_que v1.5.4.&#10;   - generateProgram(&#10;   - generateHandle(&#10;   - reInitialiseHandle(&#10;   - endByUnlock(&#10;   - startByLock(&#10;   - terminateProgram(&#10; - zinc_launch_que v1.5.4.&#10;   - get_coreIdTolaunch(&#10;   - get_FlagSTATEisActive(&#10;   - get_FlagSTATEofConcurrentCore(&#10;   - get_FlagisIdle(&#10;   - get_FlagSTATEofThreadToLaunch(&#10;   - set_FlagSTATEofConcurrentCore(&#10;   - threadRequestlaunch(&#10;   - terminateProgaram(&#10; - zinc_epicentre&#10;   - folder structure 'concurrent_interput_request_packet'&#10;---&#10;---" />
@@ -336,7 +323,8 @@
     <MESSAGE value="PUBLISHED_2026_12_11_1737 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_11_1737.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR exits @ &quot;threads booting.&#10;&#10;---&#10;IMPLEMENTED:&#10; - member function returns.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - implement library .a file instead of native source.&#10; - member function returns with accuracy.&#10;&#10;---&#10;---" />
     <MESSAGE value="PUBLISHED_2026_12_11_1737 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_11_1737.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR loops while(FLAG=true) @ &quot;thread 0 :: &lt;= std::array&lt;bool, 3&gt;* : stat_REG_get_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised(sysThreadId)..&#10;&#10;---&#10;IMPLEMENTED:&#10; - member function returns.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - implement library .a file instead of native source.&#10; - member function returns with accuracy.&#10;&#10;---&#10;---" />
     <MESSAGE value="PUBLISHED_2026_12_11_1825 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_11_1825.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR exits @ &#10;thread 0 :: entered LIB :: zinc : CLIB_LeftHemisphore_STRUCT_Concurrent : app_do_Concurrent_Algorithm_For_PraiseEventId(sysThreadId).&quot;&#10;.&#10;.&#10;.&#10;thread 0 :: &lt;= double* : stat_REG_get_Ptr_Input_praise0_valueA(sysThreadId).&#10;&#10;---&#10;IMPLEMENTED:&#10; - member function returns.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - implement library .a file instead of native source.&#10; - member function returns with accuracy.&#10;&#10;---&#10;---" />
-    <option name="LAST_COMMIT_MESSAGE" value="PUBLISHED_2026_12_11_1825 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_11_1825.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR exits @ &#10;thread 0 :: entered LIB :: zinc : CLIB_LeftHemisphore_STRUCT_Concurrent : app_do_Concurrent_Algorithm_For_PraiseEventId(sysThreadId).&quot;&#10;.&#10;.&#10;.&#10;thread 0 :: &lt;= double* : stat_REG_get_Ptr_Input_praise0_valueA(sysThreadId).&#10;&#10;---&#10;IMPLEMENTED:&#10; - member function returns.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - implement library .a file instead of native source.&#10; - member function returns with accuracy.&#10;&#10;---&#10;---" />
+    <MESSAGE value="PUBLISHED_2026_12_12_0954 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_12_0954.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR flag not set and loops forever without condition trigger. @ &quot;stat_REG_get_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised(sysThreadId).&quot;&#10;.&#10;.&#10;.&#10;thread 0 :: &lt;= double* : stat_REG_get_Ptr_Input_praise0_valueA(sysThreadId).&#10;&#10;---&#10;IMPLEMENTED:&#10; - member function returns.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - implement library .a file instead of native source.&#10; - member function returns with accuracy.&#10;&#10;---&#10;---" />
+    <option name="LAST_COMMIT_MESSAGE" value="PUBLISHED_2026_12_12_0954 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_12_0954.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR flag not set and loops forever without condition trigger. @ &quot;stat_REG_get_ptr_FLAG_CLIB_LeftHemisphore_Framework_App_Execute_Control_isSystemInitialised(sysThreadId).&quot;&#10;.&#10;.&#10;.&#10;thread 0 :: &lt;= double* : stat_REG_get_Ptr_Input_praise0_valueA(sysThreadId).&#10;&#10;---&#10;IMPLEMENTED:&#10; - member function returns.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - implement library .a file instead of native source.&#10; - member function returns with accuracy.&#10;&#10;---&#10;---" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -462,6 +450,16 @@
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore_Framework_Global.cpp</url>
           <option name="timeStamp" value="48" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
+          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Execute_Control.cpp</url>
+          <line>73</line>
+          <option name="timeStamp" value="49" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
+          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework_App_Execute_Control.cpp</url>
+          <line>129</line>
+          <option name="timeStamp" value="51" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
