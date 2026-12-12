@@ -8,6 +8,7 @@ extern "C" {
 	namespace zinc {
 		class Epicentre {
 		public:
+			static void boot_Concurrent_Threads(std::byte* sysThreadId, std::byte* handleId);
 			static std::byte* gernerateHandle(std::byte* sysThreadId);
 			static void generateProgram(std::byte* sysThreadId);
 			static unsigned char* get_Output(std::byte* sysThreadId, std::byte* handleId, unsigned char* bytes_praiseId);
@@ -35,7 +36,7 @@ extern "C" {
 			static void CLIB_LeftHemisphore_stat_REG_boot1_DEFINE_CLIB_LeftHemisphore_isFLAG_INSTANTIATED(std::byte* sysThreadId);
 			static void CLIB_LeftHemisphore_stat_REG_boot2_SUBSTANTIATE_CLIB_LeftHemisphore_isFLAG_INSTANTIATED(std::byte* sysThreadId);
 			static void CLIB_LeftHemisphore_stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_isFLAG_INSTANTIATED(std::byte* sysThreadId);
-			static std::array<bool, 16>* CLIB_LeftHemisphore_stat_REG_get_flag_CLIB_LeftHemisphore_array_isINSTANTIATED(std::byte* sysThreadId);
+			static std::array<bool, 17>* CLIB_LeftHemisphore_stat_REG_get_flag_CLIB_LeftHemisphore_array_isINSTANTIATED(std::byte* sysThreadId);
 		};
 	}
 }

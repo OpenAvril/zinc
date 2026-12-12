@@ -24,19 +24,19 @@
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_LeftHemisphore_STRUCT_Input_praise0 : dyn_REG_boot1_DEFINE_Input_praise0(sysThreadId)." << std::endl;
 	}
 	double* zinc::CLIB_LeftHemisphore_STRUCT_Input_praise0::dyn_REG_get_Item_Input_praise0_valueA(std::byte* sysThreadId) {
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= double* : stat_REG_get_ptr_CLIB_LeftHemisphore_STRUCT_Output_praise0_Value(sysThreadId)." << std::endl;
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= double* : dyn_REG_get_ptr_CLIB_LeftHemisphore_STRUCT_Input_praise0_Value(sysThreadId)." << std::endl;
 		return stat_REG_get_Ptr_Input_praise0_valueA(sysThreadId);
 	}
 	double* zinc::CLIB_LeftHemisphore_STRUCT_Input_praise0::dyn_REG_get_Item_Input_praise0_valueB(std::byte* sysThreadId) {
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= double* : stat_REG_get_ptr_CLIB_LeftHemisphore_STRUCT_Output_praise0_Value(sysThreadId)." << std::endl;
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= double* : dyn_REG_get_ptr_CLIB_LeftHemisphore_STRUCT_Input_praise0_Value(sysThreadId)." << std::endl;
 		return stat_REG_get_Ptr_Input_praise0_valueB(sysThreadId);
 	}
 	void zinc::CLIB_LeftHemisphore_STRUCT_Input_praise0::dyn_REG_set_Item_Input_praise0_valueA(std::byte* sysThreadId, double* newValue_Double) {
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= double* : stat_REG_get_ptr_CLIB_LeftHemisphore_STRUCT_Output_praise0_Value(sysThreadId)." << std::endl;
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= double* : dyn_REG_get_ptr_CLIB_LeftHemisphore_STRUCT_Input_praise0_Value(sysThreadId)." << std::endl;
 		stat_REG_set_Item_Input_praise0_valueA(sysThreadId, *newValue_Double);
 	}
 	void zinc::CLIB_LeftHemisphore_STRUCT_Input_praise0::dyn_REG_set_Item_Input_praise0_valueB(std::byte* sysThreadId, double* newValue_Double) {
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: =? double* : stat_REG_get_ptr_CLIB_LeftHemisphore_STRUCT_Output_praise0_Value(sysThreadId)." << std::endl;
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: =? double* : dyn_REG_get_ptr_CLIB_LeftHemisphore_STRUCT_Input_praise0_Value(sysThreadId)." << std::endl;
 		stat_REG_set_Item_Input_praise0_valueB(sysThreadId, *newValue_Double);
 	}
 // private.
