@@ -9,6 +9,7 @@
 #include <iostream>
 #include <thread>
 using namespace zinc;
+
 int main() {
     auto sysThreadId = new std::byte{0x00};
     std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: Main : Running..." << std::endl;

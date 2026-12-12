@@ -231,7 +231,7 @@
         *sys_threadId = *sysThreadId;
         auto sys_cThreadId = new uint8_t();
         for (auto concurrentThreadId = new uint8_t(0); *concurrentThreadId < *CLIB_LeftHemisphore_Framework_Global::stat_REG_get_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId); concurrentThreadId++) {
-            sysThreadId++;
+            *sysThreadId = static_cast<std::byte>(std::to_integer<unsigned char>(*sysThreadId) + 1);
             *sys_cThreadId = *concurrentThreadId;
             auto temp = stat_REG_get_CLIB_LeftHemisphore_Framework_App_Execute_ListOf_Threads(sys_threadId)->begin();
             std::advance(temp, *concurrentThreadId);
