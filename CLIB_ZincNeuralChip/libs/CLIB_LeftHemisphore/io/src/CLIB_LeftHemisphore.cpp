@@ -53,14 +53,12 @@
 			zinc::MutexQue::startByLock(sysThreadId, CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, CLIB_LeftHemisphore_stat_CLASS_get_ptr_CLIB_LeftHemisphore_Framework(sysThreadId, index_handleId)->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Execute(sysThreadId)->dyn_PGM_get_HandleId_For_CLIB_MutexQue_ServerOutputSend(sysThreadId)), reinterpret_cast<unsigned char*>(accessId_Epicentre_extraction));
 			zinc::MutexQue::startByLock(sysThreadId, CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, CLIB_LeftHemisphore_stat_CLASS_get_ptr_CLIB_LeftHemisphore_Framework(sysThreadId, index_handleId)->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Execute(sysThreadId)->dyn_PGM_get_HandleId_For_CLIB_MutexQue_Epicentre_MetaData(sysThreadId)), reinterpret_cast<unsigned char*>(accessId_Epicentre_MetaData_injection));
 		}
-		auto handleId = new std::byte();
-		auto adjustSize = new int(1);
+		std::cout << "a " << std::endl;
+		auto result = new std::byte{0xFF};
 		if (!CLIB_LeftHemisphore_stat_REG_get_flag_CLIB_LeftHemisphore_array_isINSTANTIATED(sysThreadId)->at(0)) {
-			auto newSize = CLIB_LeftHemisphore_stat_CLASS_get_List_Of_ptr_CLIB_LeftHemisphore_Framework(sysThreadId)->size() + *adjustSize;
-			auto defaultPGM = CLIB_LeftHemisphore_stat_CLASS_get_List_Of_ptr_CLIB_LeftHemisphore_Framework(sysThreadId)->begin();
-			CLIB_LeftHemisphore_stat_CLASS_get_List_Of_ptr_CLIB_LeftHemisphore_Framework(sysThreadId)->resize(newSize);
-			CLIB_LeftHemisphore_stat_CLASS_get_List_Of_ptr_CLIB_LeftHemisphore_Framework(sysThreadId)->assign(newSize, *defaultPGM);
-			*handleId = *reinterpret_cast<std::byte*>(static_cast<int>(CLIB_LeftHemisphore_stat_CLASS_get_List_Of_ptr_CLIB_LeftHemisphore_Framework(sysThreadId)->size() - *adjustSize));
+            CLIB_LeftHemisphore_stat_CLASS_get_List_Of_ptr_CLIB_LeftHemisphore_Framework(sysThreadId)->resize( CLIB_LeftHemisphore_stat_CLASS_get_List_Of_ptr_CLIB_LeftHemisphore_Framework(sysThreadId)->size() + 1);
+            CLIB_LeftHemisphore_stat_CLASS_get_List_Of_ptr_CLIB_LeftHemisphore_Framework(sysThreadId)->assign(CLIB_LeftHemisphore_stat_CLASS_get_List_Of_ptr_CLIB_LeftHemisphore_Framework(sysThreadId)->size(), *CLIB_LeftHemisphore_stat_CLASS_get_List_Of_ptr_CLIB_LeftHemisphore_Framework(sysThreadId)->begin());
+            *result = static_cast<std::byte>(CLIB_LeftHemisphore_stat_CLASS_get_List_Of_ptr_CLIB_LeftHemisphore_Framework(sysThreadId)->size() - 1);
 		}
 		else {
 			CLIB_LeftHemisphore_stat_REG_get_flag_CLIB_LeftHemisphore_array_isINSTANTIATED(sysThreadId)->at(2) = !CLIB_LeftHemisphore_stat_REG_get_flag_CLIB_LeftHemisphore_array_isINSTANTIATED(sysThreadId)->at(0) ;
@@ -72,7 +70,7 @@
 			zinc::MutexQue::endByUnlock(sysThreadId, CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, CLIB_LeftHemisphore_stat_CLASS_get_ptr_CLIB_LeftHemisphore_Framework(sysThreadId, index_handleId)->dyn_CLASS_get_ptr_CLIB_LeftHemisphore_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_Execute(sysThreadId)->dyn_PGM_get_HandleId_For_CLIB_MutexQue_ServerInputReceive(sysThreadId)), reinterpret_cast<unsigned char*>(accessId_Epicentre_injection));
 		}
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : Epicentre : gernerateHandle(std::byte* sysThreadId)" << std::endl;
-		return handleId;
+		return result;
 	}
 	void zinc::Epicentre::generateProgram(std::byte* sysThreadId) {
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : Epicentre : generateProgram(std::byte* sysThreadId)." << std::endl;

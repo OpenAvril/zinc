@@ -50,16 +50,9 @@
 		}
 		auto handleIndex = new uint8_t(INT8_MAX);
 		if (!stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0)) {
-			std::byte* result = nullptr;
-			auto oldSize = stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->size();
-			stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->resize(oldSize+1);
-			for (auto index = new uint8_t(oldSize); *index < stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->size(); index++) {
-				auto DEFAULT = stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->begin();
-				auto temp = DEFAULT;
-				std::advance(temp, *index);
-				*temp = *DEFAULT;
-			}
-			*handleIndex = *reinterpret_cast<uint8_t*>(stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->size() - 1);
+			stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->resize( stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->size() + 1);
+			stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->assign(stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->size(), *stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->begin());
+			*result = static_cast<std::byte>(stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->size() - 1);
 			for (auto ACCESS_ID = new uint8_t(0); *ACCESS_ID < stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->size(); ACCESS_ID++) {
 				zinc::MutexQue::endByUnlock(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, ACCESS_ID)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_PGM_CLIB_MutexQue_Of_Stemisphore(sysThreadId)), ACCESS_ID);
 			}
