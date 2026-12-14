@@ -1,16 +1,13 @@
 #include "../../include/independent/CLIB_Bus_STRUCT_SingleBus.h"
-#include "../../../CLIB_ThreadsLog/io/include/CLIB_ThreadLogs.h"
 #include "../../../CLIB_MutexQue/io/include/CLIB_MutexQue.h"
+#include "../../../CLIB_Stemisphore/io/include/CLIB_SystemBus_Framework_Global.h"
 #include "../../../CLIB_Stemisphore/include/independent/CLIB_Bus_STRUCT_SingleBus_Framework_Global.h"
 #include "../../include/independent/CLIB_Bus_STRUCT_SingleBus_Framework.h"
-#include "../../include/independent/CLIB_Bus_STRUCT_SingleBus_Framework_Global.h"
 #include "../../include/independent/CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA_CLASS_StemTicket.h"
 #include <array>
 #include <cstddef>
 #include <cstdint>
 #include <iostream>
-
-#include "CLIB_SystemBus_Framework_Global.h"
 static std::list<zinc::CLIB_Bus_STRUCT_SingleBus_Framework*>* stat_REG_CLIB_List_Of_STRUCT_SingleBus_Framework;
 	static std::array<bool, 6>* stat_REG_flag_zinc_isMemberFunctionINSTANTIATED;
 	enum ACCEES_ID {
@@ -205,7 +202,7 @@ static std::list<zinc::CLIB_Bus_STRUCT_SingleBus_Framework*>* stat_REG_CLIB_List
 	}
 	void zinc::CLIB_Bus_STRUCT_SingleBus::stat_REG_boot2_SUBSTANTIATE_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId) {
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_Bus_STRUCT_SingleBus : stat_REG_boot2_SUBSTANTIATE_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)." << std::endl;
-		stat_REG_flag_zinc_isMemberFunctionINSTANTIATED = new std::array<bool, 5>();//todo number of function checks and summed or of.
+		stat_REG_flag_zinc_isMemberFunctionINSTANTIATED = new std::array<bool, 6>();
 		while (stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId) == nullptr) {}
 		for (uint8_t* index = 0; *index < stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->size(); index++)	{
 			stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(*index) = true;
@@ -219,7 +216,7 @@ static std::list<zinc::CLIB_Bus_STRUCT_SingleBus_Framework*>* stat_REG_CLIB_List
 		}
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_Bus_STRUCT_SingleBus : stat_REG_boot3_INITIALISE_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)." << std::endl;
 	}
-	std::array<bool, 5>*  zinc::CLIB_Bus_STRUCT_SingleBus::stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId) {
+	std::array<bool, 6>*  zinc::CLIB_Bus_STRUCT_SingleBus::stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId) {
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= std::array<bool, 5>* : stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId)" << std::endl;
 		return stat_REG_flag_zinc_isMemberFunctionINSTANTIATED;
 	}

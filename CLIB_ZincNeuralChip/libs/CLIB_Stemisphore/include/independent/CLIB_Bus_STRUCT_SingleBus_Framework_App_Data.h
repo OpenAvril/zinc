@@ -2,6 +2,8 @@
 #define CLIB_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_H
 #include <cstddef>
 namespace zinc {
+    struct CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA;
+
     class CLIB_Bus_STRUCT_SingleBus_Framework_App_Data {
     public:
         CLIB_Bus_STRUCT_SingleBus_Framework_App_Data(std::byte* sysThreadId);
@@ -9,7 +11,7 @@ namespace zinc {
         void dyn_REG_boot1_DEFINE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data(std::byte* sysThreadId);
         void dyn_REG_boot2_SUBSTANTIATE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data(std::byte* sysThreadId);
         void dyn_REG_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data(std::byte* sysThreadId);
-        unsigned char* dyn_CLASS_get_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_DATA(std::byte* sysThreadId);
+        CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA* dyn_CLASS_get_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_DATA(std::byte* sysThreadId);
         void dyn_CLASS_set_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_DATA(std::byte* sysThreadId, unsigned char* newValue_DATA);
         bool dyn_REG_get_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_FLAG_isNewDataReadyForInput(std::byte* sysThreadId);
         bool dyn_REG_get_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_FLAG_isNewDataReadyForOutput(std::byte* sysThreadId);
@@ -22,7 +24,7 @@ namespace zinc {
     private:
         static bool* stat_REG_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_FLAG_isNewDataReadyForInput;
         static bool* stat_REG_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_FLAG_isNewDataReadyForOutput;
-        static unsigned char* stat_REG_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_DATA;
+        static class CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA* stat_REG_CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA;
         static void stat_REG_boot1_DEFINE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_DATA(std::byte* sysThreadId);
         static void stat_REG_boot1_DEFINE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_FLAG_isNewDataReadyForInput(std::byte* sysThreadId);
         static void stat_REG_boot1_DEFINE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_FLAG_isNewDataReadyForOutput(std::byte* sysThreadId);
@@ -36,8 +38,8 @@ namespace zinc {
         static bool stat_REG_get_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_FLAG_isNewDataReadyForOutput(std::byte* sysThreadId);
         static void stat_REG_set_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_FLAG_isNewDataReadyForInput(std::byte* sysThreadId, bool value);
         static void stat_REG_set_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_FLAG_isNewDataReadyForOutput(std::byte* sysThreadId, bool value);
-        static unsigned char* stat_REG_get_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_DATA(std::byte* sysThreadId);
-        static void stat_REG_set_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_DATA(std::byte* sysThreadId, unsigned char* newValue_DATA);
+        static CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA* stat_REG_get_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_BusDATA(std::byte* sysThreadId);
+        static void stat_REG_set_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_BusDATA(std::byte* sysThreadId, CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA newValue_DATA);
     };
 }
 #endif

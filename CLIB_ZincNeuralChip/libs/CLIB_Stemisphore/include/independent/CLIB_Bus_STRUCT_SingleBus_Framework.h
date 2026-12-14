@@ -1,8 +1,7 @@
-#ifndef CLIB_THEADLOGS_CLIB_Bus_STRUCT_SingleBus_Framework_H
-#define CLIB_THEADLOGS_CLIB_Bus_STRUCT_SingleBus_Framework_H
+#ifndef CLIB_BUS_STRUCT_SINGLEBUS_FRAMEWORK_H
+#define CLIB_BUS_STRUCT_SINGLEBUS_FRAMEWORK_H
 #include "CLIB_Bus_STRUCT_SingleBus_Framework_App.h"
 #include "CLIB_Bus_STRUCT_SingleBus_Framework_Global.h"
-#include "CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA.h"
 #include <cstddef>
 namespace zinc {
     class CLIB_Bus_STRUCT_SingleBus_Framework {
@@ -32,8 +31,6 @@ namespace zinc {
         static void stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_Global(std::byte* sysThreadId);
         static class CLIB_Bus_STRUCT_SingleBus_Framework_App* pr_stat_CLASS_get_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App(std::byte* sysThreadId);
         static class CLIB_Bus_STRUCT_SingleBus_Framework_Global* stat_CLASS_get_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_Global(std::byte* sysThreadId);
-        static void stat_STRUCT_boot1_DEFINE_CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA(std::byte* sysThreadId);
-        static void stat_STRUCT_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA(std::byte* sysThreadId);
     };
 }
 #endif
