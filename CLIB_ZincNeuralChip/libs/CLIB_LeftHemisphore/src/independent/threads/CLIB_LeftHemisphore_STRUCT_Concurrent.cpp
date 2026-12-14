@@ -28,15 +28,8 @@
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_STRUCT_Concurrent : app_do_Concurrent_Algorithm_For_PraiseEventId(sysThreadId)." << std::endl;
         switch (*praiseEventId) {
             case 0: {
-                std::cout << "a " << std::endl;
-                auto temp = reinterpret_cast<CLIB_LeftHemisphore_STRUCT_Algorithm_praise0*>(*obj->dyn_STRUCT_get_CLIB_LeftHemisphore_Framework_User_Algorithm(sysThreadId)->dyn_STRUCT_get_CLIB_LeftHemisphore_STRUCT_UserAlgorithm_Item_On_List_Of_ptr_PraiseAlgorithmSubsets(sysThreadId, praiseEventId)->begin());
-                std::cout << "b " << std::endl;
-                auto* Input_Subset = reinterpret_cast<CLIB_LeftHemisphore_STRUCT_Input_praise0*>(ptr_Input_Subset);
-                std::cout << "c " << std::endl;
-                auto* Output_Subset = reinterpret_cast<CLIB_LeftHemisphore_STRUCT_Output_praise0*>(ptr_Output_Subset);
-                std::cout << "d " << std::endl;
-                temp->app_Do_Praise(sysThreadId, Input_Subset, Output_Subset);
-                std::cout << "e " << std::endl;
+                auto temp = reinterpret_cast<CLIB_LeftHemisphore_STRUCT_Algorithm_praise0*>(*obj->dyn_STRUCT_get_CLIB_LeftHemisphore_Framework_User_Input(sysThreadId)->dyn_STRUCT_get_CLIB_LeftHemisphore_STRUCT_UserInput_Item_On_List_Of_ptr_PraiseInputSubsets(sysThreadId, praiseEventId)->begin());
+                temp->app_Do_Praise(sysThreadId, reinterpret_cast<CLIB_LeftHemisphore_STRUCT_Input_praise0*>(ptr_Input_Subset), reinterpret_cast<CLIB_LeftHemisphore_STRUCT_Output_praise0*>(ptr_Output_Subset));
                 break;
             }
             case 1: {

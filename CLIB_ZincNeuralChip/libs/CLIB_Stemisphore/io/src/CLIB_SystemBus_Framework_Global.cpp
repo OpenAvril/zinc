@@ -1,5 +1,6 @@
 #include "../include/CLIB_SystemBus_Framework_Global.h"
 #include "independent/CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA_CLASS_StemTicket.h"
+#include "../../../CLIB_LeftHemisphore/io/include/CLIB_LeftHemisphore_Framework_Global.h"
 #include <cfloat>
 #include <climits>
 #include <cmath>
@@ -279,7 +280,7 @@
         for (auto junctionId = new uint64_t(0); *junctionId < pr_stat_REG_get_CLIB_SystemBus_Framework_Global_List_Of_MAX_NUMBER_OF_ACCESS_THREADS_AT_JUNCTIONS(sysThreadId)->size(); ++junctionId) {
             auto temp = pr_stat_REG_get_CLIB_SystemBus_Framework_Global_List_Of_MAX_NUMBER_OF_ACCESS_THREADS_AT_JUNCTIONS(sysThreadId)->begin();
             std::advance(temp, *junctionId);
-            *temp = 3;
+            *temp = static_cast<uint64_t>(*CLIB_LeftHemisphore_Framework_Global::stat_REG_get_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId));
         }
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_SystemBus_Framework_Global : stat_REG_boot3_INITIALISE_CLIB_SystemBus_Framework_Global_List_Of_MAX_NUMBER_OF_ACCESS_THREADS_AT_JUNCTIONS(sysThreadId)." << std::endl;
     }

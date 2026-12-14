@@ -61,7 +61,7 @@
 	}
 	void zinc::CLIB_LeftHemisphore_STRUCT_Output_praise0::stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_STRUCT_Output_praise0_Value(std::byte* sysThreadId)	{
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_LeftHemisphore_STRUCT_Output_praise0 : stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_STRUCT_Output_praise0_Value(sysThreadId)." << std::endl;
-		*stat_REG_ptr_CLIB_LeftHemisphore_STRUCT_Output_praise0_Value = (double)(0.0);
+		*stat_REG_ptr_CLIB_LeftHemisphore_STRUCT_Output_praise0_Value = 0;
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_LeftHemisphore_STRUCT_Output_praise0 : stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_STRUCT_Output_praise0_Value(sysThreadId)." << std::endl;
 	}
 	double* zinc::CLIB_LeftHemisphore_STRUCT_Output_praise0::stat_REG_get_ptr_CLIB_LeftHemisphore_STRUCT_Output_praise0_Value(std::byte* sysThreadId) {
