@@ -39,7 +39,6 @@
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << "  :: <= int* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_Bool_To_Int(sysThreadId)." << std::endl;
         return temp;
     }
-
     zinc::StemTicket* zinc::CLIB_SystemBus_Framework_Global::stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_MsbByteArray_To_STRUCT_StemTicket(std::byte* sysThreadId, unsigned char* byteArray_StemTicket) {
         StemTicket* ticket = new StemTicket(reinterpret_cast<std::byte*>(std::byte{0xFF}), reinterpret_cast<uint16_t*>(INT16_MAX), reinterpret_cast<uint8_t*>(INT8_MAX), reinterpret_cast<uint64_t*>(INT64_MAX), reinterpret_cast<uint64_t*>(INT64_MAX), new uint8_t(INT8_MAX));
         auto* listOfObject = new std::list<Object*>();
@@ -280,7 +279,7 @@
         for (auto junctionId = new uint64_t(0); *junctionId < pr_stat_REG_get_CLIB_SystemBus_Framework_Global_List_Of_MAX_NUMBER_OF_ACCESS_THREADS_AT_JUNCTIONS(sysThreadId)->size(); ++junctionId) {
             auto temp = pr_stat_REG_get_CLIB_SystemBus_Framework_Global_List_Of_MAX_NUMBER_OF_ACCESS_THREADS_AT_JUNCTIONS(sysThreadId)->begin();
             std::advance(temp, *junctionId);
-            *temp = static_cast<uint64_t>(*CLIB_LeftHemisphore_Framework_Global::stat_REG_get_CLIB_LeftHemisphore_Framework_Global_MAX_NUMBER_OF_THREADS(sysThreadId));
+            *temp = static_cast<uint64_t>(2);
         }
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_SystemBus_Framework_Global : stat_REG_boot3_INITIALISE_CLIB_SystemBus_Framework_Global_List_Of_MAX_NUMBER_OF_ACCESS_THREADS_AT_JUNCTIONS(sysThreadId)." << std::endl;
     }

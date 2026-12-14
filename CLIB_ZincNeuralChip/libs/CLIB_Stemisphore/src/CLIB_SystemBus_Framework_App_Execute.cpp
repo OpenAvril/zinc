@@ -81,7 +81,9 @@
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_SystemBus_Framework_App_Execute : stat_PGM_boot3_INITIALISE_ForThreadsAt__BusId(sysThreadId)." << std::endl;
         stat_PGM_CLIB_List_Of_Busses = new std::list<CLIB_Bus_STRUCT_SingleBus_Framework*>;
         stat_REG_get_CLIB_SystemBus_Framework_Execute_Item_On_List_Of_Busses(sysThreadId)->resize(1);
-        stat_REG_get_CLIB_SystemBus_Framework_Execute_Item_On_List_Of_Busses(sysThreadId)->assign(0, *stat_REG_get_CLIB_SystemBus_Framework_Execute_Item_On_List_Of_Busses(sysThreadId)->begin());
+        zinc::CLIB_Bus_STRUCT_SingleBus::generateProgram(sysThreadId);
+        auto handleId = zinc::CLIB_Bus_STRUCT_SingleBus::generateHandle(sysThreadId);
+        zinc::CLIB_Bus_STRUCT_SingleBus::reInitialiseHandle(sysThreadId, handleId, reinterpret_cast<unsigned char *>(4));
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_SystemBus_Framework_App_Execute : stat_PGM_boot3_INITIALISE_ForThreadsAt__BusId(sysThreadId)." << std::endl;
     }
     void zinc::CLIB_SystemBus_Framework_App_Execute::stat_PGM_boot3_INITIALISE_CLIB_MutexQue_Of_Stemisphore(std::byte* sysThreadId) {
