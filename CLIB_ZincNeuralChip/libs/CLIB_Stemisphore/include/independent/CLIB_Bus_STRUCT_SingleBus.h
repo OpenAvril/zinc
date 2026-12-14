@@ -9,9 +9,9 @@ namespace zinc {
     public:
         static std::byte* generateHandle(std::byte* sysThreadId);
         static void generateProgram(std::byte* sysThreadId);
-        static void load(std::byte* sysThreadId, StemTicket StemTicket, unsigned char* DATA);
-        static unsigned char* unload(std::byte* sysThreadId, StemTicket StemTicket);
-        static void reInitialiseHandle(std::byte* sysThreadId, unsigned char* MAX_NUMBER_OF_JUNCTIONS);
+        static void load(std::byte* sysThreadId, std::byte* handleId, StemTicket StemTicket, unsigned char* DATA);
+        static unsigned char* unload(std::byte* sysThreadId, std::byte* handleId, StemTicket StemTicket);
+        static void reInitialiseHandle(std::byte* sysThreadId, std::byte* handleId, unsigned char* MAX_NUMBER_OF_JUNCTIONS);
         static void terminateProgram(std::byte* sysThreadId);
     private:
         static void stat_APP_FUNCT_zinc_Calc_IsAllINSTANTIATED(std::byte* sysThreadId);

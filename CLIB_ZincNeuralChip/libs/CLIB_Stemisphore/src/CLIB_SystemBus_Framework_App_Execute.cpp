@@ -108,9 +108,9 @@
 
         auto tempB0 = zinc::CLIB_Bus_STRUCT_SingleBus::generateHandle(sysThreadId);
         zinc::CLIB_Bus_STRUCT_SingleBus::generateProgram(sysThreadId);
-        zinc::CLIB_Bus_STRUCT_SingleBus::load(sysThreadId, *STEM_TICKET, DATA);
-        auto tempB1 = zinc::CLIB_Bus_STRUCT_SingleBus::unload(sysThreadId, *STEM_TICKET);
-        zinc::CLIB_Bus_STRUCT_SingleBus::reInitialiseHandle(sysThreadId, ULLONG);
+        zinc::CLIB_Bus_STRUCT_SingleBus::load(sysThreadId, BYTE, *STEM_TICKET, DATA);
+        auto tempB1 = zinc::CLIB_Bus_STRUCT_SingleBus::unload(sysThreadId, BYTE, *STEM_TICKET);
+        zinc::CLIB_Bus_STRUCT_SingleBus::reInitialiseHandle(sysThreadId,BYTE, ULLONG);
         zinc::CLIB_Bus_STRUCT_SingleBus::terminateProgram(sysThreadId);
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_SystemBus_Framework_App_Execute : stat_PGM_boot3_INITIALISE_CLIB_SystemBus_Framework_Execute_PGMs(sysThreadId)." << std::endl;
     }
@@ -122,7 +122,9 @@
         for (uint16_t index = oldSize; index < *size; index++) {
             stat_REG_get_CLIB_SystemBus_Framework_Execute_Item_On_List_Of_Busses(sysThreadId)->assign(index, *stat_REG_get_CLIB_SystemBus_Framework_Execute_Item_On_List_Of_Busses(sysThreadId)->begin());
         }
-        zinc::CLIB_Bus_STRUCT_SingleBus::reInitialiseHandle(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, zinc::CLIB_SystemBus_Framework_Global::stat_REG_get_CLIB_SystemBus_Framework_Global_MAX_NUMBER_OF_JUNCTIONS(sysThreadId)));
+        for (auto index = new uint8_t(0); *index < *size; index++) {
+            zinc::CLIB_Bus_STRUCT_SingleBus::reInitialiseHandle(sysThreadId, reinterpret_cast<std::byte*>(index), CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, zinc::CLIB_SystemBus_Framework_Global::stat_REG_get_CLIB_SystemBus_Framework_Global_MAX_NUMBER_OF_JUNCTIONS(sysThreadId)));
+        }
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_SystemBus_Framework_App_Execute : stat_PGM_boot3_REINITIALISE_CLIB_SystemBus_Framework_Execute_List_Of_Busses(sysThreadId)." << std::endl;
     }
     std::list<zinc::CLIB_Bus_STRUCT_SingleBus_Framework*>* zinc::CLIB_SystemBus_Framework_App_Execute::stat_REG_get_CLIB_SystemBus_Framework_Execute_Item_On_List_Of_Busses(std::byte* sysThreadId) {
