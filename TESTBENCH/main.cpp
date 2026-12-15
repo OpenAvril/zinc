@@ -16,8 +16,6 @@ int main() {
 
     zinc::Stemisphore::generateProgram(sysThreadId);
     std::this_thread::sleep_for(std::chrono::seconds(3));
-    /*
-    std::this_thread::sleep_for(std::chrono::seconds(3));
 
     auto BYTE = new std::byte{0x00};
     auto SHORT = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(sysThreadId, new uint16_t(INT16_MAX));
@@ -27,25 +25,21 @@ int main() {
     bytes_Cargo = reinterpret_cast<unsigned char*>(value_DATA);
 
     bool tempD0 = zinc::Stemisphore::get_FLAG_isNewDataReadyForInput(sysThreadId, BYTE, SHORT);
-    std::this_thread::sleep_for(std::chrono::seconds(3));
+    std::this_thread::sleep_for(std::chrono::seconds(2));
     bool tempD1 = zinc::Stemisphore::get_FLAG_isNewDataReadyForOutput(sysThreadId, BYTE, SHORT);
-    std::this_thread::sleep_for(std::chrono::seconds(3));
+    std::this_thread::sleep_for(std::chrono::seconds(2));
     std::byte* tempD2 = zinc::Stemisphore::generateHandle(sysThreadId);
-    std::this_thread::sleep_for(std::chrono::seconds(3));
+    std::this_thread::sleep_for(std::chrono::seconds(2));
     //void zinc::Stemisphore::generateProgram(std::byte* sysThreadId);
-    std::this_thread::sleep_for(std::chrono::seconds(3));
+    std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::Stemisphore::load(sysThreadId, BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE, bytes_Cargo);
-    std::this_thread::sleep_for(std::chrono::seconds(3));
+    std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::Stemisphore::reInitialiseHandle(sysThreadId, BYTE, ULLONG, ULLONG);
-    std::this_thread::sleep_for(std::chrono::seconds(3));
+    std::this_thread::sleep_for(std::chrono::seconds(2));
     unsigned char* tempD3 = zinc::Stemisphore::unload(sysThreadId, BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE);
-    std::this_thread::sleep_for(std::chrono::seconds(3));
+    std::this_thread::sleep_for(std::chrono::seconds(2));
     zinc::Stemisphore::terminateProgram(sysThreadId);
-    std::this_thread::sleep_for(std::chrono::seconds(3));
-
-
-*/
-
+    std::this_thread::sleep_for(std::chrono::seconds(2));
 
 /*
     std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: Start : INSTANTIATION." << std::endl;
