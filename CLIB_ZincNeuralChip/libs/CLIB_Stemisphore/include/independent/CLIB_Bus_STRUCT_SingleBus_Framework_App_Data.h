@@ -1,5 +1,5 @@
-#ifndef CLIB_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_H
-#define CLIB_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_H
+#ifndef CLIB_BUS_STRUCT_SINGLEBUS_FRAMEWORK_APP_DATA_H
+#define CLIB_BUS_STRUCT_SINGLEBUS_FRAMEWORK_APP_DATA_H
 #include <cstddef>
 namespace zinc {
     struct CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA;

@@ -10,8 +10,8 @@ namespace zinc {
     public:
         static uint16_t* generateHandle(std::byte* sysThreadId);
         static void generateProgram(std::byte* sysThreadId);
-        static void load(std::byte* sysThreadId, StemTicket StemTicket, unsigned char* DATA);
-        static unsigned char* unload(std::byte* sysThreadId, StemTicket StemTicket);
+        static void load(std::byte* sysThreadId, StemTicket* StemTicket, unsigned char* DATA);
+        static unsigned char* unload(std::byte* sysThreadId, StemTicket* StemTicket);
         static void reInitialiseHandle(std::byte* sysThreadId, uint16_t* handleId, unsigned char* MAX_NUMBER_OF_JUNCTIONS);
         static void terminateProgram(std::byte* sysThreadId);
     private:
@@ -23,7 +23,7 @@ namespace zinc {
         static void stat_REG_boot1_DEFINE_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId);
         static void stat_REG_boot2_SUBSTANTIATE_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId);
         static void stat_REG_boot3_INITIALISE_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId);
-        static std::array<bool, 6>* stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId);
+        static std::array<bool, 5>* stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId);
     };
 }
 #endif

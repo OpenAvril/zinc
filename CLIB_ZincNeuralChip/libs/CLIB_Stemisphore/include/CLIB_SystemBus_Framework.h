@@ -1,5 +1,5 @@
-#ifndef CLIB_THEADLOGS_CLIB_SystemBus_Framework_H
-#define CLIB_THEADLOGS_CLIB_SystemBus_Framework_H
+#ifndef CLIB_SYSTEMBUS_FRAMEWORK_H
+#define CLIB_SYSTEMBUS_FRAMEWORK_H
 #include "CLIB_SystemBus_Framework_App.h"
 #include "../io/include/CLIB_SystemBus_Framework_Global.h"
 #include "independent/CLIB_Bus_STRUCT_SingleBus.h"

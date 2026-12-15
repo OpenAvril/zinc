@@ -112,8 +112,8 @@
 
         auto tempB0 = zinc::CLIB_Bus_STRUCT_SingleBus::generateHandle(sysThreadId);
         zinc::CLIB_Bus_STRUCT_SingleBus::generateProgram(sysThreadId);
-        zinc::CLIB_Bus_STRUCT_SingleBus::load(sysThreadId, *STEM_TICKET, DATA);
-        auto tempB1 = zinc::CLIB_Bus_STRUCT_SingleBus::unload(sysThreadId, *STEM_TICKET);
+        zinc::CLIB_Bus_STRUCT_SingleBus::load(sysThreadId, STEM_TICKET, DATA);
+        auto tempB1 = zinc::CLIB_Bus_STRUCT_SingleBus::unload(sysThreadId, STEM_TICKET);
         zinc::CLIB_Bus_STRUCT_SingleBus::reInitialiseHandle(sysThreadId, INT, ULLONG);
         zinc::CLIB_Bus_STRUCT_SingleBus::terminateProgram(sysThreadId);
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_SystemBus_Framework_App_Execute : stat_PGM_boot3_INITIALISE_CLIB_SystemBus_Framework_Execute_PGMs(sysThreadId)." << std::endl;

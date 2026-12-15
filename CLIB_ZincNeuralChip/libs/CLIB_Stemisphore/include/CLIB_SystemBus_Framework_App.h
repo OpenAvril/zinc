@@ -1,5 +1,5 @@
-#ifndef CLIB_CLIB_SystemBus_Framework_App_H
-#define CLIB_CLIB_SystemBus_Framework_App_H
+#ifndef CLIB_SYSTEMBUS_FRAMEWORK_APP_H
+#define CLIB_SYSTEMBUS_FRAMEWORK_APP_H
 #include "CLIB_SystemBus_Framework_App_Execute.h"
 #include <cstddef>
 namespace zinc {

@@ -9,6 +9,9 @@ namespace zinc {
     public:
         CLIB_SystemBus_Framework_Global(std::byte* sysThreadId);
         ~CLIB_SystemBus_Framework_Global();
+        static void dyn_REG_boot1_DEFINE_CLIB_Bus_STRUCT_SystemBus_Framework_Global(std::byte* sysThreadId);
+        static void dyn_REG_boot2_SUBSTANTIATE_CLIB_Bus_STRUCT_SystemBus_Framework_Global(std::byte* sysThreadId);
+        static void dyn_REG_boot3_INITIALISE_CLIB_Bus_STRUCT_SystemBus_Framework_Global(std::byte* sysThreadId);
         static int* stat_CONVERT_CLIB_SystemBusses_Framework_Global_Bool_To_Int(std::byte* sysThreadId, bool newValue_Bool);
 
         static class StemTicket* stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_MsbByteArray_To_STRUCT_StemTicket(std::byte* sysThreadId, unsigned char* byteArray_StemTicket);
