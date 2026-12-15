@@ -17,7 +17,7 @@ namespace zinc {
         void dyn_PGM_boot3_REINITIALISE_CLIB_MutexQue_Of_Bus_At_Junction_At_AccessLock(std::byte* sysThreadId);
         uint64_t* dyn_REG_get_PGM_CLIB_Bus_STRUCT_SingleBus_MutexQue_Of_Bus(std::byte* sysThreadId);
         uint64_t* dyn_REG_get_HandleId_CLIB_Item_MutexQue_On_List_Of_Busses_At_Junction(std::byte* sysThreadId, uint16_t* busId);
-        uint64_t* dyn_REG_get_HandleId_CLIB_Item_MutexQue_On_List_Of_Busses_At_Junction_At_AccessLock(std::byte* sysThreadId, uint16_t* busId, uint8_t* junctionId);
+        uint64_t* dyn_REG_get_HandleId_CLIB_Item_MutexQue_On_List_Of_Busses_At_Junction_At_AccessLock(std::byte* sysThreadId, uint16_t* busId, uint64_t* junctionId);
         static void stat_CLASS_boot0_DECLARE_CLIB_Bus_STRUCT_SingleBus_Framework_Execute(std::byte* sysThreadId);
         static void stat_CLASS_boot1_DEFINE_CLIB_Bus_STRUCT_SingleBus_Framework_Execute(std::byte* sysThreadId);
         static void stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_Execute(std::byte* sysThreadId, CLIB_Bus_STRUCT_SingleBus_Framework* obj);
