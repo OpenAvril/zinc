@@ -81,7 +81,6 @@
 		std::cout << "b" << std::endl;
 		auto ULLONG = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(INT64_MAX));
 		std::cout << "c" << std::endl;
-
 		auto TICKET = new class StemTicket(sysThreadId, new uint16_t(INT16_MAX), new uint8_t(INT8_MAX), new uint64_t(INT64_MAX), new uint64_t(INT64_MAX), new uint8_t(INT8_MAX));
 		std::cout << "d" << std::endl;
 		auto DATA = new unsigned char();
