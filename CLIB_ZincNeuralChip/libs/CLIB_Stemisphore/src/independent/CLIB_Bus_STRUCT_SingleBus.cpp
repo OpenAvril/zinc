@@ -76,28 +76,6 @@
 		stat_REG_boot1_DEFINE_zinc_array_Of_flag_isINSTANTIATED(sysThreadId);
 		stat_REG_boot2_SUBSTANTIATE_zinc_array_Of_flag_isINSTANTIATED(sysThreadId);
 		stat_REG_boot3_INITIALISE_zinc_array_Of_flag_isINSTANTIATED(sysThreadId);
-		std::cout << "a" << std::endl;
-		auto INT = new uint16_t(INT16_MIN);
-		std::cout << "b" << std::endl;
-		auto ULLONG = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(INT64_MAX));
-		std::cout << "c" << std::endl;
-		auto TICKET = new class StemTicket(sysThreadId, new uint16_t(INT16_MAX), new uint8_t(INT8_MAX), new uint64_t(INT64_MAX), new uint64_t(INT64_MAX), new uint8_t(INT8_MAX));
-		std::cout << "d" << std::endl;
-		auto DATA = new unsigned char();
-		std::cout << "e" << std::endl;
-		*DATA= *reinterpret_cast<unsigned char*>(new std::byte[1028]);
-		std::cout << "f" << std::endl;
-		auto tempB0 = zinc::CLIB_Bus_STRUCT_SingleBus::generateHandle(sysThreadId);
-		std::cout << "g" << std::endl;
-		//zinc::CLIB_Bus_STRUCT_SingleBus::generateProgram(sysThreadId);
-		std::cout << "h" << std::endl;
-		zinc::CLIB_Bus_STRUCT_SingleBus::load(sysThreadId, TICKET, DATA);
-		std::cout << "i" << std::endl;
-		auto tempB1 = zinc::CLIB_Bus_STRUCT_SingleBus::unload(sysThreadId, TICKET);
-		std::cout << "j" << std::endl;
-		zinc::CLIB_Bus_STRUCT_SingleBus::reInitialiseHandle(sysThreadId, INT, ULLONG);
-		std::cout << "k" << std::endl;
-		zinc::CLIB_Bus_STRUCT_SingleBus::terminateProgram(sysThreadId);
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: done Program - INSTANTIATION." << std::endl;
 
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: " << std::endl;
@@ -117,19 +95,23 @@
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: `                 V                 '" << std::endl;
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_Bus_STRUCT_SingleBus : generateProgram(sysThreadId)." << std::endl;
 	}
-	void zinc::CLIB_Bus_STRUCT_SingleBus::load(std::byte* sysThreadId, StemTicket* StemTicket, unsigned char* DATA) {
+	void zinc::CLIB_Bus_STRUCT_SingleBus::load(std::byte* sysThreadId, unsigned char* stemTicket, unsigned char* DATA) {
+		auto TICKET = new StemTicket(sysThreadId, new uint16_t(UINT16_MAX), new uint8_t(UINT8_MAX), new uint64_t(UINT64_MAX), new uint64_t(UINT64_MAX), new uint8_t(UINT8_MAX));
+		*TICKET = *reinterpret_cast<class StemTicket*>(stemTicket);
 		if (!stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0)) {
-			stat_CLASS_get_ptr_CLIB_SingleBus_Framework(sysThreadId, StemTicket->get_busId(sysThreadId))->dyn_CLASS_get_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId)->dyn_CLASS_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data(sysThreadId)->dyn_CLASS_set_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_DATA(sysThreadId, CLIB_Bus_STRUCT_SingleBus_Framework_Global::stat_APP_CONVERT_CLIB_SingleBus_Framework_Global_MsbByteArray_To_STRUCT_BusDATA(sysThreadId, DATA));
+			stat_CLASS_get_ptr_CLIB_SingleBus_Framework(sysThreadId, TICKET->get_busId(sysThreadId))->dyn_CLASS_get_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId)->dyn_CLASS_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data(sysThreadId)->dyn_CLASS_set_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_DATA(sysThreadId, CLIB_Bus_STRUCT_SingleBus_Framework_Global::stat_APP_CONVERT_CLIB_SingleBus_Framework_Global_MsbByteArray_To_STRUCT_BusDATA(sysThreadId, DATA));
 		}
 		else {
 			stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(2) = !stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0);
 			stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId);
 		}
 	}
-	unsigned char* zinc::CLIB_Bus_STRUCT_SingleBus::unload(std::byte* sysThreadId, StemTicket* StemTicket) {
+	unsigned char* zinc::CLIB_Bus_STRUCT_SingleBus::unload(std::byte* sysThreadId, unsigned char* stemTicket) {
 		auto bytes_DATA = new unsigned char();
+		auto TICKET = new StemTicket(sysThreadId, new uint16_t(UINT16_MAX), new uint8_t(UINT8_MAX), new uint64_t(UINT64_MAX), new uint64_t(UINT64_MAX), new uint8_t(UINT8_MAX));
+		*TICKET = *reinterpret_cast<class StemTicket*>(stemTicket);
 		if (!stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0)) {
-			*bytes_DATA = *CLIB_SystemBus_Framework_Global::stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_VUALUEofOBJ_To_MsbByteArray(sysThreadId, reinterpret_cast<Object*>(stat_CLASS_get_ptr_CLIB_SingleBus_Framework(sysThreadId, StemTicket->get_busId(sysThreadId))->dyn_CLASS_get_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId)->dyn_CLASS_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data(sysThreadId)->dyn_CLASS_get_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_DATA(sysThreadId)));
+			*bytes_DATA = *CLIB_SystemBus_Framework_Global::stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_VUALUEofOBJ_To_MsbByteArray(sysThreadId, reinterpret_cast<Object*>(stat_CLASS_get_ptr_CLIB_SingleBus_Framework(sysThreadId, TICKET->get_busId(sysThreadId))->dyn_CLASS_get_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId)->dyn_CLASS_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data(sysThreadId)->dyn_CLASS_get_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_DATA(sysThreadId)));
 		}
 		else {
 			stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(3) = !stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0);

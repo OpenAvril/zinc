@@ -15,6 +15,7 @@ int main() {
     std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: Main : Running..." << std::endl;
 
     zinc::Stemisphore::generateProgram(sysThreadId);
+    std::this_thread::sleep_for(std::chrono::seconds(3));
     /*
     std::this_thread::sleep_for(std::chrono::seconds(3));
 

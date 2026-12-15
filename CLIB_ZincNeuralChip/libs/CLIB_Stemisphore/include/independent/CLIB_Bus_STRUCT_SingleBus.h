@@ -10,8 +10,8 @@ namespace zinc {
     public:
         static uint16_t* generateHandle(std::byte* sysThreadId);
         static void generateProgram(std::byte* sysThreadId);
-        static void load(std::byte* sysThreadId, StemTicket* StemTicket, unsigned char* DATA);
-        static unsigned char* unload(std::byte* sysThreadId, StemTicket* StemTicket);
+        static void load(std::byte* sysThreadId, unsigned char* StemTicket, unsigned char* DATA);
+        static unsigned char* unload(std::byte* sysThreadId, unsigned char* StemTicket);
         static void reInitialiseHandle(std::byte* sysThreadId, uint16_t* handleId, unsigned char* MAX_NUMBER_OF_JUNCTIONS);
         static void terminateProgram(std::byte* sysThreadId);
     private:

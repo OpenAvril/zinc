@@ -1,11 +1,15 @@
 #include "../include/CLIB_SystemBus_Framework_App_Execute.h"
+
+#include <chrono>
+
 #include "../../CLIB_MutexQue/io/include/CLIB_MutexQue.h"
 #include "../include/CLIB_SystemBus_Framework_Global.h"
 #include "../include/independent/CLIB_Bus_STRUCT_SingleBus.h"
 #include "../include/independent/CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA.h"
 #include "../include/independent/CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA_CLASS_StemTicket.h"
 #include <iostream>
-    uint64_t* zinc::CLIB_SystemBus_Framework_App_Execute::stat_PGM_CLIB_MutexQue_Of_Stemisphore;
+#include <thread>
+uint64_t* zinc::CLIB_SystemBus_Framework_App_Execute::stat_PGM_CLIB_MutexQue_Of_Stemisphore;
     std::list<zinc::CLIB_Bus_STRUCT_SingleBus_Framework*>* zinc::CLIB_SystemBus_Framework_App_Execute::stat_PGM_CLIB_List_Of_Busses;
 // public.
     zinc::CLIB_SystemBus_Framework_App_Execute::CLIB_SystemBus_Framework_App_Execute(std::byte* sysThreadId) {
@@ -100,22 +104,35 @@
         auto ULLONG = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(INT64_MAX));
         auto handleId = new unsigned char();
         handleId = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(INT64_MAX));
-        auto STEM_TICKET = new StemTicket(sysThreadId, new uint16_t(INT16_MAX), new uint8_t(INT8_MAX), new uint64_t(INT64_MAX), new uint64_t(INT64_MAX), new uint8_t(INT8_MAX));
+        std::cout << "a" << std::endl;
+        auto STEM_TICKET = new unsigned char();
+        *STEM_TICKET = *reinterpret_cast<unsigned char*>(new std::byte[1028]);
+        std::cout << "b" << std::endl;
         auto DATA = new unsigned char();
         *DATA= *reinterpret_cast<unsigned char*>(new std::byte[1028]);
         zinc::MutexQue::endByUnlock(sysThreadId, handleId, ULLONG);
+        std::this_thread::sleep_for(std::chrono::seconds(2));
         unsigned char* tempF0 = zinc::MutexQue::generateHandle(sysThreadId);
+        std::this_thread::sleep_for(std::chrono::seconds(2));        std::this_thread::sleep_for(std::chrono::seconds(2));
         //zinc::MutexQue::generateProgram(sysThreadId);
         zinc::MutexQue::reInitialiseHandle(sysThreadId, handleId, BYTE);
+        std::this_thread::sleep_for(std::chrono::seconds(2));
         zinc::MutexQue::startByLock(sysThreadId, handleId, ULLONG);
+        std::this_thread::sleep_for(std::chrono::seconds(2));
         zinc::MutexQue::terminateProgram(sysThreadId, handleId);
+        std::this_thread::sleep_for(std::chrono::seconds(2));
 
         auto tempB0 = zinc::CLIB_Bus_STRUCT_SingleBus::generateHandle(sysThreadId);
-        zinc::CLIB_Bus_STRUCT_SingleBus::generateProgram(sysThreadId);
+        std::this_thread::sleep_for(std::chrono::seconds(2));
+        //zinc::CLIB_Bus_STRUCT_SingleBus::generateProgram(sysThreadId);
         zinc::CLIB_Bus_STRUCT_SingleBus::load(sysThreadId, STEM_TICKET, DATA);
+        std::this_thread::sleep_for(std::chrono::seconds(2));
         auto tempB1 = zinc::CLIB_Bus_STRUCT_SingleBus::unload(sysThreadId, STEM_TICKET);
+        std::this_thread::sleep_for(std::chrono::seconds(2));
         zinc::CLIB_Bus_STRUCT_SingleBus::reInitialiseHandle(sysThreadId, INT, ULLONG);
+        std::this_thread::sleep_for(std::chrono::seconds(2));
         zinc::CLIB_Bus_STRUCT_SingleBus::terminateProgram(sysThreadId);
+        std::this_thread::sleep_for(std::chrono::seconds(2));
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_SystemBus_Framework_App_Execute : stat_PGM_boot3_INITIALISE_CLIB_SystemBus_Framework_Execute_PGMs(sysThreadId)." << std::endl;
     }
     void zinc::CLIB_SystemBus_Framework_App_Execute::stat_PGM_boot3_REINITIALISE_CLIB_SystemBus_Framework_Execute_List_Of_Busses(std::byte* sysThreadId) {
