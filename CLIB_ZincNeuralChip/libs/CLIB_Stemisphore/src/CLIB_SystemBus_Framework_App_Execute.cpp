@@ -111,17 +111,12 @@ uint64_t* zinc::CLIB_SystemBus_Framework_App_Execute::stat_PGM_CLIB_MutexQue_Of_
         auto DATA = new unsigned char();
         *DATA= *reinterpret_cast<unsigned char*>(new std::byte[1028]);
         zinc::MutexQue::endByUnlock(sysThreadId, handleId, ULLONG);
-        std::this_thread::sleep_for(std::chrono::seconds(2));
         unsigned char* tempF0 = zinc::MutexQue::generateHandle(sysThreadId);
-        std::this_thread::sleep_for(std::chrono::seconds(2));        std::this_thread::sleep_for(std::chrono::seconds(2));
         //zinc::MutexQue::generateProgram(sysThreadId);
         zinc::MutexQue::reInitialiseHandle(sysThreadId, handleId, BYTE);
-        std::this_thread::sleep_for(std::chrono::seconds(2));
         zinc::MutexQue::startByLock(sysThreadId, handleId, ULLONG);
-        std::this_thread::sleep_for(std::chrono::seconds(2));
         zinc::MutexQue::terminateProgram(sysThreadId, handleId);
-        std::this_thread::sleep_for(std::chrono::seconds(2));
-
+/*
         auto tempB0 = zinc::CLIB_Bus_STRUCT_SingleBus::generateHandle(sysThreadId);
         std::this_thread::sleep_for(std::chrono::seconds(2));
         //zinc::CLIB_Bus_STRUCT_SingleBus::generateProgram(sysThreadId);
@@ -133,6 +128,7 @@ uint64_t* zinc::CLIB_SystemBus_Framework_App_Execute::stat_PGM_CLIB_MutexQue_Of_
         std::this_thread::sleep_for(std::chrono::seconds(2));
         zinc::CLIB_Bus_STRUCT_SingleBus::terminateProgram(sysThreadId);
         std::this_thread::sleep_for(std::chrono::seconds(2));
+*/
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_SystemBus_Framework_App_Execute : stat_PGM_boot3_INITIALISE_CLIB_SystemBus_Framework_Execute_PGMs(sysThreadId)." << std::endl;
     }
     void zinc::CLIB_SystemBus_Framework_App_Execute::stat_PGM_boot3_REINITIALISE_CLIB_SystemBus_Framework_Execute_List_Of_Busses(std::byte* sysThreadId) {
