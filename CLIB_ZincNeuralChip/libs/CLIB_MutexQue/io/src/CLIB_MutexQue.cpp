@@ -73,7 +73,7 @@
 		}
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: CLIB : CLIB_MutexQue : lock(sysThreadId)" << std::endl;
 	}
-	void zinc::MutexQue::terminateProgram(std::byte* sysThreadId, unsigned char* handleId)	{
+	void zinc::MutexQue::terminateProgram(std::byte* sysThreadId)	{
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: CLIB : CLIB_MutexQue : terminateProgram(sysThreadId)" << std::endl;
 		if (!CLIB_MutexQue_stat_REG_get_array_of_isMemberFunctionINSTANTIATED(sysThreadId)->at(0)) {
 			delete stat_REG_ptr_CLIB_MutexQue_array_of_ptr_MutexQue;
