@@ -1,7 +1,7 @@
 #include "CLIB_Optimus.h"
 #include "../CLIB_ZincNeuralChip/libs/CLIB_MutexQue/io/include/CLIB_MutexQue.h"
 #include "../CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/include/CLIB_SystemBus.h"
-//#include "../CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/include/CLIB_LaunchQue.h"
+#include "../CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/include/CLIB_LaunchQue.h"
 //#include "../CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/include/CLIB_LeftHemisphore.h"
 #include "../CLIB_ZincNeuralChip/libs/CLIB_MutexQue/io/include/CLIB_MutexQue_Framework_Global.h"
 #include "../CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/include/CLIB_LaunchQue_Framework_Global.h"
@@ -39,9 +39,15 @@
 		zinc::Stemisphore::generateProgram(sysThreadId);
 	    std::this_thread::sleep_for(std::chrono::seconds(2));
 
+		zinc::LaunchQue::generateProgram(sysThreadId);
+		std::this_thread::sleep_for(std::chrono::seconds(2));
+
+		auto BOOL = new bool(true);
 	    auto BYTE = new std::byte{0x00};
-	    auto SHORT = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(sysThreadId, new uint16_t(INT16_MAX));
-	    auto ULLONG = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(INT64_MAX));
+		auto BYTE_B = new std::byte{0x01};
+	    auto SHORT = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(sysThreadId, new uint16_t(0));
+	    auto ULLONG = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(0));
+		auto ULLONG_B = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(1));
 		auto bytes_Cargo = new unsigned char();
 	    class zinc::Object* value_DATA = nullptr;
 	    bytes_Cargo = reinterpret_cast<unsigned char*>(value_DATA);
@@ -67,27 +73,36 @@
 		std::this_thread::sleep_for(std::chrono::seconds(2));
 		bool tempD1 = zinc::Stemisphore::get_FLAG_isNewDataReadyForOutput(sysThreadId, tempB0, SHORT);
 		std::this_thread::sleep_for(std::chrono::seconds(2));
-		zinc::Stemisphore::load(sysThreadId, tempB0, SHORT, BYTE, ULLONG, ULLONG, BYTE, bytes_Cargo);
+		zinc::Stemisphore::load(sysThreadId, tempB0, SHORT, BYTE, ULLONG, ULLONG_B, BYTE_B, bytes_Cargo);
 		std::this_thread::sleep_for(std::chrono::seconds(2));
-		unsigned char* tempD3 = zinc::Stemisphore::unload(sysThreadId, tempB0, SHORT, BYTE, ULLONG, ULLONG, BYTE);
+		unsigned char* tempD3 = zinc::Stemisphore::unload(sysThreadId, tempB0, SHORT, BYTE, ULLONG, ULLONG_B, BYTE_B);
 		std::this_thread::sleep_for(std::chrono::seconds(2));
-		zinc::Stemisphore::terminateProgram(sysThreadId);
-	    std::this_thread::sleep_for(std::chrono::seconds(2));
+		//zinc::Stemisphore::terminateProgram(sysThreadId);
+	    //std::this_thread::sleep_for(std::chrono::seconds(2));
 
-	/*
- 		std::byte* tempC0 = zinc::LaunchQue::generateHandle(sysThreadId);
+		std::byte* tempC0 = zinc::LaunchQue::generateHandle(sysThreadId);
+		std::this_thread::sleep_for(std::chrono::seconds(2));
+		zinc::LaunchQue::reInitialiseHandle(sysThreadId, tempC0, BYTE);
+		std::this_thread::sleep_for(std::chrono::seconds(2));
 		//zinc::LaunchQue::generateProgram(sysThreadId);
-		std::byte* tempC1 = zinc::LaunchQue::get_coreIdTolaunch(sysThreadId, BYTE);
-		bool tempC2 = zinc::LaunchQue::get_FlagSTATEisActive(sysThreadId, BYTE, BYTE);
-		bool tempC3 = zinc::LaunchQue::get_FlagSTATEofConcurrentCore(sysThreadId, BYTE, BYTE);
-		bool tempC4 = zinc::LaunchQue::get_FlagisIdle(sysThreadId, BYTE, BYTE);
-		bool tempC5 = zinc::LaunchQue::get_FlagSTATEofThreadToLaunch(sysThreadId, BYTE, BYTE);
-		zinc::LaunchQue::reInitialiseHandle(sysThreadId, BYTE, BYTE);
-		zinc::LaunchQue::set_FlagSTATEofConcurrentCore(sysThreadId, BYTE, BYTE, boolValue);
-		zinc::LaunchQue::terminateProgaram(sysThreadId);
-		zinc::LaunchQue::threadRequestlaunch(sysThreadId, BYTE, BYTE);
-		zinc::LaunchQue::threadEnd(sysThreadId, BYTE, BYTE);
-
+		std::byte* tempC1 = zinc::LaunchQue::get_coreIdTolaunch(sysThreadId, tempC0);
+		std::this_thread::sleep_for(std::chrono::seconds(2));
+		bool tempC2 = zinc::LaunchQue::get_FlagSTATEisActive(sysThreadId, tempC0, BYTE);
+		std::this_thread::sleep_for(std::chrono::seconds(2));
+		bool tempC3 = zinc::LaunchQue::get_FlagSTATEofConcurrentCore(sysThreadId, tempC0, BYTE);
+		std::this_thread::sleep_for(std::chrono::seconds(2));
+		bool tempC4 = zinc::LaunchQue::get_FlagisIdle(sysThreadId, tempC0, BYTE);
+		std::this_thread::sleep_for(std::chrono::seconds(2));
+		bool tempC5 = zinc::LaunchQue::get_FlagSTATEofThreadToLaunch(sysThreadId, tempC0, BYTE);
+		std::this_thread::sleep_for(std::chrono::seconds(2));
+		zinc::LaunchQue::set_FlagSTATEofConcurrentCore(sysThreadId, tempC0, BYTE, BOOL);
+		std::this_thread::sleep_for(std::chrono::seconds(2));
+		//zinc::LaunchQue::terminateProgaram(sysThreadId);
+		zinc::LaunchQue::threadRequestlaunch(sysThreadId, tempC0, BYTE);
+		std::this_thread::sleep_for(std::chrono::seconds(2));
+		zinc::LaunchQue::threadEnd(sysThreadId, tempC0, BYTE);
+		std::this_thread::sleep_for(std::chrono::seconds(2));
+	/*
 	    zinc::Epicentre::boot_Concurrent_Threads(sysThreadId, BYTE);
 	    std::byte* tempE0 = zinc::Epicentre::gernerateHandle(sysThreadId);
 	    //zinc::Epicentre::generateProgram(sysThreadId);

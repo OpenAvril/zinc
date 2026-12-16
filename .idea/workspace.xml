@@ -23,6 +23,7 @@
       <config projectName="SiliconLife" targetName="zinc_mutex_que" />
       <config projectName="SiliconLife" targetName="TESTBENCH" />
       <config projectName="SiliconLife" targetName="zinc_stemisphore" />
+      <config projectName="SiliconLife" targetName="zinc_launch_que" />
     </generated>
   </component>
   <component name="CMakeSettings">
@@ -33,14 +34,17 @@
   <component name="ChangeListManager">
     <list default="true" id="2fb33d3f-99ba-4f2a-b0ec-fe17b1bccdcf" name="Changes" comment="DEVELOPMENT_2026_12_16_1226 &lt;COMPILE_DEV&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_12_16_1226.&#10; - zinc_stemisphore-v1.5.x.&#10;&#10;---&#10;ERROR @ zinc::Stemisphore::load(sysThreadId, tempB0, SHORT, BYTE, ULLONG, ULLONG, BYTE, bytes_Cargo);&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;IMPLEMENTED:&#10;  - zinc_stemisphore-v1.5.x.&#10;   - BOOT : generateProgram(sysThreadId).&#10;   - get_FLAG_isNewDataReadyForInput(sysThreadId, BYTE, SHORT);&#10;   - get_FLAG_isNewDataReadyForOutput(sysThreadId, BYTE, SHORT);&#10;   - generateProgram( &#10;   - generateHandle(sysThreadId);&#10;   - reInitialiseHandle(&#10;   - get_FLAG_isNewDataReadyForInput(&#10;   - get_FLAG_isNewDataReadyForOutput(&#10;   -&#10;   &#10;TODO:&#10; - zinc_stemisphore-v1.5.x.&#10;   - load(sysThreadId, BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE, bytes_Cargo);&#10;   - unload(sysThreadId, BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   &#10;---&#10;---">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/io/include/CLIB_MutexQue.h" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/io/include/CLIB_MutexQue.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/io/src/CLIB_MutexQue.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/io/src/CLIB_MutexQue.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/include/CLIB_SystemBus_Framework_App_Execute.h" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/include/CLIB_SystemBus_Framework_App_Execute.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_MutexQue/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/include/CLIB_SystemBus.h" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/include/CLIB_SystemBus.h" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/CLIB_SystemBus_Framework_App_Execute.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/src/CLIB_SystemBus_Framework_App_Execute.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/SoothCute/CLIB_Optimus.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/SoothCute/CLIB_Optimus.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/SoothCute/CLIB_Optimus.h" beforeDir="false" afterPath="$PROJECT_DIR$/SoothCute/CLIB_Optimus.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/TESTBENCH/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/TESTBENCH/main.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SoothCute/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/SoothCute/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/TESTBENCH/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/TESTBENCH/CMakeLists.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -82,61 +86,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000000005159935" />
-      <entry key="MS500" value="1.0220053785455012" />
-      <entry key="S2" value="1.3851520475176868" />
-      <entry key="S5" value="1.6827362292975918" />
-      <entry key="S10" value="1.8270343190592897" />
-      <entry key="S30" value="2.2370970867545603" />
-      <entry key="S60" value="3.30646897157471" />
-      <entry key="M2" value="4.851129718874497" />
-      <entry key="M5" value="8.160129423569508" />
-      <entry key="M10" value="14.511909184736245" />
-      <entry key="M15" value="20.718955007605533" />
-      <entry key="M30" value="39.89227229698123" />
-      <entry key="H1" value="82.71706048613089" />
-      <entry key="H2" value="174.25936403936026" />
-      <entry key="H4" value="355.59283643106573" />
-      <entry key="D1" value="1669.8785059517631" />
-      <entry key="W1" value="3671.5705603336714" />
+      <entry key="MS100" value="1.0032171524112015" />
+      <entry key="MS500" value="1.3173177215049512" />
+      <entry key="S2" value="1.7505395487571855" />
+      <entry key="S5" value="1.8915576539016565" />
+      <entry key="S10" value="1.9442233072222144" />
+      <entry key="S30" value="1.981050974400191" />
+      <entry key="S60" value="1.9906112889694156" />
+      <entry key="M2" value="2.027778848418496" />
+      <entry key="M5" value="3.0758594234725747" />
+      <entry key="M10" value="6.525661291162333" />
+      <entry key="M15" value="10.880441852197963" />
+      <entry key="M30" value="26.75473562166285" />
+      <entry key="H1" value="65.60833161349298" />
+      <entry key="H2" value="153.5369831318261" />
+      <entry key="H4" value="332.99018318415375" />
+      <entry key="D1" value="1654.1422995513574" />
+      <entry key="W1" value="3675.493284695545" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="5.851291201312294E-272" />
-      <entry key="S5" value="4.826784906021712E-109" />
-      <entry key="S10" value="9.810478786089329E-55" />
-      <entry key="S30" value="1.5767797854428522E-18" />
-      <entry key="S60" value="1.7757521412532295E-9" />
-      <entry key="M2" value="5.9622833531432006E-5" />
-      <entry key="M5" value="0.03362088757302869" />
-      <entry key="M10" value="0.39662878229522586" />
-      <entry key="M15" value="1.199815348928401" />
-      <entry key="M30" value="5.75014557598881" />
-      <entry key="H1" value="18.94001035513021" />
-      <entry key="H2" value="48.44752892600205" />
-      <entry key="H4" value="99.26171108272302" />
-      <entry key="D1" value="417.9931278260607" />
-      <entry key="W1" value="924.5666339094549" />
+      <entry key="MS500" value="4.340420124092625E-197" />
+      <entry key="S2" value="8.116764436064106E-50" />
+      <entry key="S5" value="2.310751144646064E-20" />
+      <entry key="S10" value="1.5201155037187355E-10" />
+      <entry key="S30" value="5.33693865806843E-4" />
+      <entry key="S60" value="0.023109244076328302" />
+      <entry key="M2" value="0.15671346724836555" />
+      <entry key="M5" value="0.6978306890819771" />
+      <entry key="M10" value="1.5439702250814045" />
+      <entry key="M15" value="2.2744967392307713" />
+      <entry key="M30" value="5.338956926808455" />
+      <entry key="H1" value="15.861990936377152" />
+      <entry key="H2" value="43.02709440428749" />
+      <entry key="H4" value="93.30103033755849" />
+      <entry key="D1" value="414.793617010819" />
+      <entry key="W1" value="926.2799098107326" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.846745314820302" />
-      <entry key="MS500" value="0.9862481246826046" />
-      <entry key="S2" value="1.3628476233955555" />
-      <entry key="S5" value="1.6693621234373068" />
-      <entry key="S10" value="1.819249835185889" />
-      <entry key="S30" value="2.2321266040308796" />
-      <entry key="S60" value="3.3003398867036027" />
-      <entry key="M2" value="4.84544139586059" />
-      <entry key="M5" value="8.188393007476698" />
-      <entry key="M10" value="14.9017357501913" />
-      <entry key="M15" value="21.91046933720453" />
-      <entry key="M30" value="45.62895696497636" />
-      <entry key="H1" value="101.63600665086099" />
-      <entry key="H2" value="222.67814751216073" />
-      <entry key="H4" value="454.82260028904017" />
-      <entry key="D1" value="2087.8469341949667" />
-      <entry key="W1" value="4596.128992962727" />
+      <entry key="MS100" value="0.7193989281093569" />
+      <entry key="MS500" value="1.2354084762791784" />
+      <entry key="S2" value="1.7234522313995593" />
+      <entry key="S5" value="1.879872463624301" />
+      <entry key="S10" value="1.9382221474804702" />
+      <entry key="S30" value="1.9795382531642092" />
+      <entry key="S60" value="2.01249939720541" />
+      <entry key="M2" value="2.1832398868853753" />
+      <entry key="M5" value="3.770912792753364" />
+      <entry key="M10" value="8.065206462452405" />
+      <entry key="M15" value="13.149586745501166" />
+      <entry key="M30" value="32.08502250310887" />
+      <entry key="H1" value="81.45470167170996" />
+      <entry key="H2" value="196.5397723914823" />
+      <entry key="H4" value="426.26191707831543" />
+      <entry key="D1" value="2068.9115537986063" />
+      <entry key="W1" value="4601.7650009716235" />
     </decayedShown>
   </component>
   <component name="ProjectApplicationVersion">
@@ -214,6 +218,11 @@
         <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
       </method>
     </configuration>
+    <configuration name="zinc_launch_que" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="SiliconLife" TARGET_NAME="zinc_launch_que" CONFIG_NAME="Debug">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="zinc_mutex_que" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="SiliconLife" TARGET_NAME="zinc_mutex_que" CONFIG_NAME="Debug">
       <method v="2">
         <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
@@ -227,6 +236,7 @@
     <list>
       <item itemvalue="CMake Application.SoothCute" />
       <item itemvalue="CMake Application.TESTBENCH" />
+      <item itemvalue="CMake Application.zinc_launch_que" />
       <item itemvalue="CMake Application.zinc_mutex_que" />
       <item itemvalue="CMake Application.zinc_stemisphore" />
     </list>
@@ -289,7 +299,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="PUBLISHED_2026_12_11_1457 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_SUCCESS&gt;.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_11_1457.&#10; - zinc_mutex_que v1.5.4.&#10; - zinc_launch_que v1.5.4.&#10;&#10;---&#10;IMPLEMENTED:&#10;all execute and return, accuracy not sure.&#10; - zinc_mutex_que v1.5.4.&#10;   - generateProgram(&#10;   - generateHandle(&#10;   - reInitialiseHandle(&#10;   - endByUnlock(&#10;   - startByLock(&#10;   - terminateProgram(&#10; - zinc_launch_que v1.5.4.&#10;   - get_coreIdTolaunch(&#10;   - get_FlagSTATEisActive(&#10;   - get_FlagSTATEofConcurrentCore(&#10;   - get_FlagisIdle(&#10;   - get_FlagSTATEofThreadToLaunch(&#10;   - set_FlagSTATEofConcurrentCore(&#10;   - threadRequestlaunch(&#10;   - terminateProgaram(&#10;   - threadEnd(&#10;   &#10;---&#10;---" />
     <MESSAGE value="PUBLISHED_2026_12_11_1500 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_11_1500.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR exits @ &quot;thread   :: =&gt; double : stat_REG_set_Item_Input_praise2_valueA(sysThreadId).&quot;&#10;&#10;---&#10;IMPLEMENTED:&#10; - member function returns with accuracy.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   -&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - member function returns with accuracy.&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10;&#10;---&#10;---" />
     <MESSAGE value="PUBLISHED_2026_12_11_1600 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_11_1600.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR exits @ &quot;threads booting.&#10;&#10;---&#10;IMPLEMENTED:&#10; - member function returns.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - implement library .a file instead of native source.&#10; - member function returns with accuracy.&#10;&#10;---&#10;---" />
     <MESSAGE value="PUBLISHED_2026_12_11_1647 &lt;COMPILE_SUCCESS&gt; &lt;RUNTIME_TEST&gt;.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;BUILT: PUBLISHED_2026_12_11_1647.&#10; - zinc_epicentre-v1.5.x.&#10;&#10;ERROR exits @ &quot;threads booting.&#10;&#10;---&#10;IMPLEMENTED:&#10; - member function returns.&#10;   - generateProgram(sysThreadId);&#10;   - gernerateHandle(sysThreadId);&#10;   - reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   - get_Output(sysThreadId, BYTE, praiseId);&#10;   - get_FLAG_isPrimed(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);&#10;   - get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);&#10;   - get_MetaData_PraiseEventId(sysThreadId, BYTE);&#10;   - set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);&#10;   - set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);&#10; - boot now deploys all lib generateProgram(.&#10; - boot now deploys all INSTANTIATION.&#10; - boot now deploys all THREADS.&#10; - added FLAG_isSystemInstantiated for stat_app_thread_Concurrency( wait while NOT loop.&#10; - added Threads launched - stat_app_thread_Concurrency(.&#10; - added list of threads for concurrency.&#10; - added folder structure 'concurrent_interput_request_packet'&#10;&#10;TODO:&#10; - implement library .a file instead of native source.&#10; - member function returns with accuracy.&#10;&#10;---&#10;---" />
@@ -314,7 +323,8 @@
     <MESSAGE value="DEVELOPMENT_2026_12_15_1150 &lt;COMPILE_DEV&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_12_15_1150.&#10; - zinc_stemisphore-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;IMPLEMENTED:&#10;  - zinc_stemisphore-v1.5.x.&#10;   - BOOT : generateProgram(sysThreadId).&#10;TODO:&#10; - zinc_stemisphore-v1.5.x.&#10;&#10;   - gernerateHandle(sysThreadId);&#10;    &#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_12_15_1205 &lt;COMPILE_DEV&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_12_15_1205.&#10; - zinc_stemisphore-v1.5.x.&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;IMPLEMENTED:&#10;  - zinc_stemisphore-v1.5.x.&#10;   - BOOT : generateProgram(sysThreadId).&#10;   - get_FLAG_isNewDataReadyForInput(sysThreadId, BYTE, SHORT);&#10;   - get_FLAG_isNewDataReadyForOutput(sysThreadId, BYTE, SHORT);&#10;   - generateHandle(sysThreadId);&#10;   -&#10;   &#10;TODO:&#10; - zinc_stemisphore-v1.5.x.&#10;   - gernerateHandle(sysThreadId);&#10;   - load(sysThreadId, BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE, bytes_Cargo);&#10;   - reInitialiseHandle(sysThreadId, BYTE, ULLONG, ULLONG);&#10;   - unload(sysThreadId, BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   &#10;---&#10;---" />
     <MESSAGE value="DEVELOPMENT_2026_12_15_1228 &lt;COMPILE_DEV&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_12_15_1228.&#10; - zinc_stemisphore-v1.5.x.&#10;&#10;---&#10;ERROR @&#10;&lt;&lt;&lt; &quot;thread 0 :: entered LIB :: zinc : Bus : load(std::byte* sysThreadId, std::byte* handleId, unsigned char* busIdForRoute, std::byte* departureAccessId, unsigned char* departureJunctionId, unsigned char* arrivalJunctionId, std::byte* arrivalAccessId, unsigned char* byte_Data).&quot;&#10;.&#10;.&#10;.&#10;thread 0 :: &lt;= std::list&lt;int*&gt;* : stat_REG_get_CLIB_SystemBus_Framework_Execute_Item_On_List_Of_Busses(sysThreadId).&#10;&#10;Process finished with exit code 139 (interrupted by signal 11:SIGSEGV)&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;IMPLEMENTED:&#10;  - zinc_stemisphore-v1.5.x.&#10;   - BOOT : generateProgram(sysThreadId).&#10;   - get_FLAG_isNewDataReadyForInput(sysThreadId, BYTE, SHORT);&#10;   - get_FLAG_isNewDataReadyForOutput(sysThreadId, BYTE, SHORT);&#10;   - generateHandle(sysThreadId);&#10;   -&#10;   &#10;TODO:&#10; - zinc_stemisphore-v1.5.x.&#10;   - gernerateHandle(sysThreadId);&#10;   - load(sysThreadId, BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE, bytes_Cargo);&#10;   - reInitialiseHandle(sysThreadId, BYTE, ULLONG, ULLONG);&#10;   - unload(sysThreadId, BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   &#10;---&#10;---" />
-    <option name="LAST_COMMIT_MESSAGE" value="DEVELOPMENT_2026_12_15_1228 &lt;COMPILE_DEV&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_12_15_1228.&#10; - zinc_stemisphore-v1.5.x.&#10;&#10;---&#10;ERROR @&#10;&lt;&lt;&lt; &quot;thread 0 :: entered LIB :: zinc : Bus : load(std::byte* sysThreadId, std::byte* handleId, unsigned char* busIdForRoute, std::byte* departureAccessId, unsigned char* departureJunctionId, unsigned char* arrivalJunctionId, std::byte* arrivalAccessId, unsigned char* byte_Data).&quot;&#10;.&#10;.&#10;.&#10;thread 0 :: &lt;= std::list&lt;int*&gt;* : stat_REG_get_CLIB_SystemBus_Framework_Execute_Item_On_List_Of_Busses(sysThreadId).&#10;&#10;Process finished with exit code 139 (interrupted by signal 11:SIGSEGV)&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;IMPLEMENTED:&#10;  - zinc_stemisphore-v1.5.x.&#10;   - BOOT : generateProgram(sysThreadId).&#10;   - get_FLAG_isNewDataReadyForInput(sysThreadId, BYTE, SHORT);&#10;   - get_FLAG_isNewDataReadyForOutput(sysThreadId, BYTE, SHORT);&#10;   - generateHandle(sysThreadId);&#10;   -&#10;   &#10;TODO:&#10; - zinc_stemisphore-v1.5.x.&#10;   - gernerateHandle(sysThreadId);&#10;   - load(sysThreadId, BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE, bytes_Cargo);&#10;   - reInitialiseHandle(sysThreadId, BYTE, ULLONG, ULLONG);&#10;   - unload(sysThreadId, BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   &#10;---&#10;---" />
+    <MESSAGE value="DEVELOPMENT_2026_12_16_1226 &lt;COMPILE_DEV&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_12_16_1226.&#10; - zinc_stemisphore-v1.5.x.&#10;&#10;---&#10;ERROR @ zinc::Stemisphore::load(sysThreadId, tempB0, SHORT, BYTE, ULLONG, ULLONG, BYTE, bytes_Cargo);&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;IMPLEMENTED:&#10;  - zinc_stemisphore-v1.5.x.&#10;   - BOOT : generateProgram(sysThreadId).&#10;   - get_FLAG_isNewDataReadyForInput(sysThreadId, BYTE, SHORT);&#10;   - get_FLAG_isNewDataReadyForOutput(sysThreadId, BYTE, SHORT);&#10;   - generateProgram( &#10;   - generateHandle(sysThreadId);&#10;   - reInitialiseHandle(&#10;   - get_FLAG_isNewDataReadyForInput(&#10;   - get_FLAG_isNewDataReadyForOutput(&#10;   -&#10;   &#10;TODO:&#10; - zinc_stemisphore-v1.5.x.&#10;   - load(sysThreadId, BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE, bytes_Cargo);&#10;   - unload(sysThreadId, BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   &#10;---&#10;---" />
+    <option name="LAST_COMMIT_MESSAGE" value="DEVELOPMENT_2026_12_16_1226 &lt;COMPILE_DEV&gt; &lt;RUNTIME_TEST&gt;.&#10;&#10;---&#10;BUILT: DEVELOPMENT_2026_12_16_1226.&#10; - zinc_stemisphore-v1.5.x.&#10;&#10;---&#10;ERROR @ zinc::Stemisphore::load(sysThreadId, tempB0, SHORT, BYTE, ULLONG, ULLONG, BYTE, bytes_Cargo);&#10;&#10;---&#10;PHASE: Design, *Implementation*, **Testing**, Review: -&gt; Publish.&#10;&#10;---&#10;IMPLEMENTED:&#10;  - zinc_stemisphore-v1.5.x.&#10;   - BOOT : generateProgram(sysThreadId).&#10;   - get_FLAG_isNewDataReadyForInput(sysThreadId, BYTE, SHORT);&#10;   - get_FLAG_isNewDataReadyForOutput(sysThreadId, BYTE, SHORT);&#10;   - generateProgram( &#10;   - generateHandle(sysThreadId);&#10;   - reInitialiseHandle(&#10;   - get_FLAG_isNewDataReadyForInput(&#10;   - get_FLAG_isNewDataReadyForOutput(&#10;   -&#10;   &#10;TODO:&#10; - zinc_stemisphore-v1.5.x.&#10;   - load(sysThreadId, BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE, bytes_Cargo);&#10;   - unload(sysThreadId, BYTE, SHORT, BYTE, ULLONG, ULLONG, BYTE);&#10;   - terminateProgram(sysThreadId);&#10;   &#10;---&#10;---" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -340,7 +350,7 @@
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus.cpp</url>
-          <line>249</line>
+          <line>250</line>
           <option name="timeStamp" value="12" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
@@ -443,7 +453,7 @@
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus.cpp</url>
-          <line>37</line>
+          <line>36</line>
           <option name="timeStamp" value="57" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
@@ -463,7 +473,7 @@
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus.cpp</url>
-          <line>238</line>
+          <line>239</line>
           <option name="timeStamp" value="63" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
@@ -484,18 +494,23 @@
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/SoothCute/CLIB_Optimus.cpp</url>
-          <line>130</line>
+          <line>143</line>
           <option name="timeStamp" value="67" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus.cpp</url>
-          <line>224</line>
+          <line>225</line>
           <option name="timeStamp" value="68" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
           <url>file://$PROJECT_DIR$/SoothCute/CLIB_Optimus.cpp</url>
           <line>34</line>
           <option name="timeStamp" value="69" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="com.jetbrains.cidr.execution.debugger.OCBreakpointType">
+          <url>file://$PROJECT_DIR$/CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/src/CLIB_SystemBus.cpp</url>
+          <line>51</line>
+          <option name="timeStamp" value="70" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

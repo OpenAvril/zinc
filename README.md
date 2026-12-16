@@ -1,14 +1,15 @@
 # Zinc Insulate Neural Chip Open Source Package:
 
 ## PUBLISHED:
- - MutexQue : libzinc_mutex_que, v-1.5.5.
+ - MutexQue : libzinc_mutex_que, v-1.6.0.
+ - 
+ - Stemisphore : zinc_stemisphore, v-1.6.0. ***TEMPLATE for user Compilation***
 
- - LaunchQue : libzinc_launch_que, v-1.5.5.
+ - LaunchQue : libzinc_launch_que, v-1.6.0.
 
 ## UNDER DEVELOPMENT:
  - LeftHemisphore : libzinc_epicentre, v-1.5.5. ***TEMPLATE for user Compilation***
-
- - Stemisphore : zinc_stemisphore, v-1.5.5. ***TEMPLATE for user Compilation***
+ 
 
 ---
 ---
@@ -47,7 +48,7 @@ A master by coursework with five specialisation electives, I propose Convener of
 ---
 ## zinc : zinc::.*
 ---
-### MutexQue : zinc_mutex_que, v-1.5.5.
+### MutexQue : zinc_mutex_que, v-1.6.0.
   
 Exclusive Cohesion Mutex Queue:   
 
@@ -56,7 +57,7 @@ CLIB Request, Wait, Write-Read for 'ThreadId' at 'DataCluster'.
 Via concurrency, 'zinc' and 'slif' libraries double the combined input and output efficiency with three "Threads; Input, Output, Task." on Raspberry Pi & Arduino via respectivly. 
 
 ---
-### Stemisphore : zinc_stemisphore, v-1.5.5. ***UNDER DEVELOPMENT***
+### Stemisphore : zinc_stemisphore, v-1.6.0. ***UNDER DEVELOPMENT***
 
 Concurrent Bussing On A Chip / CLIB Concurrent System Bussing / Open Concurrent SCADA.
 
@@ -70,7 +71,7 @@ and each Station deploying an MutexQue('AccessId_B','DataClusterId_B=StationId')
 
 
 ---
-### LaunchQue : zinc_launch_que, v-1.5.5.
+### LaunchQue : zinc_launch_que, v-1.6.0.
 
 CIRQ Launcher - Concurrent Interrupt Request Launcher.
 
