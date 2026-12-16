@@ -2,15 +2,15 @@
 
 ## PUBLISHED:
  - MutexQue : libzinc_mutex_que, v-1.6.0.
- - 
- - Stemisphore : zinc_stemisphore, v-1.6.0. ***TEMPLATE for user Compilation***
 
  - LaunchQue : libzinc_launch_que, v-1.6.0.
+
 
 ## UNDER DEVELOPMENT:
  - LeftHemisphore : libzinc_epicentre, v-1.5.5. ***TEMPLATE for user Compilation***
  
-
+ - Stemisphore : zinc_stemisphore, v-1.6.0. ***TEMPLATE for user Compilation***
+   
 ---
 ---
 ## zinc.
