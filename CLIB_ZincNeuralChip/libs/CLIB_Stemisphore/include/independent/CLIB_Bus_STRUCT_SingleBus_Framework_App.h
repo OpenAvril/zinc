@@ -1,5 +1,5 @@
-#ifndef CLIB_CLIB_Bus_STRUCT_SingleBus_Framework_App_H
-#define CLIB_CLIB_Bus_STRUCT_SingleBus_Framework_App_H
+#ifndef CLIB_BUS_STRUCT_SINGLEBUS_FRAMEWORK_APP_H
+#define CLIB_BUS_STRUCT_SINGLEBUS_FRAMEWORK_APP_H
 #include "CLIB_Bus_STRUCT_SingleBus_Framework.h"
 #include "CLIB_Bus_STRUCT_SingleBus_Framework_App_Data.h"
 #include "CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute.h"

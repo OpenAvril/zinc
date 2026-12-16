@@ -1,5 +1,5 @@
-#ifndef CLIB_THREADS_LOG_CLIB_Bus_STRUCT_SingleBus_STRUCT_StemTicket_H
-#define CLIB_THREADS_LOG_CLIB_Bus_STRUCT_SingleBus_STRUCT_StemTicket_H
+#ifndef CLIB_BUS_STRUCT_SINGLEBUS_STRUCT_BUSDATA_STEMTICKET_H
+#define CLIB_BUS_STRUCT_SINGLEBUS_STRUCT_BUSDATA_STEMTICKET_H
 #include <cstddef>
 #include <cstdint>
 namespace zinc {

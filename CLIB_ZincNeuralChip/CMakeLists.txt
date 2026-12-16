@@ -38,12 +38,12 @@ add_library(${PROJECT_NAME} STATIC
         libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore.cpp
         libs/CLIB_LeftHemisphore/src/engine/CLIB_LeftHemisphore_Framework.cpp
         libs/CLIB_LeftHemisphore/io/src/CLIB_LeftHemisphore_Framework_Global.cpp
-        libs/CLIB_LeftHemisphore/src/independent/CLIB_LeftHemisphore_STRUCT_Input.cpp
-        libs/CLIB_LeftHemisphore/src/independent/CLIB_LeftHemisphore_STRUCT_Output.cpp
+        libs/CLIB_LeftHemisphore/src/independent/concurrent_interput_request_packet/CLIB_LeftHemisphore_STRUCT_Input.cpp
+        libs/CLIB_LeftHemisphore/src/independent/concurrent_interput_request_packet/CLIB_LeftHemisphore_STRUCT_Output.cpp
         libs/CLIB_LeftHemisphore/src/independent/threads/CLIB_LeftHemisphore_STRUCT_Concurrent.cpp
-        libs/CLIB_LeftHemisphore/src/independent/CLIB_LeftHemisphore_STRUCT_User_Input.cpp
-        libs/CLIB_LeftHemisphore/src/independent/CLIB_LeftHemisphore_STRUCT_User_Output.cpp
-        libs/CLIB_LeftHemisphore/src/independent/CLIB_LeftHemisphore_STRUCT_User_Algorithm.cpp
+        libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_User_Input.cpp
+        libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_User_Output.cpp
+        libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_User_Algorithm.cpp
         libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Algorithm_praise0.cpp
         libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Input_praise0.cpp
         libs/CLIB_LeftHemisphore/src/independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Output_praise0.cpp

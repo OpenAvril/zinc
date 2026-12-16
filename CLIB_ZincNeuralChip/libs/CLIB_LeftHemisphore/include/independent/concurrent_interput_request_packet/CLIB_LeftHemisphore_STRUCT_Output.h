@@ -1,10 +1,10 @@
 #ifndef CLIB_OPENEPICENTRE_STRUCT_OUTPUT_H
 #define CLIB_OPENEPICENTRE_STRUCT_OUTPUT_H
-#include "../engine/CLIB_LeftHemisphore_Framework.h"
-#include "../independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Output_praise0.h"
-#include "../independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Output_praise1.h"
-#include "../independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Output_praise2.h"
-#include "../independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Output_praise3.h"
+#include "../../engine/CLIB_LeftHemisphore_Framework.h"
+#include "../../independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Output_praise0.h"
+#include "../../independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Output_praise1.h"
+#include "../../independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Output_praise2.h"
+#include "../../independent/praise_sets/CLIB_LeftHemisphore_STRUCT_Output_praise3.h"
 #include <list>
 namespace zinc {
     struct CLIB_LeftHemisphore_STRUCT_Output {

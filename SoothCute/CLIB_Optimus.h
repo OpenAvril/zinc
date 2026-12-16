@@ -9,19 +9,11 @@ extern "C" {
             static void optimusPrime(std::byte* sysThreadId);
         private:
             static void zinc_SoothCute_PhoenixPrime(std::byte* sysThreadId);
-            static std::array<bool, 1> zinc_SoothCute_stat_REG_get_array_of_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
-            static class Object* msbByteArray_To_ObjDATA(std::byte* sysThreadId, unsigned char* byteArray_DATA);
-            static bool msbByteArray_To_valueOfmsbBool(std::byte* sysThreadId, unsigned char* bytes_Array);
-            static int* msbByteArray_To_valueOfmsbInt(std::byte* sysThreadId, unsigned char* bytes_Array);
-            static double* msbByteArray_To_valueOfmsbDouble(std::byte* sysThreadId, unsigned char* bytes_Array);
-            static std::byte* msbByteArray_To_valueOfMsbStdByte(std::byte* sysThreadId, unsigned char* bytes_Array);
-            static uint64_t* msbByteArray_To_valueOfmsbunsignedLongLong(std::byte* sysThreadId, unsigned char* bytes_Array);
-            static unsigned char* objDATA_To_MsbByteArray(std::byte* sysThreadId, class Object* DATA);
-            static unsigned char* valueofMsbBool_to_MsbByteArray(std::byte* sysThreadId, bool newValue_Bool);
-            static unsigned char* valueofMsbInt_To_MsbByteArray(std::byte* sysThreadId, int* newValue_Int);
-            static unsigned char* valueofMsbDouble_To_MsbByteArray(std::byte* sysThreadId, double* newValue_Double);
-            static unsigned char* valueofMsbUnsignedLongLong_to_ByteArray(std::byte* sysThreadId, uint64_t* newValue_ULongLong);
-            static unsigned char* valueofMsbStdByte_To_MsbByteArray(std::byte* sysThreadId, std::byte* newValue_uint8_t);
+            static void stat_APP_FUNCT_zinc_Calc_IsAllINSTANTIATED(std::byte* sysThreadId);
+            static void stat_REG_boot1_DEFINE_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId);
+            static void stat_REG_boot2_SUBSTANTIATE_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId);
+            static void stat_REG_boot3_INITIALISE_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId);
+            static std::array<bool, 2>* stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId);
         };
     }
 }
