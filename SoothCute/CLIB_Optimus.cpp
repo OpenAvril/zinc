@@ -7,10 +7,10 @@
 #include "../CLIB_ZincNeuralChip/libs/CLIB_LaunchQue/io/include/CLIB_LaunchQue_Framework_Global.h"
 #include "../CLIB_ZincNeuralChip/libs/CLIB_Stemisphore/io/include/CLIB_SystemBus_Framework_Global.h"
 #include <cstddef>
-#include <cstring>
 #include <iostream>
 #include <thread>
-	static bool doneOnce = false;
+#include "../CLIB_ZincNeuralChip/libs/CLIB_LeftHemisphore/io/include/CLIB_LeftHemisphore.h"
+static bool doneOnce = false;
 	static std::array<bool, 2>* stat_REG_flag_SOOTHCUTE_isMemberFunctionINSTANTIATED;
 // public.
 	void zinc::SoothCute::optimusPrime(std::byte* sysThreadId) {
@@ -42,35 +42,32 @@
 		zinc::LaunchQue::generateProgram(sysThreadId);
 		std::this_thread::sleep_for(std::chrono::seconds(2));
 
+		//zinc::Epicentre::generateProgram(sysThreadId);
+		//std::this_thread::sleep_for(std::chrono::seconds(2));
+
 		auto BOOL = new bool(true);
 	    auto BYTE = new std::byte{0x00};
 		auto BYTE_B = new std::byte{0x01};
 	    auto SHORT = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(sysThreadId, new uint16_t(0));
 	    auto ULLONG = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(0));
 		auto ULLONG_B = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(1));
+		auto ULLONG_C = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(2));
 		auto bytes_Cargo = new unsigned char();
 	    class zinc::Object* value_DATA = nullptr;
 	    bytes_Cargo = reinterpret_cast<unsigned char*>(value_DATA);
 
 		//zinc::MutexQue::generateProgram(sysThreadId);
 		unsigned char* tempA0 = zinc::MutexQue::generateHandle(sysThreadId);
-		std::this_thread::sleep_for(std::chrono::seconds(2));
 		zinc::MutexQue::reInitialiseHandle(sysThreadId, tempA0, BYTE);
-		std::this_thread::sleep_for(std::chrono::seconds(2));
 		zinc::MutexQue::startByLock(sysThreadId, tempA0, ULLONG);
-		std::this_thread::sleep_for(std::chrono::seconds(2));
 		zinc::MutexQue::endByUnlock(sysThreadId, tempA0, ULLONG);
-		std::this_thread::sleep_for(std::chrono::seconds(2));
 		zinc::MutexQue::terminateProgram(sysThreadId);
 		std::this_thread::sleep_for(std::chrono::seconds(2));
 
 		//void zinc::Stemisphore::generateProgram(std::byte* sysThreadId);
 		std::byte* tempB0 = zinc::Stemisphore::generateHandle(sysThreadId);
-		std::this_thread::sleep_for(std::chrono::seconds(2));
-		zinc::Stemisphore::reInitialiseHandle(sysThreadId, tempB0, ULLONG, ULLONG);
-		std::this_thread::sleep_for(std::chrono::seconds(2));
+		zinc::Stemisphore::reInitialiseHandle(sysThreadId, tempB0, ULLONG_C, ULLONG_B);
 		bool tempD0 = zinc::Stemisphore::get_FLAG_isNewDataReadyForInput(sysThreadId, tempB0, SHORT);
-		std::this_thread::sleep_for(std::chrono::seconds(2));
 		bool tempD1 = zinc::Stemisphore::get_FLAG_isNewDataReadyForOutput(sysThreadId, tempB0, SHORT);
 		std::this_thread::sleep_for(std::chrono::seconds(2));
 		zinc::Stemisphore::load(sysThreadId, tempB0, SHORT, BYTE, ULLONG, ULLONG_B, BYTE_B, bytes_Cargo);

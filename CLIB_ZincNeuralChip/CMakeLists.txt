@@ -16,7 +16,7 @@ add_library(${PROJECT_NAME} STATIC
         libs/CLIB_MutexQue/src/CLIB_MutexQue_Framework_App.cpp
         libs/CLIB_MutexQue/src/CLIB_MutexQue_Framework_App_Control.cpp
         libs/CLIB_Stemisphore/io/src/CLIB_SystemBus.cpp
-        libs/CLIB_Stemisphore/src/independent/CLIB_Bus_STRUCT_SingleBus.cpp
+        libs/CLIB_Stemisphore/io/src/CLIB_Bus_STRUCT_SingleBus.cpp
         libs/CLIB_Stemisphore/src/independent/CLIB_Bus_STRUCT_SingleBus_Framework.cpp
         libs/CLIB_Stemisphore/src/independent/CLIB_Bus_STRUCT_SingleBus_Framework_Global.cpp
         libs/CLIB_Stemisphore/src/independent/CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA.cpp
