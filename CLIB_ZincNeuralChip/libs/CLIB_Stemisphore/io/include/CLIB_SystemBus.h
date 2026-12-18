@@ -1,9 +1,9 @@
 #ifndef CLIB_SYSTEMBUS_H
 #define CLIB_SYSTEMBUS_H
 #include "../../include/CLIB_SystemBus_Framework.h"
-#include "../../include/independent/CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA_CLASS_StemTicket.h"
 #include <cstddef>
 #include <cstdint>
+#include <list>
 extern "C" {
     namespace zinc {
         class Stemisphore {
@@ -17,8 +17,6 @@ extern "C" {
             static unsigned char* unload(std::byte* sysThreadId, std::byte* handle_Id, unsigned char* busIdForRoute, std::byte* departureAccessId, unsigned char* departureJunctionId, unsigned char* arrivalJunctionId, std::byte* arrivalAccessId);
             static void terminateProgram(std::byte* sysThreadId);
         private:
-            static std::byte* internalSide_AccessId;
-            static std::byte* externalSide_AccessId;
             static void stat_APP_FUNCT_zinc_Calc_IsAllINSTANTIATED(std::byte* sysThreadId);
             static void stat_CLASS_boot1_DEFINE_CLIB_SystemBus_Framework(std::byte* sysThreadId);
             static void stat_CLASS_boot3_INITIALISE_CLIB_SystemBus_Framework(std::byte* sysThreadId);
