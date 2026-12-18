@@ -1,6 +1,7 @@
 #include "../include/CLIB_SystemBus_Framework.h"
 #include <iostream>
-	zinc::CLIB_SystemBus_Framework_App* zinc::CLIB_SystemBus_Framework::stat_CLASS_ptr_CLIB_SystemBus_Framework_App;
+#include <thread>
+zinc::CLIB_SystemBus_Framework_App* zinc::CLIB_SystemBus_Framework::stat_CLASS_ptr_CLIB_SystemBus_Framework_App;
 	zinc::CLIB_SystemBus_Framework_Global* zinc::CLIB_SystemBus_Framework::stat_CLASS_ptr_CLIB_SystemBus_Framework_Global;
 // private.
 	zinc::CLIB_SystemBus_Framework::CLIB_SystemBus_Framework(std::byte* sysThreadId)	{

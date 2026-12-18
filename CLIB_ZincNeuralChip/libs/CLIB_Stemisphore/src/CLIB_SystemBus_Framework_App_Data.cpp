@@ -1,5 +1,6 @@
 #include "../include/CLIB_SystemBus_Framework_App_Data.h"
 #include <iostream>
+#include <thread>
 
 #include "CLIB_SystemBus_Framework_Global.h"
 struct std::list<zinc::CLIB_Bus_STRUCT_SingleBus_Framework*>* zinc::CLIB_SystemBus_Framework_App_Data::stat_REG_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus;
@@ -63,9 +64,12 @@ struct std::list<zinc::CLIB_Bus_STRUCT_SingleBus_Framework*>* zinc::CLIB_SystemB
         auto temp = stat_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId)->begin();
         std::advance(temp, 0);
         auto objSingleBus = *temp;
-        objSingleBus->stat_CLASS_boot0_DECLAIRE_CLIB_Bus_STRUCT_SingleBus_Framework(sysThreadId);
+
         objSingleBus->dyn_APP_CLIB_Bus_STRUCT_SingleBus_Framework_create_Global_and_Settings(sysThreadId);
         objSingleBus->dyn_APP_CLIB_Bus_STRUCT_SingleBus_Framework_create_Architecture(sysThreadId, objSingleBus);
+
+        //todo /\ /\
+        
         objSingleBus->dyn_REG_boot1_DEFINE_CLIB_Bus_STRUCT_SingleBus_Framework(sysThreadId);
         objSingleBus->dyn_REG_boot2_SUBSTANTIATE_CLIB_Bus_STRUCT_SingleBus_Framework(sysThreadId);
         objSingleBus->dyn_REG_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework(sysThreadId);
