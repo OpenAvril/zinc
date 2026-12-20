@@ -45,11 +45,14 @@ struct std::list<zinc::CLIB_Bus_STRUCT_SingleBus_Framework*>* zinc::CLIB_SystemB
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_SystemBus_Framework_App_Data : stat_CLASS_boot0_DECLAIRE_CLIB_SystemBus_Framework_App_Data(sysThreadId)." << std::endl;
     }
     void zinc::CLIB_SystemBus_Framework_App_Data::stat_CLASS_boot1_DEFINE_CLIB_SystemBus_Framework_App_Data(std::byte* sysThreadId) {
-        std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= class :: entered LIB :: zinc : stat_CLASS_boot1_DEFINE_CLIB_SystemBus_Framework_App_Data(sysThreadId)." << std::endl;
+        std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_SystemBus_Framework_App_Data : stat_CLASS_boot1_DEFINE_CLIB_SystemBus_Framework_App_Data(sysThreadId)." << std::endl;
         stat_CLASS_boot1_DEFINE_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId);
+        std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_SystemBus_Framework_App_Data : stat_CLASS_boot1_DEFINE_CLIB_SystemBus_Framework_App_Data(sysThreadId)." << std::endl;
     }
     void zinc::CLIB_SystemBus_Framework_App_Data::stat_CLASS_boot3_INITIALISE_CLIB_SystemBus_Framework_App_Data(std::byte* sysThreadId, CLIB_SystemBus_Framework* obj) {
+        std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_SystemBus_Framework_App_Data : stat_CLASS_boot3_INITIALISE_CLIB_SystemBus_Framework_App_Data(sysThreadId)." << std::endl;
         stat_CLASS_boot3_INITIALISE_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId, obj);
+        std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_SystemBus_Framework_App_Data : stat_CLASS_boot3_INITIALISE_CLIB_SystemBus_Framework_App_Data(sysThreadId)." << std::endl;
     }
     void zinc::CLIB_SystemBus_Framework_App_Data::stat_REG_boot0_DECLAIRE_CLIB_SystemBus_Framework_App_Data(std::byte* sysThreadId) {
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_SystemBus_Framework_App_Data : stat_REG_boot0_DECLAIRE_CLIB_SystemBus_Framework_App_Data(sysThreadId)." << std::endl;

@@ -55,6 +55,7 @@ static bool doneOnce = false;
 
 		zinc::Stemisphore::generateProgram(sysThreadId);
 	    std::this_thread::sleep_for(std::chrono::seconds(2));
+/*
 		//void zinc::Stemisphore::generateProgram(std::byte* sysThreadId);
 		std::byte* tempB0 = zinc::Stemisphore::generateHandle(sysThreadId);
 		zinc::Stemisphore::reInitialiseHandle(sysThreadId, tempB0, ULLONG_C, ULLONG_B);
@@ -67,9 +68,10 @@ static bool doneOnce = false;
 		std::this_thread::sleep_for(std::chrono::seconds(2));
 		//zinc::Stemisphore::terminateProgram(sysThreadId);
 		//std::this_thread::sleep_for(std::chrono::seconds(2));
-
+*/
 		zinc::LaunchQue::generateProgram(sysThreadId);
 		std::this_thread::sleep_for(std::chrono::seconds(2));
+		/*
 		std::byte* tempC0 = zinc::LaunchQue::generateHandle(sysThreadId);
 		std::this_thread::sleep_for(std::chrono::seconds(2));
 		zinc::LaunchQue::reInitialiseHandle(sysThreadId, tempC0, BYTE);
@@ -92,7 +94,7 @@ static bool doneOnce = false;
 		std::this_thread::sleep_for(std::chrono::seconds(2));
 		zinc::LaunchQue::threadEnd(sysThreadId, tempC0, BYTE);
 		std::this_thread::sleep_for(std::chrono::seconds(2));
-
+*/
 		//zinc::Epicentre::generateProgram(sysThreadId);
 		//std::this_thread::sleep_for(std::chrono::seconds(2));
 	/*

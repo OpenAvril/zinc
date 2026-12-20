@@ -1,12 +1,12 @@
 # Zinc Insulate Neural Chip Open Source Package:
 
 ## PUBLISHED:
- - MutexQue : libzinc_mutex_que, v-1.6.0.
+ - MutexQue : libzinc_mutex_que, v-1.6.2.
 
- - LaunchQue : libzinc_launch_que, v-1.6.0.
+ - LaunchQue : libzinc_launch_que, v-1.6.2.
 
 ## UNDER DEVELOPMENT:
- - Stemisphore : zinc_stemisphore, v-1.6.1. ***TEMPLATE for user Compilation***
+ - Stemisphore : zinc_stemisphore, v-1.6.2. ***TEMPLATE for user Compilation***
  - 
  - LeftHemisphore : libzinc_epicentre, v-1.5.5. ***TEMPLATE for user Compilation***
  
@@ -48,7 +48,7 @@ A master by coursework with five specialisation electives, I propose Convener of
 ---
 ## zinc : zinc::.*
 ---
-### MutexQue : zinc_mutex_que, v-1.6.0.
+### MutexQue : zinc_mutex_que, v-1.6.2.
   
 Exclusive Cohesion Mutex Queue:   
 
@@ -57,9 +57,11 @@ CLIB Request, Wait, Write-Read for 'ThreadId' at 'DataCluster'.
 Via concurrency, 'zinc' and 'slif' libraries double the combined input and output efficiency with three "Threads; Input, Output, Task." on Raspberry Pi & Arduino via respectivly. 
 
 ---
-### Stemisphore : zinc_stemisphore, v-1.6.1. ***UNDER DEVELOPMENT***
+### Stemisphore : zinc_stemisphore, v-1.6.2. ***UNDER DEVELOPMENT***
 
-Concurrent Bussing On A Chip / CLIB Concurrent System Bussing / Open Concurrent SCADA.
+Concurrent Bussing On A Chip / Open Concurrent SCADA / Virtual Port Transfer.
+
+On chip generic buffer for CIRQT packet transfer between thread(s).
 
 MainStreamBussing: CLIB Compound of ExclusiveCohesionMutexQueue(s) - Triple MutexQue into a set/get data buffer of bus for route of paired junctions.
 
@@ -71,7 +73,7 @@ and each Station deploying an MutexQue('AccessId_B','DataClusterId_B=StationId')
 
 
 ---
-### LaunchQue : zinc_launch_que, v-1.6.0.
+### LaunchQue : zinc_launch_que, v-1.6.2.
 
 CIRQ Launcher - Concurrent Interrupt Request Launcher.
 
