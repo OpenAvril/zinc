@@ -33,36 +33,28 @@ static bool doneOnce = false;
 	}
 // private.
 	void zinc::SoothCute::zinc_SoothCute_PhoenixPrime(std::byte* sysThreadId) {
-		zinc::MutexQue::generateProgram(sysThreadId);
-		std::this_thread::sleep_for(std::chrono::seconds(2));
-
-		zinc::Stemisphore::generateProgram(sysThreadId);
-	    std::this_thread::sleep_for(std::chrono::seconds(2));
-
-		zinc::LaunchQue::generateProgram(sysThreadId);
-		std::this_thread::sleep_for(std::chrono::seconds(2));
-
-		//zinc::Epicentre::generateProgram(sysThreadId);
-		//std::this_thread::sleep_for(std::chrono::seconds(2));
-
 		auto BOOL = new bool(true);
-	    auto BYTE = new std::byte{0x00};
+		auto BYTE = new std::byte{0x00};
 		auto BYTE_B = new std::byte{0x01};
-	    auto SHORT = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(sysThreadId, new uint16_t(0));
-	    auto ULLONG = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(0));
+		auto SHORT = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt16_To_MsbByteArray(sysThreadId, new uint16_t(0));
+		auto ULLONG = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(0));
 		auto ULLONG_B = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(1));
 		auto ULLONG_C = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(2));
 		auto bytes_Cargo = new unsigned char();
-	    class zinc::Object* value_DATA = nullptr;
-	    bytes_Cargo = reinterpret_cast<unsigned char*>(value_DATA);
+		class zinc::Object* value_DATA = nullptr;
+		bytes_Cargo = reinterpret_cast<unsigned char*>(value_DATA);
 
+		zinc::MutexQue::generateProgram(sysThreadId);
 		//zinc::MutexQue::generateProgram(sysThreadId);
 		unsigned char* tempA0 = zinc::MutexQue::generateHandle(sysThreadId);
-		zinc::MutexQue::reInitialiseHandle(sysThreadId, tempA0, BYTE);
+		zinc::MutexQue::reInitialiseHandle(sysThreadId, tempA0, ULLONG_C);
 		zinc::MutexQue::startByLock(sysThreadId, tempA0, ULLONG);
 		zinc::MutexQue::endByUnlock(sysThreadId, tempA0, ULLONG);
 		zinc::MutexQue::terminateProgram(sysThreadId);
 		std::this_thread::sleep_for(std::chrono::seconds(2));
+
+		zinc::Stemisphore::generateProgram(sysThreadId);
+	    std::this_thread::sleep_for(std::chrono::seconds(2));
 /*
 		//void zinc::Stemisphore::generateProgram(std::byte* sysThreadId);
 		std::byte* tempB0 = zinc::Stemisphore::generateHandle(sysThreadId);
@@ -75,8 +67,11 @@ static bool doneOnce = false;
 		unsigned char* tempD3 = zinc::Stemisphore::unload(sysThreadId, tempB0, SHORT, BYTE, ULLONG, ULLONG_B, BYTE_B);
 		std::this_thread::sleep_for(std::chrono::seconds(2));
 		//zinc::Stemisphore::terminateProgram(sysThreadId);
-	    //std::this_thread::sleep_for(std::chrono::seconds(2));
+		//std::this_thread::sleep_for(std::chrono::seconds(2));
 */
+		zinc::LaunchQue::generateProgram(sysThreadId);
+		std::this_thread::sleep_for(std::chrono::seconds(2));
+		/*
 		std::byte* tempC0 = zinc::LaunchQue::generateHandle(sysThreadId);
 		std::this_thread::sleep_for(std::chrono::seconds(2));
 		zinc::LaunchQue::reInitialiseHandle(sysThreadId, tempC0, BYTE);
@@ -99,6 +94,9 @@ static bool doneOnce = false;
 		std::this_thread::sleep_for(std::chrono::seconds(2));
 		zinc::LaunchQue::threadEnd(sysThreadId, tempC0, BYTE);
 		std::this_thread::sleep_for(std::chrono::seconds(2));
+*/
+		//zinc::Epicentre::generateProgram(sysThreadId);
+		//std::this_thread::sleep_for(std::chrono::seconds(2));
 	/*
 	    zinc::Epicentre::boot_Concurrent_Threads(sysThreadId, BYTE);
 	    std::byte* tempE0 = zinc::Epicentre::gernerateHandle(sysThreadId);

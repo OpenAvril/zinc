@@ -12,7 +12,7 @@ namespace zinc {
         void dyn_REG_boot1_DEFINE_CLIB_SystemBus_Framework_Execute(std::byte* sysThreadId);
         void dyn_REG_boot2_SUBSTANTIATE_CLIB_SystemBus_Framework_Execute(std::byte* sysThreadId);
         void dyn_REG_boot3_INITIALISE_CLIB_SystemBus_Framework_Execute(std::byte* sysThreadId);
-        uint64_t* dyn_REG_get_PGM_CLIB_MutexQue_Of_Stemisphore(std::byte* sysThreadId);
+        uint64_t* dyn_REG_get_PGM_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(std::byte* sysThreadId);
         static void stat_CLASS_boot0_DECLARE_CLIB_SystemBus_Framework_Execute(std::byte* sysThreadId);
         static void stat_CLASS_boot1_DEFINE_CLIB_SystemBus_Framework_Execute(std::byte* sysThreadId);
         static void stat_CLASS_boot3_INITIALISE_CLIB_SystemBus_Framework_Execute(std::byte* sysThreadId);
@@ -21,8 +21,8 @@ namespace zinc {
         static uint64_t* stat_PGM_CLIB_MutexQue_Of_Stemisphore;
         static std::list<zinc::CLIB_Bus_STRUCT_SingleBus_Framework*>* stat_PGM_CLIB_List_Of_Busses;
         static void stat_PGM_boot1_DEFINE_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(std::byte* sysThreadId);
-        static void stat_PGM_boot3_INITIALISE_CLIB_MutexQue_Of_Stemisphore(std::byte* sysThreadId);
-        static uint64_t* stat_REG_get_PGM_CLIB_MutexQue_Of_Stemisphore(std::byte* sysThreadId);
+        static void stat_PGM_boot3_INITIALISE_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(std::byte* sysThreadId);
+        static uint64_t* stat_REG_get_PGM_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(std::byte* sysThreadId);
     };
 };
 #endif
