@@ -6,14 +6,13 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_library(${PROJECT_NAME} STATIC
         io/src/CLIB_SystemBus.cpp
-        src/independent/CLIB_Bus_STRUCT_SingleBus_Framework.cpp
-        src/independent/CLIB_Bus_STRUCT_SingleBus_Framework_Global.cpp
+        io/src/CLIB_SystemBus_Framework_Global.cpp
         src/independent/CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA.cpp
+        src/independent/CLIB_Bus_STRUCT_SingleBus_Framework.cpp
         src/independent/CLIB_Bus_STRUCT_SingleBus_Framework_App.cpp
         src/independent/CLIB_Bus_STRUCT_SingleBus_Framework_App_Data.cpp
         src/independent/CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute.cpp
         src/CLIB_SystemBus_Framework.cpp
-        io/src/CLIB_SystemBus_Framework_Global.cpp
         src/CLIB_SystemBus_Framework_App.cpp
         src/CLIB_SystemBus_Framework_App_Data.cpp
         src/CLIB_SystemBus_Framework_App_Execute.cpp

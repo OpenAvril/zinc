@@ -17,6 +17,7 @@ extern "C" {
             static unsigned char* unload(std::byte* sysThreadId, std::byte* handle_Id, unsigned char* busIdForRoute, std::byte* departureAccessId, unsigned char* departureJunctionId, unsigned char* arrivalJunctionId, std::byte* arrivalAccessId);
             static void terminateProgram(std::byte* sysThreadId);
         private:
+            static CLIB_Bus_STRUCT_SingleBus_Framework* stat_STRUCT_CLIB_SystemBus_SingleBus;
             static void stat_APP_FUNCT_zinc_Calc_IsAllINSTANTIATED(std::byte* sysThreadId);
             static void stat_CLASS_boot1_DEFINE_CLIB_SystemBus_Framework(std::byte* sysThreadId);
             static void stat_CLASS_boot3_INITIALISE_CLIB_SystemBus_Framework(std::byte* sysThreadId);

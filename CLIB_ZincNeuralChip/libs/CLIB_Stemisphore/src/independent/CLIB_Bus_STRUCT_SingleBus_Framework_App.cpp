@@ -4,11 +4,11 @@
 	zinc::CLIB_Bus_STRUCT_SingleBus_Framework_App_Data* zinc::CLIB_Bus_STRUCT_SingleBus_Framework_App::stat_CLASS_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data;
 	zinc::CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute* zinc::CLIB_Bus_STRUCT_SingleBus_Framework_App::stat_CLASS_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute;
 // public.
-	zinc::CLIB_Bus_STRUCT_SingleBus_Framework_App::CLIB_Bus_STRUCT_SingleBus_Framework_App(std::byte* sysThreadId, CLIB_Bus_STRUCT_SingleBus_Framework* obj)	{
+	zinc::CLIB_Bus_STRUCT_SingleBus_Framework_App::CLIB_Bus_STRUCT_SingleBus_Framework_App(std::byte* sysThreadId)	{
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_Bus_STRUCT_SingleBus_Framework_App : CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId)." << std::endl;
 		stat_CLASS_boot0_DECLAIRE_CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId);
 		stat_CLASS_boot1_DEFINE_CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId);
-		stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId, obj);
+		stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId);
 		stat_REG_boot0_DECLAIRE_CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId);
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_Bus_STRUCT_SingleBus_Framework_App : CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId)." << std::endl;
 	}
@@ -47,10 +47,10 @@
 		stat_CLASS_boot1_DEFINE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute(sysThreadId);
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_Bus_STRUCT_SingleBus_Framework_App : stat_CLASS_boot1_DEFINE_CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId)." << std::endl;
 	}
-	void zinc::CLIB_Bus_STRUCT_SingleBus_Framework_App::stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_App(std::byte* sysThreadId, CLIB_Bus_STRUCT_SingleBus_Framework* obj) {
+	void zinc::CLIB_Bus_STRUCT_SingleBus_Framework_App::stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_App(std::byte* sysThreadId) {
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_Bus_STRUCT_SingleBus_Framework_App : stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId)." << std::endl;
 		stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data(sysThreadId);
-		stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute(sysThreadId, obj);
+		stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute(sysThreadId);
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_Bus_STRUCT_SingleBus_Framework_App : stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId)." << std::endl;
 	}
 	void zinc::CLIB_Bus_STRUCT_SingleBus_Framework_App::stat_REG_boot0_DECLAIRE_CLIB_Bus_STRUCT_SingleBus_Framework_App(std::byte* sysThreadId) {
@@ -74,9 +74,9 @@
 		while(pr_stat_CLASS_get_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data(sysThreadId) == nullptr) { }
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_Bus_STRUCT_SingleBus_Framework_App : stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data(sysThreadId)." << std::endl;
 	}
-	void zinc::CLIB_Bus_STRUCT_SingleBus_Framework_App::stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute(std::byte* sysThreadId, CLIB_Bus_STRUCT_SingleBus_Framework* obj) {
+	void zinc::CLIB_Bus_STRUCT_SingleBus_Framework_App::stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute(std::byte* sysThreadId) {
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_Bus_STRUCT_SingleBus_Framework_App : stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute(sysThreadId)." << std::endl;
-		stat_CLASS_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute = new class CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute(sysThreadId, obj);
+		stat_CLASS_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute = new class CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute(sysThreadId);
 		while(pr_stat_CLASS_get_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data(sysThreadId) == nullptr) { }
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_Bus_STRUCT_SingleBus_Framework_App : stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute(sysThreadId)." << std::endl;
 	}

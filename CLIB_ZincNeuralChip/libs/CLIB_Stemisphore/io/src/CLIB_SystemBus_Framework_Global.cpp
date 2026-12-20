@@ -93,7 +93,7 @@
         double* temp;
         temp = new double();
         std::memcpy(&temp, bytes_Array, sizeof(double));
-        std::cout << "thread " << std::to_integer<int>(*sysThreadId) << "  :: <= double* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbDouble(sysThreadId)." << std::endl;
+        std::cout << "thread " << std::to_integer<int>(*sysThreadId) << "  :: <= std::byte* : stat_CONVERT_CLIB_LaunchQue_Framework_Global_MsbByteArray_To_MsbStdByte(sysThreadId)." << std::endl;
         return temp;
     }
     unsigned char* zinc::CLIB_SystemBus_Framework_Global::stat_APP_CONVERT_CLIB_SystemBus_Framework_Global_VUALUEofOBJ_To_MsbByteArray(std::byte* sysThreadId, class zinc::Object* DATA) {
@@ -125,10 +125,13 @@
         return buffer;
     }
     unsigned char* zinc::CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbDouble_To_MsbByteArray(std::byte* sysThreadId, double* newValue_Double) {
+        std::cout << "a a" << std::endl;
         unsigned char* buffer = nullptr;
+        std::cout << "a b" << std::endl;
         buffer = new unsigned char(static_cast<unsigned char>(DBL_MAX));
+        std::cout << "a c" << std::endl;
         std::memcpy(buffer, &newValue_Double, sizeof(double));
-        std::cout << "thread " << std::to_integer<int>(*sysThreadId) << "  :: <= unsigned char* : stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbDouble_To_MsbByteArray(sysThreadId)." << std::endl;
+        std::cout << "thread " << std::to_integer<int>(*sysThreadId) << "  :: <= unsigned char* : stat_CONVERT_CLIB_LaunchQue_Framework_Global_unsignedLongLong_to_ByteArray(sysThreadId)." << std::endl;
         return buffer;
     }
     uint16_t* zinc::CLIB_SystemBus_Framework_Global::stat_REG_get_CLIB_SystemBus_Framework_Global_NUMBER_OF_BUSSES(std::byte* sysThreadId) {
