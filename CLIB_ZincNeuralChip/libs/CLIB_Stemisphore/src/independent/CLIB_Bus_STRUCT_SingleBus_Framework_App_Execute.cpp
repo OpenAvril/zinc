@@ -96,7 +96,7 @@
     void zinc::CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute::stat_PGM_boot3_INITIALISE_CLIB_MutexQue_Of_Bus(std::byte* sysThreadId) {
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute : stat_PGM_boot3_INITIALISE_CLIB_MutexQue_Of_Bus(sysThreadId)." << std::endl;
         stat_PGM_CLIB_MutexQue_Of_Bus = new uint64_t(UINT64_MAX);
-        *stat_PGM_CLIB_MutexQue_Of_Bus = *CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt64(sysThreadId, zinc::MutexQue::generateHandle(sysThreadId));
+        stat_PGM_CLIB_MutexQue_Of_Bus = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt64(sysThreadId, zinc::MutexQue::generateHandle(sysThreadId));
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute : stat_PGM_boot3_INITIALISE_CLIB_MutexQue_Of_Bus(sysThreadId)." << std::endl;
     }
     void zinc::CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute::stat_PGM_boot3_INITIALISE_CLIB_MutexQue_Of_Bus_At_Junction(std::byte* sysThreadId) {
