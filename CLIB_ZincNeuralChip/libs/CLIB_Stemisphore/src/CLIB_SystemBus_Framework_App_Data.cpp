@@ -70,6 +70,10 @@ struct std::list<zinc::CLIB_Bus_STRUCT_SingleBus_Framework*>* zinc::CLIB_SystemB
         while (stat_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId) == nullptr) {}
         stat_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId)->resize(1);
         stat_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId)->assign(0, obj->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_STRUCT_SingleBus(sysThreadId));
+        stat_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId)->resize(*CLIB_SystemBus_Framework_Global::stat_REG_get_CLIB_SystemBus_Framework_Global_NUMBER_OF_BUSSES(sysThreadId));
+        for (auto index = new uint16_t(1); *index < stat_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId)->size(); index++) {
+            stat_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId)->assign(*index, *stat_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId)->begin());
+        }
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_SystemBus_Framework_App_Data : stat_CLASS_boot3_INITIALISE_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId)." << std::endl;
     }
     void zinc::CLIB_SystemBus_Framework_App_Data::stat_CLASS_boot3_REINITIALISE_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(std::byte* sysThreadId) {
@@ -77,7 +81,7 @@ struct std::list<zinc::CLIB_Bus_STRUCT_SingleBus_Framework*>* zinc::CLIB_SystemB
         auto oldSize = stat_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId)->size();
         stat_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId)->resize(*CLIB_SystemBus_Framework_Global::stat_REG_get_CLIB_SystemBus_Framework_Global_NUMBER_OF_BUSSES(sysThreadId));
         for (auto index = new uint16_t(oldSize); *index < stat_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId)->size(); index++) {
-            stat_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId)->assign(0, *stat_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId)->begin());
+            stat_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId)->assign(*index, *stat_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId)->begin());
         }
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : CLIB_SystemBus_Framework_App_Data : stat_CLASS_boot3_INITIALISE_CLIB_SystemBus_Framework_App_Data_List_Of_SingleBus(sysThreadId)." << std::endl;
     }

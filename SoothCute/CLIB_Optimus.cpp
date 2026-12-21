@@ -45,33 +45,28 @@ static bool doneOnce = false;
 		bytes_Cargo = reinterpret_cast<unsigned char*>(value_DATA);
 
 		zinc::MutexQue::generateProgram(sysThreadId);
+		std::this_thread::sleep_for(std::chrono::seconds(2));
 		//zinc::MutexQue::generateProgram(sysThreadId);
 		unsigned char* tempA0 = zinc::MutexQue::generateHandle(sysThreadId);
 		zinc::MutexQue::reInitialiseHandle(sysThreadId, tempA0, ULLONG_C);
 		zinc::MutexQue::startByLock(sysThreadId, tempA0, ULLONG);
 		zinc::MutexQue::endByUnlock(sysThreadId, tempA0, ULLONG);
 		zinc::MutexQue::terminateProgram(sysThreadId);
-		std::this_thread::sleep_for(std::chrono::seconds(2));
 
 		zinc::Stemisphore::generateProgram(sysThreadId);
 	    std::this_thread::sleep_for(std::chrono::seconds(2));
-/*
 		//void zinc::Stemisphore::generateProgram(std::byte* sysThreadId);
 		std::byte* tempB0 = zinc::Stemisphore::generateHandle(sysThreadId);
 		zinc::Stemisphore::reInitialiseHandle(sysThreadId, tempB0, ULLONG_C, ULLONG_B);
 		bool tempD0 = zinc::Stemisphore::get_FLAG_isNewDataReadyForInput(sysThreadId, tempB0, SHORT);
 		bool tempD1 = zinc::Stemisphore::get_FLAG_isNewDataReadyForOutput(sysThreadId, tempB0, SHORT);
-		std::this_thread::sleep_for(std::chrono::seconds(2));
 		zinc::Stemisphore::load(sysThreadId, tempB0, SHORT, BYTE, ULLONG, ULLONG_B, BYTE_B, bytes_Cargo);
-		std::this_thread::sleep_for(std::chrono::seconds(2));
 		unsigned char* tempD3 = zinc::Stemisphore::unload(sysThreadId, tempB0, SHORT, BYTE, ULLONG, ULLONG_B, BYTE_B);
-		std::this_thread::sleep_for(std::chrono::seconds(2));
 		//zinc::Stemisphore::terminateProgram(sysThreadId);
 		//std::this_thread::sleep_for(std::chrono::seconds(2));
-*/
+
 		zinc::LaunchQue::generateProgram(sysThreadId);
 		std::this_thread::sleep_for(std::chrono::seconds(2));
-		/*
 		std::byte* tempC0 = zinc::LaunchQue::generateHandle(sysThreadId);
 		std::this_thread::sleep_for(std::chrono::seconds(2));
 		zinc::LaunchQue::reInitialiseHandle(sysThreadId, tempC0, BYTE);
@@ -94,7 +89,7 @@ static bool doneOnce = false;
 		std::this_thread::sleep_for(std::chrono::seconds(2));
 		zinc::LaunchQue::threadEnd(sysThreadId, tempC0, BYTE);
 		std::this_thread::sleep_for(std::chrono::seconds(2));
-*/
+
 		//zinc::Epicentre::generateProgram(sysThreadId);
 		//std::this_thread::sleep_for(std::chrono::seconds(2));
 	/*
