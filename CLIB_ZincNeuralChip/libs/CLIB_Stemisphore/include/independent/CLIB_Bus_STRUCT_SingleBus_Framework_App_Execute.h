@@ -2,7 +2,7 @@
 #define CLIB_BUS_STRUCT_SINGLEBUS_FRAMEWORK_APP_EXECUTE_H
 #include <cstddef>
 #include <cstdint>
-#include <list>
+#include <vector>
 namespace zinc {
     class CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute {
     public:
@@ -13,17 +13,17 @@ namespace zinc {
         void dyn_REG_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_Execute(std::byte* sysThreadId);
         void dyn_PGM_boot3_REINITIALISE_CLIB_MutexQue_Of_Bus_At_Junction(std::byte* sysThreadId);
         void dyn_PGM_boot3_REINITIALISE_CLIB_MutexQue_Of_Bus_At_Junction_At_AccessLock(std::byte* sysThreadId);
-        uint64_t* dyn_REG_get_PGM_CLIB_Bus_STRUCT_SingleBus_MutexQue_Of_Bus(std::byte* sysThreadId);
-        uint64_t* dyn_REG_get_HandleId_CLIB_Item_MutexQue_On_List_Of_Busses_At_Junction(std::byte* sysThreadId, uint16_t* busId);
-        uint64_t* dyn_REG_get_HandleId_CLIB_Item_MutexQue_On_List_Of_Busses_At_Junction_At_AccessLock(std::byte* sysThreadId, uint16_t* busId, uint64_t* junctionId);
+        uint64_t* dyn_REG_get_PGM_CLIB_Bus_STRUCT_SingleBus_MutexQue(std::byte* sysThreadId);
+        uint64_t* dyn_REG_get_HandleId_CLIB_Item_MutexQue_Junction_For_SingleBus(std::byte* sysThreadId, uint16_t* busId);
+        uint64_t* dyn_REG_get_HandleId_CLIB_Item_MutexQue_AccessLock_For_Junction_For_SingleBus(std::byte* sysThreadId, uint16_t* busId, uint64_t* junctionId);
         static void stat_CLASS_boot0_DECLARE_CLIB_Bus_STRUCT_SingleBus_Framework_Execute(std::byte* sysThreadId);
         static void stat_CLASS_boot1_DEFINE_CLIB_Bus_STRUCT_SingleBus_Framework_Execute(std::byte* sysThreadId);
         static void stat_CLASS_boot3_INITIALISE_CLIB_Bus_STRUCT_SingleBus_Framework_Execute(std::byte* sysThreadId);
         static void stat_REG_boot0_DECLARE_CLIB_Bus_STRUCT_SingleBus_Framework_Execute(std::byte* sysThreadId);
     private:
         static uint64_t* stat_PGM_CLIB_MutexQue_Of_Bus;
-        static std::list<uint64_t*>* stat_PGM_CLIB_MutexQue_Of_Bus_At_Junction;
-        static std::list<std::list<uint64_t*>*>* stat_PGM_CLIB_MutexQue_Of_Bus_At_Junction_At_AccessLock;
+        static std::vector<uint64_t*>* stat_PGM_CLIB_MutexQue_Of_Bus_At_Junction;
+        static std::vector<std::vector<uint64_t*>*>* stat_PGM_CLIB_MutexQue_Of_Bus_At_Junction_At_AccessLock;
         static void stat_PGM_boot1_DEFINE_CLIB_MutexQue_Of_Bus(std::byte* sysThreadId);
         static void stat_PGM_boot1_DEFINE_CLIB_MutexQue_Of_Bus_At_Junction(std::byte* sysThreadId);
         static void stat_PGM_boot1_DEFINE_CLIB_MutexQue_Of_Bus_At_Junction_At_AccessLock(std::byte* sysThreadId);
@@ -32,9 +32,9 @@ namespace zinc {
         static void stat_PGM_boot3_INITIALISE_CLIB_MutexQue_Of_Bus_At_Junction_At_AccessLock(std::byte* sysThreadId);
         static void stat_PGM_boot3_REINITIALISE_CLIB_MutexQue_Of_Bus_At_Junction(std::byte* sysThreadId);
         static void stat_PGM_boot3_REINITIALISE_CLIB_MutexQue_Of_Bus_At_Junction_At_AccessLock(std::byte* sysThreadId);
-        static uint64_t* stat_REG_get_PGM_CLIB_MutexQue_Of_Bus(std::byte* sysThreadId);
-        static std::list<uint64_t*>* stat_REG_get_PGM_CLIB_MutexQue_Of_Bus_At_Junction(std::byte* sysThreadId);
-        static std::list<std::list<uint64_t*>*>* stat_REG_get_PGM_CLIB_MutexQue_Of_MutexQue_Junction_At_AccessLock(std::byte* sysThreadId);
+        static uint64_t* stat_REG_get_PGM_CLIB_Bus_STRUCT_SingleBus_MutexQue(std::byte* sysThreadId);
+        static std::vector<uint64_t*>* stat_REG_get_HandleId_CLIB_Item_MutexQue_Junction_For_SingleBus(std::byte* sysThreadId);
+        static std::vector<std::vector<uint64_t*>*>* stat_REG_get_HandleId_CLIB_Item_MutexQue_AccessLock_For_Junction_For_SingleBus(std::byte* sysThreadId);
     };
 };
 #endif
