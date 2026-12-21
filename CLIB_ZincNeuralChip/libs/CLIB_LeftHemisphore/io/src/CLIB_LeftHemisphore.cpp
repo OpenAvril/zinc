@@ -158,51 +158,6 @@
 		CLIB_LeftHemisphore_stat_REG_boot1_DEFINE_CLIB_LeftHemisphore_isFLAG_INSTANTIATED(sysThreadId);
 		CLIB_LeftHemisphore_stat_REG_boot2_SUBSTANTIATE_CLIB_LeftHemisphore_isFLAG_INSTANTIATED(sysThreadId);
 		CLIB_LeftHemisphore_stat_REG_boot3_INITIALISE_CLIB_LeftHemisphore_isFLAG_INSTANTIATED(sysThreadId);
-
-		auto BYTE = new std::byte{0x00};
-		auto ULLONG = CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(0));
-		auto praiseId = new unsigned char();
-		praiseId = CLIB_LeftHemisphore_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(0));
-		auto bytes_Double = new unsigned char();
-		bytes_Double = CLIB_LaunchQue_Framework_Global::stat_CONVERT_CLIB_LaunchQue_Framework_Global_VUALUEofMsbDouble_To_MsbByteArray(sysThreadId, new double(0));
-		auto boolValue = new bool();
-		boolValue = new bool(true);
-
-		zinc::MutexQue::endByUnlock(sysThreadId, handleId, ULLONG);
-		unsigned char* tempF0 = zinc::MutexQue::generateHandle(sysThreadId);
-		//zinc::MutexQue::generateProgram(sysThreadId);
-		zinc::MutexQue::reInitialiseHandle(sysThreadId, handleId, BYTE);
-		zinc::MutexQue::startByLock(sysThreadId, handleId, ULLONG);
-		zinc::MutexQue::terminateProgram(sysThreadId, handleId);
-
-		std::byte* tempC0 = zinc::LaunchQue::generateHandle(sysThreadId);
-		//zinc::LaunchQue::generateProgram(sysThreadId);
-		std::byte* tempC1 = zinc::LaunchQue::get_coreIdTolaunch(sysThreadId, BYTE);
-		bool tempC2 = zinc::LaunchQue::get_FlagSTATEisActive(sysThreadId, BYTE, BYTE);
-		bool tempC3 = zinc::LaunchQue::get_FlagSTATEofConcurrentCore(sysThreadId, BYTE, BYTE);
-		bool tempC4 = zinc::LaunchQue::get_FlagisIdle(sysThreadId, BYTE, BYTE);
-		bool tempC5 = zinc::LaunchQue::get_FlagSTATEofThreadToLaunch(sysThreadId, BYTE, BYTE);
-		zinc::LaunchQue::reInitialiseHandle(sysThreadId, BYTE, BYTE);
-		zinc::LaunchQue::set_FlagSTATEofConcurrentCore(sysThreadId, BYTE, BYTE, boolValue);
-		zinc::LaunchQue::terminateProgaram(sysThreadId);
-		zinc::LaunchQue::threadRequestlaunch(sysThreadId, BYTE, BYTE);
-		zinc::LaunchQue::threadEnd(sysThreadId, BYTE, BYTE);
-/*
-		std::byte* tempE0 = zinc::Epicentre::gernerateHandle(sysThreadId);
-		//zinc::Epicentre::generateProgram(sysThreadId);
-		unsigned char* tempE1 = zinc::Epicentre::get_Output(sysThreadId, BYTE, praiseId);
-		bool tempE2 = zinc::Epicentre::get_FLAG_isPrimed(sysThreadId, BYTE);
-		bool tempE4 = zinc::Epicentre::get_FLAG_isStackLoaded_ServerInputReceive(sysThreadId, BYTE);
-		bool tempE5 = zinc::Epicentre::get_FLAG_isStackLoaded_ServerOutputSend(sysThreadId, BYTE);
-		unsigned char* tempE6 = zinc::Epicentre::get_MetaData_PraiseEventId(sysThreadId, BYTE);
-		zinc::Epicentre::set_InputItemsFor_praise0(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
-		zinc::Epicentre::set_InputItemsFor_praise1(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
-		zinc::Epicentre::set_InputItemsFor_praise2(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
-		zinc::Epicentre::set_InputItemsFor_praise3(sysThreadId, BYTE, praiseId, bytes_Double, bytes_Double);
-		zinc::Epicentre::set_MetaData_PraiseEventId(sysThreadId, BYTE, praiseId);
-		zinc::Epicentre::reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);
-		zinc::Epicentre::terminateProgram(sysThreadId);
-*/
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: done Program - INSTANTIATE." << std::endl;
 
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: started Program - LAUNCH." << std::endl;

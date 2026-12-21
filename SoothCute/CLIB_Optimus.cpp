@@ -40,6 +40,7 @@ static bool doneOnce = false;
 		auto ULLONG = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(0));
 		auto ULLONG_B = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(1));
 		auto ULLONG_C = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, new uint64_t(2));
+		auto DOUBLE = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbDouble_To_MsbByteArray(sysThreadId, new double(0));
 		auto bytes_Cargo = new unsigned char();
 		class zinc::Object* value_DATA = nullptr;
 		bytes_Cargo = reinterpret_cast<unsigned char*>(value_DATA);
@@ -89,10 +90,9 @@ static bool doneOnce = false;
 		std::this_thread::sleep_for(std::chrono::seconds(2));
 		zinc::LaunchQue::threadEnd(sysThreadId, tempC0, BYTE);
 		std::this_thread::sleep_for(std::chrono::seconds(2));
-
-		//zinc::Epicentre::generateProgram(sysThreadId);
-		//std::this_thread::sleep_for(std::chrono::seconds(2));
-	/*
+/*
+		zinc::Epicentre::generateProgram(sysThreadId);
+		std::this_thread::sleep_for(std::chrono::seconds(2));
 	    zinc::Epicentre::boot_Concurrent_Threads(sysThreadId, BYTE);
 	    std::byte* tempE0 = zinc::Epicentre::gernerateHandle(sysThreadId);
 	    //zinc::Epicentre::generateProgram(sysThreadId);
@@ -110,8 +110,8 @@ static bool doneOnce = false;
 	    zinc::Epicentre::set_MetaData_PraiseEventId(sysThreadId, BYTE, ULLONG);
 	    zinc::Epicentre::reInitialiseHandle(sysThreadId, BYTE, BYTE, BYTE);
 	    zinc::Epicentre::terminateProgram(sysThreadId);
+	    */
 	    std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: End : INSTANTIATION." << std::endl;
-	*/
 	}
 	void zinc::SoothCute::stat_APP_FUNCT_zinc_Calc_IsAllINSTANTIATED(std::byte* sysThreadId) {
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : Bus : stat_APP_FUNCT_zinc_Calc_IsAllINSTANTIATED(sysThreadId)." << std::endl;

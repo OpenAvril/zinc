@@ -47,12 +47,12 @@
         return *temp;
     }
     uint64_t* zinc::CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute::dyn_REG_get_HandleId_CLIB_Item_MutexQue_AccessLock_For_Junction_For_SingleBus(std::byte* sysThreadId, uint16_t* busId,  uint64_t* junctionId) {
-        auto temp_A = stat_REG_get_HandleId_CLIB_Item_MutexQue_AccessLock_For_Junction_For_SingleBus(sysThreadId)->begin();
-        std::advance(temp_A, *busId);
-        auto temp_B = *temp_A;
-        auto temp_C = temp_B->begin();
-        std::advance(temp_C, *junctionId);
-        return *temp_C;
+        auto bus = stat_REG_get_HandleId_CLIB_Item_MutexQue_AccessLock_For_Junction_For_SingleBus(sysThreadId)->begin();
+        std::advance(bus, *busId);;
+        auto ptr_junction = *bus;
+        auto junction = ptr_junction->begin();
+        std::advance(junction, *junctionId);
+        return *junction;
     }
     void zinc::CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute::stat_CLASS_boot0_DECLARE_CLIB_Bus_STRUCT_SingleBus_Framework_Execute(std::byte* sysThreadId) {
         std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute : stat_CLASS_boot0_DECLARE_CLIB_Bus_STRUCT_SingleBus_Framework_Execute(sysThreadId)." << std::endl;
