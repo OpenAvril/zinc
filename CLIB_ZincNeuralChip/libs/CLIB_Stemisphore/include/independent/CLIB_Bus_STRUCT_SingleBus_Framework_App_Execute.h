@@ -33,8 +33,9 @@ namespace zinc {
         static void stat_PGM_boot3_REINITIALISE_CLIB_MutexQue_Of_Bus_At_Junction(std::byte* sysThreadId);
         static void stat_PGM_boot3_REINITIALISE_CLIB_MutexQue_Of_Bus_At_Junction_At_AccessLock(std::byte* sysThreadId);
         static uint64_t* stat_REG_get_PGM_CLIB_Bus_STRUCT_SingleBus_MutexQue(std::byte* sysThreadId);
-        static std::vector<uint64_t*>* stat_REG_get_HandleId_CLIB_Item_MutexQue_Junction_For_SingleBus(std::byte* sysThreadId);
-        static std::vector<std::vector<uint64_t*>*>* stat_REG_get_HandleId_CLIB_Item_MutexQue_AccessLock_For_Junction_For_SingleBus(std::byte* sysThreadId);
+        static std::vector<uint64_t*>* stat_REG_get_HandleId_CLIB_List_MutexQue_Junction_For_SingleBus(std::byte* sysThreadId);
+        static std::vector<std::vector<uint64_t*>*>* stat_REG_get_HandleId_CLIB_List_MutexQue_AccessLock_For_Junction_For_SingleBus(std::byte* sysThreadId);
+        static uint64_t* stat_REG_get_HandleId_CLIB_Item_MutexQue_AccessLock_For_Junction_For_SingleBus(std::byte* sysThreadId, uint16_t busId,  uint64_t junctionId);
     };
 };
 #endif

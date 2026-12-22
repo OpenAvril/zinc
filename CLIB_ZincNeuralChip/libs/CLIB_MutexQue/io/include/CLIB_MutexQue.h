@@ -16,14 +16,14 @@ extern "C" {
             static void terminateProgram(std::byte* sysThreadId);
         private:
             static void CLIB_MutexQue_App_FUNCT_generate_Program(std::byte* sysThreadId);
-            static bool CLIB_MutexQue_stat_APP_FUNCT_Calc_IsAllINSTANTIATED(std::byte* sysThreadId);
-            static void CLIB_MutexQue_stat_PGM_boot1_DEFINE_array_of_ptr_Framework(std::byte* sysThreadId);
-            static void CLIB_MutexQue_stat_PGM_boot3_INITIALISE_array_of_ptr_Framework(std::byte* sysThreadId);
-            static void CLIB_MutexQue_stat_boot1_DEFINE_array_of_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
-            static void CLIB_MutexQue_stat_REG_boot2_SUBSTANTIATE_array_of_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
-            static void CLIB_MutexQue_stat_REG_boot3_INITIALISE_array_of_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
-            static std::array<bool, 6>* CLIB_MutexQue_stat_REG_get_array_of_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
-            static std::list<CLIB_MutexQue_Framework*>* CLIB_MutexQue_stat_PGM_get_array_of_ptr_CLIB_MutexQue(std::byte* sysThreadId);
+            static bool CLIB_MutexQue_stat_App_Calc_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
+            static void CLIB_MutexQue_stat_PGM_boot1_DEFINECLIB_MutexQue_array_of_ptr_Framework(std::byte* sysThreadId);
+            static void CLIB_MutexQue_stat_PGM_boot3_INITIALISE_CLIB_MutexQue_array_of_ptr_Framework(std::byte* sysThreadId);
+            static void CLIB_MutexQue_stat_boot1_DEFINECLIB_MutexQue_array_of_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
+            static void CLIB_MutexQue_stat_REG_boot2_SUBSTANTIATE_CLIB_MutexQue_array_of_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
+            static void CLIB_MutexQue_stat_REG_boot3_INITIALISE_CLIB_MutexQue_array_of_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
+            static std::array<bool, 6>* CLIB_MutexQue_stat_REG_get_CLIB_MutexQue_array_of_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
+            static std::list<CLIB_MutexQue_Framework*>* CLIB_MutexQue_stat_PGM_getCLIB_MutexQue_array_of_ptr_CLIB_MutexQue(std::byte* sysThreadId);
             static CLIB_MutexQue_Framework* CLIB_MutexQue_stat_PGM_get_ptr_CLIB_MutexQue(std::byte* sysThreadId, uint64_t* handleId);
         };
     }

@@ -27,10 +27,10 @@ extern "C" {
             static void CLIB_LaunchQue_stat_boot3_CLASS_INITIALISE_List_Of_PGM_CLIB_LaunchQue_Framework(std::byte* sysThreadId);
             static std::list<class zinc::CLIB_LaunchQue_Framework*>* CLIB_LaunchQue_stat_REG_get_ptr_List_Of_PGM_CLIB_LaunchQue(std::byte* sysThreadId);
             static class zinc::CLIB_LaunchQue_Framework* CLIB_LaunchQue_stat_CLASS_get_ptr_PGM_CLIB_LaunchQue_Framework(std::byte* sysThreadId, uint8_t* handleId);
-            static void CLIB_LaunchQue_stat_REG_boot1_DEFINE_flag_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
-            static void CLIB_LaunchQue_stat_REG_boot2_SUBSTANTIATE_flag_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
-            static void CLIB_LaunchQue_stat_REG_boot3_INITIALISE_flag_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
-            static std::array<bool, 12>* CLIB_LaunchQue_stat_REG_get_ptr_FLAG_Array_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
+            static void CLIB_LaunchQue_stat_REG_boot1_DEFINE_LaunchQue_array_flag_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
+            static void CLIB_LaunchQue_stat_REG_boot2_SUBSTANTIATE_LaunchQue_array_flag_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
+            static void CLIB_LaunchQue_stat_REG_boot3_INITIALISE_LaunchQue_array_flag_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
+            static std::array<bool, 12>* CLIB_LaunchQue_stat_REG_get_ptr_LaunchQue_array_flag_Array_isMemberFunctionINSTANTIATED(std::byte* sysThreadId);
         };
     }
 }

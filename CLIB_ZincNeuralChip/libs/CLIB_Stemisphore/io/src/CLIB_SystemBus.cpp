@@ -12,7 +12,6 @@
 #include <iostream>
 #include <thread>
 	static std::list<zinc::CLIB_SystemBus_Framework*>* stat_REG_CLIB_List_Of_SystemBus_Framework;
-
 	static std::array<bool, 8>* stat_REG_flag_zinc_COBC_isMemberFunctionINSTANTIATED;
 	enum ACCCESS_ID : std::uint64_t {
 		memfunt_get_FLAG_isNewDataReadyForInput = 0x0000000000000000ULL,
@@ -29,12 +28,12 @@
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : Bus : get_FLAG_isNewDataReadyForInput(sysThreadId)." << std::endl;
 		zinc::MutexQue::startByLock(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, reinterpret_cast<uint8_t*>(handleId_COBC))->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_PGM_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(sysThreadId)), reinterpret_cast<unsigned char*>(memfunt_get_FLAG_isNewDataReadyForInput));
 		auto result = true;
-		if (!stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0)) {
+		if (!stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0)) {
 			//result = stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, reinterpret_cast<uint8_t*>(handleId_COBC))->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App()->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data()->;
 		}
 		else {
-			stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(1) = !stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0);
-			stat_APP_FUNCT_zinc_Calc_IsAllINSTANTIATED(sysThreadId);
+			stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(1) = !stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0);
+			stat_APP_FUNCT_Stemisphore_Calc_IsAllINSTANTIATED(sysThreadId);
 		}
 		zinc::MutexQue::endByUnlock(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, reinterpret_cast<uint8_t*>(handleId_COBC))->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_PGM_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(sysThreadId)), reinterpret_cast<unsigned char*>(memfunt_get_FLAG_isNewDataReadyForInput));
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : Bus : get_FLAG_isNewDataReadyForInput(sysThreadId)." << std::endl;
@@ -44,12 +43,12 @@
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : Bus : get_FLAG_isNewDataReadyForOutput(sysThreadId)." << std::endl;
 		zinc::MutexQue::startByLock(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, reinterpret_cast<uint8_t*>(handleId_COBC))->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_PGM_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(sysThreadId)), reinterpret_cast<unsigned char*>(memfunt_get_FLAG_isNewDataReadyForOutput));
 		auto result = true;
-		if (!stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0)) {
+		if (!stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0)) {
 			//result = stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, reinterpret_cast<uint8_t*>(handleId_COBC))->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App()->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data()->;
 		}
 		else {
-			stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(2) = !stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0);
-			stat_APP_FUNCT_zinc_Calc_IsAllINSTANTIATED(sysThreadId);
+			stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(2) = !stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0);
+			stat_APP_FUNCT_Stemisphore_Calc_IsAllINSTANTIATED(sysThreadId);
 		}
 		zinc::MutexQue::endByUnlock(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, reinterpret_cast<uint8_t*>(handleId_COBC))->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_PGM_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(sysThreadId)), reinterpret_cast<unsigned char*>(memfunt_get_FLAG_isNewDataReadyForOutput));
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : Bus : get_FLAG_isNewDataReadyForOutput(sysThreadId)." << std::endl;
@@ -61,14 +60,14 @@
 			zinc::MutexQue::startByLock(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, reinterpret_cast<uint8_t*>(index_handleId_COBC))->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_PGM_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(sysThreadId)), reinterpret_cast<unsigned char*>(memfunt_generateHandle));
         }
 		auto result = new std::byte{0xFF};
-        if (!stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0)) {
+        if (!stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0)) {
             stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->resize( stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->size() + 1);
             stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->assign(stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->size(), *stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->begin());
             *result = static_cast<std::byte>(stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->size() - 1);
         }
         else {
-            stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(3) = !stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0);
-        	stat_APP_FUNCT_zinc_Calc_IsAllINSTANTIATED(sysThreadId);
+            stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(3) = !stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0);
+        	stat_APP_FUNCT_Stemisphore_Calc_IsAllINSTANTIATED(sysThreadId);
         }
 		for (auto index_handleId_COBC = new uint8_t(0); *index_handleId_COBC < stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->size(); index_handleId_COBC++) {
 			zinc::MutexQue::endByUnlock(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, reinterpret_cast<uint8_t*>(index_handleId_COBC))->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_PGM_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(sysThreadId)), reinterpret_cast<unsigned char*>(memfunt_generateHandle));
@@ -78,6 +77,10 @@
 	}
 	void zinc::Stemisphore::generateProgram(std::byte* sysThreadId) {
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : Bus : generateProgram(sysThreadId)." << std::endl;
+		stat_REG_boot1_DEFINE_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId);
+		stat_REG_boot2_SUBSTANTIATE_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId);
+		stat_REG_boot3_INITIALISE_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId);
+
 		auto handleId_COBC = new uint8_t(0);
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: started Architecture Framework CLASS - DECLARE DEFINE INITIALISE." << std::endl;
 		stat_CLASS_boot1_DEFINE_CLIB_SystemBus_Framework(sysThreadId);
@@ -121,9 +124,7 @@
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: done Architecture Application CLASS(s) - DECLARE DEFINE INITIALISE, Registers - DECLARE SUBSTANTIATE INITIALISE." << std::endl;
 
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: started Program - INSTANTIATION." << std::endl;
-		stat_REG_boot1_DEFINE_zinc_array_Of_flag_isINSTANTIATED(sysThreadId);
-		stat_REG_boot2_SUBSTANTIATE_zinc_array_Of_flag_isINSTANTIATED(sysThreadId);
-		stat_REG_boot3_INITIALISE_zinc_array_Of_flag_isINSTANTIATED(sysThreadId);
+
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: done Program - INSTANTIATION." << std::endl;
 
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << "" << std::endl;
@@ -145,7 +146,7 @@
 	void zinc::Stemisphore::load(std::byte* sysThreadId, std::byte* handleId_COBC, unsigned char* busIdForRoute, std::byte* departureAccessId, unsigned char* departureJunctionId, unsigned char* arrivalJunctionId, std::byte* arrivalAccessId, unsigned char* byte_Data) {
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : Bus : load(std::byte* sysThreadId, std::byte* handleId_COBC, unsigned char* busIdForRoute, std::byte* departureAccessId, unsigned char* departureJunctionId, unsigned char* arrivalJunctionId, std::byte* arrivalAccessId, unsigned char* byte_Data)." << std::endl;
 		zinc::MutexQue::startByLock(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, reinterpret_cast<uint8_t*>(handleId_COBC))->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_PGM_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(sysThreadId)), reinterpret_cast<unsigned char*>(memfunt_load));
-		if (!stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0)) {
+		if (!stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0)) {
 			auto singleBus = stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, reinterpret_cast<uint8_t*>(handleId_COBC))->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data(sysThreadId)->dyn_CLASS_get_CLIB_SystemBus_Framework_App_Data_SingleBus_Framework(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt16(sysThreadId, busIdForRoute));
 			auto handleId_MutexQue_Buseses = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, singleBus->dyn_CLASS_get_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId)->dyn_CLASS_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_PGM_CLIB_Bus_STRUCT_SingleBus_MutexQue(sysThreadId));
 			auto handleId_MutexQue_Junction = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, singleBus->dyn_CLASS_get_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId)->dyn_CLASS_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_HandleId_CLIB_Item_MutexQue_Junction_For_SingleBus(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt16(sysThreadId, busIdForRoute)));
@@ -155,12 +156,12 @@
 			zinc::MutexQue::startByLock(sysThreadId, handleId_MutexQue_Access, reinterpret_cast<unsigned char*>(departureAccessId));
 			stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, reinterpret_cast<uint8_t*>(handleId_COBC))->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data(sysThreadId)->dyn_CLASS_get_CLIB_SystemBus_Framework_App_Data_SingleBus_Framework(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt16(sysThreadId, busIdForRoute))->dyn_CLASS_get_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId)->dyn_CLASS_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data(sysThreadId)->dyn_CLASS_set_CLIB_Bus_STRUCT_SingleBus_Framework_App_Data_DATA(sysThreadId, reinterpret_cast<CLIB_Bus_STRUCT_SingleBus_STRUCT_BusDATA*>(byte_Data));
 			zinc::MutexQue::endByUnlock(sysThreadId, handleId_MutexQue_Access, reinterpret_cast<unsigned char*>(departureAccessId));
-			zinc::MutexQue::endByUnlock(sysThreadId, handleId_MutexQue_Junction, arrivalJunctionId);
-			zinc::MutexQue::endByUnlock(sysThreadId, handleId_MutexQue_Buseses, departureJunctionId);
+			zinc::MutexQue::endByUnlock(sysThreadId, handleId_MutexQue_Junction, departureJunctionId);
+			zinc::MutexQue::endByUnlock(sysThreadId, handleId_MutexQue_Buseses, busIdForRoute);
 		}
 		else {
-			stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(4) = !stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0);
-			stat_APP_FUNCT_zinc_Calc_IsAllINSTANTIATED(sysThreadId);
+			stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(4) = !stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0);
+			stat_APP_FUNCT_Stemisphore_Calc_IsAllINSTANTIATED(sysThreadId);
 		}
 		zinc::MutexQue::endByUnlock(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, reinterpret_cast<uint8_t*>(handleId_COBC))->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_PGM_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(sysThreadId)), reinterpret_cast<unsigned char*>(memfunt_load));
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : Bus : load(std::byte* sysThreadId, std::byte* handleId_COBC, unsigned char* busIdForRoute, std::byte* departureAccessId, unsigned char* departureJunctionId, unsigned char* arrivalJunctionId, std::byte* arrivalAccessId, unsigned char* byte_Data)." << std::endl;
@@ -170,7 +171,7 @@
 		for (auto index_handleId_COBC = new uint8_t(0); *index_handleId_COBC < CLIB_SystemBus_Framework_Global::stat_REG_get_CLIB_SystemBus_Framework_Global_List_Of_MAX_NUMBER_OF_ACCESS_THREADS_AT_JUNCTIONS(sysThreadId)->size(); index_handleId_COBC++) {
 			zinc::MutexQue::startByLock(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, index_handleId_COBC)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_PGM_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(sysThreadId)), reinterpret_cast<unsigned char*>(memfunt_reInitialiseHandle));
 		}
-		if (!stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0)) {
+		if (!stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0)) {
 			auto oldSize = stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(sysThreadId)->size();
 			CLIB_SystemBus_Framework_Global::stat_REG_set_CLIB_SystemBus_Framework_Global_MAX_NUMBER_OF_JUNCTIONS(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt64(sysThreadId, MAX_NUMBER_OF_JUNCTIONS));
 			auto Lits_of_MAX_NUMBER_OF_ACCESS_THREADS_AT_JUNCTIONS = new std::list<uint64_t>();
@@ -195,8 +196,8 @@
 			}
 		}
 		else {
-			stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(5) = !stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0);
-			stat_APP_FUNCT_zinc_Calc_IsAllINSTANTIATED(sysThreadId);
+			stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(5) = !stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0);
+			stat_APP_FUNCT_Stemisphore_Calc_IsAllINSTANTIATED(sysThreadId);
 		}
 		for (auto index_handleId_COBC = new uint8_t(0); *index_handleId_COBC < CLIB_SystemBus_Framework_Global::stat_REG_get_CLIB_SystemBus_Framework_Global_List_Of_MAX_NUMBER_OF_ACCESS_THREADS_AT_JUNCTIONS(sysThreadId)->size(); index_handleId_COBC++) {
 			zinc::MutexQue::endByUnlock(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, index_handleId_COBC)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_PGM_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(sysThreadId)), reinterpret_cast<unsigned char*>(memfunt_reInitialiseHandle));
@@ -207,7 +208,7 @@
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : Bus : unload(std::byte* sysThreadId, std::byte* handleId_COBC, unsigned char* busIdForRoute, std::byte* departureAccessId, unsigned char* departureJunctionId, unsigned char* arrivalJunctionId, std::byte* arrivalAccessId)." << std::endl;
 		zinc::MutexQue::startByLock(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, reinterpret_cast<uint8_t*>(handleId_COBC))->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_PGM_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(sysThreadId)), reinterpret_cast<unsigned char*>(memfunt_unload));
 		auto bytes_DATA = new unsigned char();
-		if (!stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0)) {
+		if (!stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0)) {
 			auto singleBus = stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, reinterpret_cast<uint8_t*>(handleId_COBC))->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Data(sysThreadId)->dyn_CLASS_get_CLIB_SystemBus_Framework_App_Data_SingleBus_Framework(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt16(sysThreadId, busIdForRoute));
 			auto handleId_MutexQue_Buseses = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, singleBus->dyn_CLASS_get_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId)->dyn_CLASS_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_PGM_CLIB_Bus_STRUCT_SingleBus_MutexQue(sysThreadId));
 			auto handleId_MutexQue_Junction = CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, singleBus->dyn_CLASS_get_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App(sysThreadId)->dyn_CLASS_ptr_CLIB_Bus_STRUCT_SingleBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_HandleId_CLIB_Item_MutexQue_Junction_For_SingleBus(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_MsbByteArray_To_VUALUEofMsbInt16(sysThreadId, busIdForRoute)));
@@ -221,8 +222,8 @@
 			zinc::MutexQue::endByUnlock(sysThreadId, handleId_MutexQue_Buseses, busIdForRoute);
 		}
 		else {
-			stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(6) = !stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0);
-			stat_APP_FUNCT_zinc_Calc_IsAllINSTANTIATED(sysThreadId);
+			stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(6) = !stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0);
+			stat_APP_FUNCT_Stemisphore_Calc_IsAllINSTANTIATED(sysThreadId);
 		}
 		zinc::MutexQue::endByUnlock(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, reinterpret_cast<uint8_t*>(handleId_COBC))->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_PGM_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(sysThreadId)), reinterpret_cast<unsigned char*>(memfunt_unload));
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : Bus : unload(std::byte* sysThreadId, std::byte* handleId_COBC, unsigned char* busIdForRoute, std::byte* departureAccessId, unsigned char* departureJunctionId, unsigned char* arrivalJunctionId, std::byte* arrivalAccessId)." << std::endl;
@@ -233,13 +234,13 @@
 		for (auto index_handleId_COBC = new uint8_t(0); *index_handleId_COBC < CLIB_SystemBus_Framework_Global::stat_REG_get_CLIB_SystemBus_Framework_Global_List_Of_MAX_NUMBER_OF_ACCESS_THREADS_AT_JUNCTIONS(sysThreadId)->size(); index_handleId_COBC++) {
 			zinc::MutexQue::startByLock(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, index_handleId_COBC)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_PGM_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(sysThreadId)), reinterpret_cast<unsigned char*>(memfunt_terminateProgram));
 		}
-		if (!stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0)) {
+		if (!stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0)) {
 			delete stat_REG_CLIB_List_Of_SystemBus_Framework;
 			delete stat_REG_flag_zinc_COBC_isMemberFunctionINSTANTIATED;
 		}
 		else {
-			stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(7) = !stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(2);
-			stat_APP_FUNCT_zinc_Calc_IsAllINSTANTIATED(sysThreadId);
+			stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(7) = !stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(2);
+			stat_APP_FUNCT_Stemisphore_Calc_IsAllINSTANTIATED(sysThreadId);
 		}
 		for (auto index_handleId_COBC = new uint8_t(0); *index_handleId_COBC < CLIB_SystemBus_Framework_Global::stat_REG_get_CLIB_SystemBus_Framework_Global_List_Of_MAX_NUMBER_OF_ACCESS_THREADS_AT_JUNCTIONS(sysThreadId)->size(); index_handleId_COBC++) {
 			zinc::MutexQue::endByUnlock(sysThreadId, CLIB_SystemBus_Framework_Global::stat_CONVERT_CLIB_SystemBusses_Framework_Global_VUALUEofMsbInt64_To_MsbByteArray(sysThreadId, stat_CLASS_get_ptr_CLIB_SystemBus_Framework(sysThreadId, index_handleId_COBC)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App(sysThreadId)->dyn_CLASS_get_ptr_CLIB_SystemBus_Framework_App_Execute(sysThreadId)->dyn_REG_get_PGM_CLIB_SystemBus_Framework_Execute_MutexQue_Of_Stemisphore(sysThreadId)), reinterpret_cast<unsigned char*>(memfunt_terminateProgram));
@@ -247,11 +248,11 @@
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : Bus : terminateProgram(sysThreadId)." << std::endl;
 	}
 // private.
-	void zinc::Stemisphore::stat_APP_FUNCT_zinc_Calc_IsAllINSTANTIATED(std::byte* sysThreadId) {
+	void zinc::Stemisphore::stat_APP_FUNCT_Stemisphore_Calc_IsAllINSTANTIATED(std::byte* sysThreadId) {
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : Bus : stat_APP_FUNCT_zinc_Calc_IsAllINSTANTIATED(sysThreadId)." << std::endl;
-		stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0) = false;
-		for (uint8_t memberFunctionId = 1; memberFunctionId < stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->size(); memberFunctionId++) {
-			if (stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(memberFunctionId)) stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0) = stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(memberFunctionId);
+		stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0) = false;
+		for (uint8_t memberFunctionId = 1; memberFunctionId < stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->size(); memberFunctionId++) {
+			if (stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(memberFunctionId)) stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(0) = stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(memberFunctionId);
 			break;
 		}
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : Bus : stat_APP_FUNCT_zinc_Calc_IsAllINSTANTIATED(sysThreadId)." << std::endl;
@@ -261,17 +262,15 @@
 		stat_REG_CLIB_List_Of_SystemBus_Framework = nullptr;
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : Bus : stat_CLASS_boot1_DEFINE_CLIB_SystemBus_Framework(sysThreadId)." << std::endl;
 	}
-
 	void zinc::Stemisphore::stat_CLASS_boot3_INITIALISE_CLIB_SystemBus_Framework(std::byte* sysThreadId) {
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : Bus : stat_CLASS_boot3_INITIALISE_CLIB_SystemBus_Framework(sysThreadId)." << std::endl;
 		stat_REG_CLIB_List_Of_SystemBus_Framework = new std::list<class zinc::CLIB_SystemBus_Framework*>();
 		stat_REG_CLIB_List_Of_SystemBus_Framework->resize(1);
 		auto temp = stat_REG_CLIB_List_Of_SystemBus_Framework->begin();
 		std::advance(temp, 0);
-		*temp = nullptr;
+		*temp = new CLIB_SystemBus_Framework(sysThreadId);;
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : Bus : stat_CLASS_boot3_INITIALISE_CLIB_SystemBus_Framework(sysThreadId)." << std::endl;
 	}
-
 	std::list<zinc::CLIB_SystemBus_Framework*>* zinc::Stemisphore::stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(std::byte* sysThreadId) {
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= class: stat_CLASS_get_ptr_CLIB_List_Of_SystemBus_Framework(std::byte* sysThreadId)" << std::endl;
 		return stat_REG_CLIB_List_Of_SystemBus_Framework;
@@ -282,28 +281,28 @@
 		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= class: stat_CLASS_get_ptr_CLIB_SystemBus_Framework(std::byte* sysThreadId, uint8_t* handleId_COBC)" << std::endl;
 		return *temp;
 	}
-	void zinc::Stemisphore::stat_REG_boot1_DEFINE_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId) {
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : Bus : stat_REG_boot1_DEFINE_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)." << std::endl;
+	void zinc::Stemisphore::stat_REG_boot1_DEFINE_Stemisphore_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId) {
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : Bus : stat_REG_boot1_DEFINE_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)." << std::endl;
 		stat_REG_flag_zinc_COBC_isMemberFunctionINSTANTIATED = nullptr;
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : Bus : stat_REG_boot1_DEFINE_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)." << std::endl;
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : Bus : stat_REG_boot1_DEFINE_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)." << std::endl;
 	}
-	void zinc::Stemisphore::stat_REG_boot2_SUBSTANTIATE_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId) {
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : Bus : stat_REG_boot2_SUBSTANTIATE_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)." << std::endl;
+	void zinc::Stemisphore::stat_REG_boot2_SUBSTANTIATE_Stemisphore_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId) {
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : Bus : stat_REG_boot2_SUBSTANTIATE_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)." << std::endl;
 		stat_REG_flag_zinc_COBC_isMemberFunctionINSTANTIATED = new std::array<bool, 8>;
-		for (int memberFunctionId = 0; memberFunctionId < static_cast<int>(stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->size()); memberFunctionId++) {
-			stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(memberFunctionId) = true;
+		for (int memberFunctionId = 0; memberFunctionId < stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->size(); memberFunctionId++) {
+			stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(memberFunctionId) = true;
 		}
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : Bus : stat_REG_boot2_SUBSTANTIATE_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)." << std::endl;
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : Bus : stat_REG_boot2_SUBSTANTIATE_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)." << std::endl;
 	}
-	void zinc::Stemisphore::stat_REG_boot3_INITIALISE_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId) {
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : Bus : stat_REG_boot3_INITIALISE_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)." << std::endl;
-		for (int memberFunctionId = 0; memberFunctionId < static_cast<int>(stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->size()); memberFunctionId++) {
-			stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)->at(memberFunctionId) = true;
+	void zinc::Stemisphore::stat_REG_boot3_INITIALISE_Stemisphore_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId) {
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: entered LIB :: zinc : Bus : stat_REG_boot3_INITIALISE_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)." << std::endl;
+		for (int memberFunctionId = 0; memberFunctionId < stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->size(); memberFunctionId++) {
+			stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)->at(memberFunctionId) = true;
 		}
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : Bus : stat_REG_boot3_INITIALISE_zinc_array_Of_flag_isINSTANTIATED(sysThreadId)." << std::endl;
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: exiting LIB :: zinc : Bus : stat_REG_boot3_INITIALISE_Stemisphore_array_Of_flag_isINSTANTIATED(sysThreadId)." << std::endl;
 	}
-	std::array<bool, 8>* zinc::Stemisphore::stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId) {
-		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= std::array<bool, 7>* :: zinc : Bus : stat_REG_get_zinc_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId)" << std::endl;
+	std::array<bool, 8>* zinc::Stemisphore::stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId) {
+		std::cout << "thread " << std::to_integer<int>(*sysThreadId) << " :: <= std::array<bool, 7>* :: zinc : Bus : stat_REG_get_Stemisphore_array_Of_flag_isINSTANTIATED(std::byte* sysThreadId)" << std::endl;
 		return stat_REG_flag_zinc_COBC_isMemberFunctionINSTANTIATED;
 	}
 
